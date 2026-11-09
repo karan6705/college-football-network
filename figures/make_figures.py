@@ -209,7 +209,7 @@ def figure_b(G, pos, conf, sizes, season, community, outdir):
 
     out_csv = os.path.join(outdir, f"fig_b_{season}_misplaced.csv")
     with open(out_csv, "w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["team", "conference", "community", "community_majority_conference"])
         for n in sorted(misplaced, key=lambda n: team_name(G, n)):
             w.writerow([team_name(G, n), conf[n], community[n], majority[community[n]]])
@@ -235,7 +235,7 @@ def main():
     sizes = {n: 25 + 475 * betweenness[n] / bmax for n in G}
 
     with open(os.path.join(args.outdir, f"layout_{args.season}.csv"), "w", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["team", "x", "y", "conference", "betweenness"])
         for n in G:
             w.writerow([team_name(G, n), f"{pos[n][0]:.6f}", f"{pos[n][1]:.6f}",
