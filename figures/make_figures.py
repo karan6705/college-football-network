@@ -1,0 +1,254 @@
+"""Make figures (a) and (b) for one season of the college football network.
+
+(a) Spring layout, nodes colored by conference, node size by betweenness centrality.
+(b) Same node positions, nodes colored by Girvan-Newman community (read from
+    results/gn_<season>_communities.csv). Teams whose community's majority
+    conference differs from their own conference are outlined and labeled.
+
+Usage:
+    python figures/make_figures.py data/football.gml 2000 value
+    python figures/make_figures.py data/football_2026.graphml 2026 conference_2026
+
+See figures/README.md for details.
+"""
+
+import argparse
+import csv
+import os
+from collections import Counter
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.patheffects as pe
+import matplotlib.pyplot as plt
+import networkx as nx
+from matplotlib.lines import Line2D
+
+SEED = 42
+DPI = 300
+
+# Conference codes in Newman's football.gml ("value" attribute), from football.txt.
+CONF_2000 = {
+    0: "Atlantic Coast", 1: "Big East", 2: "Big Ten", 3: "Big Twelve",
+    4: "Conference USA", 5: "Independents", 6: "Mid-American", 7: "Mountain West",
+    8: "Pacific Ten", 9: "Southeastern", 10: "Sun Belt", 11: "Western Athletic",
+}
+
+# Eight categorical hues in fixed order. With more than eight groups, the
+# marker shape changes so every group has a unique color + shape pair.
+COLORS = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100",
+          "#e87ba4", "#008300", "#6250d6", "#e34948"]
+SHAPES = ["o", "s", "^", "D"]
+INDEPENDENT_COLOR = "#8c8c8c"
+EDGE_COLOR = "#bdbdbd"
+TEXT_HALO = [pe.withStroke(linewidth=2.5, foreground="white")]
+
+
+def load_graph(path):
+    if path.endswith(".gml"):
+        G = nx.read_gml(path)
+    else:
+        G = nx.read_graphml(path)
+    return nx.Graph(G)
+
+
+def team_name(G, n):
+    return str(G.nodes[n].get("school", n))
+
+
+def conference(G, n, attr):
+    value = G.nodes[n].get(attr)
+    if attr == "value":
+        return CONF_2000[int(value)]
+    return str(value) if value not in (None, "") else "Unknown"
+
+
+def is_independent(name):
+    return "independ" in name.lower() or name.lower().startswith("fbs ind")
+
+
+def assign_styles(groups):
+    """Map each group name to (color, shape) in fixed order. Independents are gray."""
+    styles, i = {}, 0
+    for g in groups:
+        if is_independent(g):
+            styles[g] = (INDEPENDENT_COLOR, "o")
+        else:
+            styles[g] = (COLORS[i % len(COLORS)], SHAPES[i // len(COLORS)])
+            i += 1
+    return styles
+
+
+def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None):
+    outline = outline or set()
+    for (color, shape), nodes in nodes_by_style.items():
+        if not nodes:
+            continue
+        ax.scatter(
+            [pos[n][0] for n in nodes], [pos[n][1] for n in nodes],
+            s=[sizes[n] for n in nodes], c=color, marker=shape,
+            edgecolors=["black" if n in outline else "white" for n in nodes],
+            linewidths=[2.2 if n in outline else 0.8 for n in nodes],
+            zorder=3,
+        )
+
+
+def label_nodes(ax, G, pos, nodes):
+    for n in nodes:
+        x, y = pos[n]
+        ax.text(x, y + 0.035, team_name(G, n), fontsize=7, ha="center", va="bottom",
+                path_effects=TEXT_HALO, zorder=4)
+
+
+def finish(ax, fig, title, handles, legend_title, out_path):
+    ax.set_title(title, fontsize=14, pad=12)
+    ax.axis("off")
+    ax.legend(handles=handles, title=legend_title, loc="upper left",
+              bbox_to_anchor=(1.01, 1.0), fontsize=8, title_fontsize=9, frameon=False)
+    fig.tight_layout()
+    fig.savefig(out_path, dpi=DPI, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+    print(f"Saved {out_path}")
+
+
+def legend_marker(label, color, shape, edge="white", width=0.8):
+    return Line2D([0], [0], marker=shape, linestyle="", markersize=8,
+                  markerfacecolor=color, markeredgecolor=edge,
+                  markeredgewidth=width, label=label)
+
+
+def figure_a(G, pos, conf, betweenness, sizes, season, outdir):
+    confs = sorted(set(conf.values()), key=lambda c: (is_independent(c), c))
+    styles = assign_styles(confs)
+    by_style = {styles[c]: [n for n in G if conf[n] == c] for c in confs}
+
+    fig, ax = plt.subplots(figsize=(13, 10))
+    nx.draw_networkx_edges(G, pos, ax=ax, edge_color=EDGE_COLOR, width=0.5, alpha=0.6)
+    draw_nodes(ax, G, pos, by_style, sizes)
+    top5 = sorted(G, key=lambda n: betweenness[n], reverse=True)[:5]
+    label_nodes(ax, G, pos, top5)
+
+    handles = [legend_marker(f"{c} ({len(by_style[styles[c]])})", *styles[c]) for c in confs]
+    handles.append(Line2D([], [], linestyle="", label=""))
+    handles.append(Line2D([], [], linestyle="",
+                          label="Node size = betweenness centrality\nLabeled: top 5 betweenness"))
+    title = (f"{season} college football schedule network: teams colored by conference\n"
+             f"{G.number_of_nodes()} teams, {G.number_of_edges()} games, spring layout (seed {SEED})")
+    finish(ax, fig, title, handles, "Conference (teams)",
+           os.path.join(outdir, f"fig_a_{season}_conferences.png"))
+
+
+def read_communities(path, G):
+    """Return {node: community} from Sarah's CSV (columns: team, community, conference)."""
+    by_name = {team_name(G, n): n for n in G}
+    community, unmatched = {}, []
+    with open(path, newline="") as f:
+        for row in csv.DictReader(f):
+            team = row["team"]
+            node = team if team in G else by_name.get(team)
+            if node is None:
+                unmatched.append(team)
+            else:
+                community[node] = row["community"]
+    missing = [team_name(G, n) for n in G if n not in community]
+    if unmatched or missing:
+        raise SystemExit(f"Community file does not match the graph.\n"
+                         f"  In CSV but not graph: {unmatched}\n  In graph but not CSV: {missing}")
+    return community
+
+
+def figure_b(G, pos, conf, sizes, season, community, outdir):
+    groups = {}
+    for n, c in community.items():
+        groups.setdefault(c, []).append(n)
+
+    # Majority conference of each community. Ties are broken alphabetically and reported.
+    majority = {}
+    for c, members in groups.items():
+        counts = Counter(conf[n] for n in members).most_common()
+        top = sorted(k for k, v in counts if v == counts[0][1])
+        if len(top) > 1:
+            print(f"  Community {c}: tie for majority between {top}, using {top[0]}")
+        majority[c] = top[0]
+
+    # Order communities by size, then give each one the color of its majority
+    # conference from figure (a). If two communities share a majority conference,
+    # the smaller one gets the next unused style.
+    confs = sorted(set(conf.values()), key=lambda c: (is_independent(c), c))
+    conf_styles = assign_styles(confs)
+    extra = assign_styles([f"_spare{i}" for i in range(len(confs) + len(groups))])
+    used, comm_style = set(), {}
+    spare = iter(s for s in extra.values() if s not in conf_styles.values())
+    for c in sorted(groups, key=lambda c: (-len(groups[c]), str(c))):
+        style = conf_styles[majority[c]]
+        if style in used:
+            style = next(spare)
+        used.add(style)
+        comm_style[c] = style
+
+    misplaced = {n for n in G if conf[n] != majority[community[n]]}
+    by_style = {comm_style[c]: groups[c] for c in groups}
+
+    fig, ax = plt.subplots(figsize=(13, 10))
+    nx.draw_networkx_edges(G, pos, ax=ax, edge_color=EDGE_COLOR, width=0.5, alpha=0.6)
+    draw_nodes(ax, G, pos, by_style, sizes, outline=misplaced)
+    label_nodes(ax, G, pos, sorted(misplaced, key=lambda n: team_name(G, n)))
+
+    ordered = sorted(groups, key=lambda c: (-len(groups[c]), str(c)))
+    handles = [legend_marker(f"Community {c}: mostly {majority[c]} ({len(groups[c])})",
+                             *comm_style[c]) for c in ordered]
+    handles.append(Line2D([], [], linestyle="", label=""))
+    handles.append(legend_marker(f"Outlined + labeled: conference differs from\n"
+                                 f"community majority ({len(misplaced)} teams)",
+                                 "white", "o", edge="black", width=2.2))
+    title = (f"{season} college football schedule network: teams colored by Girvan-Newman community\n"
+             f"{len(groups)} communities, same positions as figure (a)")
+    finish(ax, fig, title, handles, "Girvan-Newman community (teams)",
+           os.path.join(outdir, f"fig_b_{season}_gn_communities.png"))
+
+    out_csv = os.path.join(outdir, f"fig_b_{season}_misplaced.csv")
+    with open(out_csv, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["team", "conference", "community", "community_majority_conference"])
+        for n in sorted(misplaced, key=lambda n: team_name(G, n)):
+            w.writerow([team_name(G, n), conf[n], community[n], majority[community[n]]])
+    print(f"Saved {out_csv} ({len(misplaced)} teams outlined)")
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("graph", help="path to .gml or .graphml file")
+    p.add_argument("season", help="season label used in file names, e.g. 2000 or 2026")
+    p.add_argument("conf_attr", help='node attribute with the conference ("value" for 2000)')
+    p.add_argument("--communities", help="default: results/gn_<season>_communities.csv")
+    p.add_argument("--outdir", default=os.path.dirname(os.path.abspath(__file__)))
+    args = p.parse_args()
+
+    G = load_graph(args.graph)
+    conf = {n: conference(G, n, args.conf_attr) for n in G}
+    print(f"Loaded {args.graph}: {G.number_of_nodes()} nodes, {G.number_of_edges()} edges")
+
+    pos = nx.spring_layout(G, seed=SEED)
+    betweenness = nx.betweenness_centrality(G)
+    bmax = max(betweenness.values()) or 1
+    sizes = {n: 25 + 475 * betweenness[n] / bmax for n in G}
+
+    with open(os.path.join(args.outdir, f"layout_{args.season}.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["team", "x", "y", "conference", "betweenness"])
+        for n in G:
+            w.writerow([team_name(G, n), f"{pos[n][0]:.6f}", f"{pos[n][1]:.6f}",
+                        conf[n], f"{betweenness[n]:.6f}"])
+
+    figure_a(G, pos, conf, betweenness, sizes, args.season, args.outdir)
+
+    comm_path = args.communities or os.path.join("results", f"gn_{args.season}_communities.csv")
+    if os.path.exists(comm_path):
+        figure_b(G, pos, conf, sizes, args.season, read_communities(comm_path, G), args.outdir)
+    else:
+        print(f"Skipping figure (b): {comm_path} not found yet")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,116 @@
+team,x,y,conference,betweenness
+BrighamYoung,-0.389022,0.412959,Mountain West,0.032490
+FloridaState,0.113762,0.665331,Atlantic Coast,0.017621
+Iowa,0.166434,-0.678312,Big Ten,0.013122
+KansasState,-0.051219,-0.350836,Big Twelve,0.023070
+NewMexico,-0.704008,0.190974,Mountain West,0.010664
+TexasTech,-0.432268,-0.167694,Big Twelve,0.010661
+PennState,0.070927,-0.471925,Big Ten,0.019681
+SouthernCalifornia,-0.694994,-0.411545,Pacific Ten,0.014563
+ArizonaState,-0.974317,-0.131610,Pacific Ten,0.005009
+SanDiegoState,-0.691253,-0.014282,Mountain West,0.011831
+Baylor,-0.233414,-0.456155,Big Twelve,0.006908
+NorthTexas,-0.406073,0.046509,Sun Belt,0.011400
+NorthernIllinois,0.736170,-0.179623,Mid-American,0.010144
+Northwestern,0.220914,-0.328964,Big Ten,0.017291
+WesternMichigan,0.630665,-0.491924,Mid-American,0.007074
+Wisconsin,0.081049,-0.520579,Big Ten,0.020895
+Wyoming,-0.333005,0.077566,Mountain West,0.022213
+Auburn,0.412090,0.382966,Southeastern,0.016602
+Akron,0.789679,-0.121854,Mid-American,0.008493
+VirginiaTech,0.291181,0.327151,Big East,0.009759
+Alabama,0.276212,0.409015,Southeastern,0.023046
+UCLA,-0.560025,-0.195599,Pacific Ten,0.022127
+Arizona,-0.810968,-0.373522,Pacific Ten,0.006733
+Utah,-0.827166,0.116360,Mountain West,0.007589
+ArkansasState,-0.242982,0.217129,Sun Belt,0.020700
+NorthCarolinaState,-0.052567,0.453582,Atlantic Coast,0.017783
+BallState,0.672552,-0.083218,Mid-American,0.017003
+Florida,0.631114,0.599268,Southeastern,0.010660
+BoiseState,-0.335742,0.249012,Western Athletic,0.018172
+BostonCollege,0.204060,0.173721,Big East,0.009029
+WestVirginia,-0.036238,0.312317,Big East,0.015087
+BowlingGreenState,0.545308,-0.277003,Mid-American,0.008418
+Michigan,0.034618,-0.590470,Big Ten,0.014877
+Virginia,-0.062516,0.758128,Atlantic Coast,0.007354
+Buffalo,0.623389,-0.128189,Mid-American,0.008026
+Syracuse,0.147822,0.242193,Big East,0.015476
+CentralFlorida,0.642291,0.229586,Independents,0.013206
+GeorgiaTech,0.207759,0.712512,Atlantic Coast,0.009131
+CentralMichigan,0.379909,-0.201485,Mid-American,0.025187
+Purdue,0.290855,-0.585174,Big Ten,0.010704
+Colorado,-0.467421,-0.350170,Big Twelve,0.013983
+ColoradoState,-0.749800,0.076335,Mountain West,0.006439
+Connecticut,0.817898,0.141795,Independents,0.007790
+EasternMichigan,0.722160,-0.001825,Mid-American,0.013595
+EastCarolina,0.350751,0.438059,Conference USA,0.014372
+Duke,0.146930,0.550773,Atlantic Coast,0.011443
+FresnoState,-0.517748,-0.567923,Western Athletic,0.010353
+OhioState,-0.048811,-0.657543,Big Ten,0.015102
+Houston,0.186786,0.045512,Conference USA,0.017789
+Rice,-0.309417,-0.512191,Western Athletic,0.009785
+Idaho,-0.609655,0.206655,Sun Belt,0.014372
+Washington,-0.794363,-0.094484,Pacific Ten,0.014905
+Kansas,-0.160047,-0.335786,Big Twelve,0.009851
+SouthernMethodist,-0.256482,-0.191217,Western Athletic,0.016561
+Kent,0.709979,-0.409729,Mid-American,0.003906
+Pittsburgh,0.265157,-0.022506,Big East,0.011734
+Kentucky,0.633851,0.468368,Southeastern,0.009540
+Louisville,0.541218,0.336007,Conference USA,0.010380
+LouisianaTech,0.139802,-0.084903,Western Athletic,0.028823
+LouisianaMonroe,0.521990,0.106962,Sun Belt,0.010866
+Minnesota,0.264550,-0.511723,Big Ten,0.015203
+MiamiOhio,0.617596,-0.216465,Mid-American,0.020755
+Vanderbilt,0.539678,0.577769,Southeastern,0.014198
+MiddleTennesseeState,0.371795,0.220929,Sun Belt,0.018286
+Illinois,-0.097071,-0.390766,Big Ten,0.020365
+MississippiState,0.320486,0.655723,Southeastern,0.010095
+Memphis,0.408236,0.322979,Conference USA,0.010700
+Nevada,-0.602410,-0.299707,Western Athletic,0.011810
+Oregon,-0.728534,-0.288693,Pacific Ten,0.010757
+NewMexicoState,-0.251571,0.332742,Sun Belt,0.024139
+SouthCarolina,0.436496,0.608177,Southeastern,0.015190
+Ohio,0.549249,-0.507795,Mid-American,0.012567
+IowaState,-0.126111,-0.528041,Big Twelve,0.016295
+SanJoseState,-0.596757,-0.545447,Western Athletic,0.008117
+Nebraska,-0.276617,-0.592547,Big Twelve,0.010170
+SouthernMississippi,0.480054,0.196311,Conference USA,0.011681
+Tennessee,0.698904,0.568442,Southeastern,0.005947
+Stanford,-0.811025,-0.272429,Pacific Ten,0.011901
+WashingtonState,-0.922226,-0.061877,Pacific Ten,0.005523
+Temple,0.301557,0.216460,Big East,0.008171
+Navy,0.020290,0.191697,Independents,0.029161
+TexasA&M,-0.399976,-0.425576,Big Twelve,0.011510
+NotreDame,-0.187236,-0.173681,Independents,0.033533
+TexasElPaso,-0.538665,-0.361572,Western Athletic,0.006637
+Oklahoma,-0.371983,-0.352488,Big Twelve,0.007433
+Toledo,0.509426,-0.329766,Mid-American,0.008034
+Tulane,0.255934,0.154055,Conference USA,0.012378
+Mississippi,0.184613,0.494053,Southeastern,0.014200
+Tulsa,-0.349171,-0.190053,Western Athletic,0.020079
+NorthCarolina,0.085609,0.380460,Atlantic Coast,0.017157
+UtahState,-0.677998,0.285361,Independents,0.008620
+Army,0.134170,0.322243,Conference USA,0.016539
+Cincinnati,0.419337,-0.012147,Conference USA,0.023836
+AirForce,-0.476068,0.241469,Mountain West,0.013953
+Rutgers,0.142030,0.083812,Big East,0.005317
+Georgia,0.407081,0.750577,Southeastern,0.006927
+LouisianaState,0.549170,0.506839,Southeastern,0.006940
+LouisianaLafayette,0.007180,0.025627,Sun Belt,0.010385
+Texas,-0.322149,-0.163729,Big Twelve,0.014140
+Marshall,0.607507,-0.313322,Mid-American,0.009063
+MichiganState,0.179971,-0.585905,Big Ten,0.011781
+MiamiFlorida,-0.089579,0.222017,Big East,0.018287
+Missouri,-0.094075,-0.206944,Big Twelve,0.015927
+Clemson,-0.021053,0.606742,Atlantic Coast,0.013536
+NevadaLasVegas,-0.472347,0.042376,Mountain West,0.018819
+WakeForest,0.109061,0.790871,Atlantic Coast,0.004372
+Indiana,0.253492,-0.224661,Big Ten,0.020498
+OklahomaState,-0.133981,-0.256748,Big Twelve,0.010361
+OregonState,-1.000000,-0.216725,Pacific Ten,0.003002
+Maryland,0.057412,0.678252,Atlantic Coast,0.008957
+TexasChristian,-0.312631,-0.301849,Conference USA,0.014370
+California,-0.856314,-0.341027,Pacific Ten,0.007516
+AlabamaBirmingham,0.367196,0.124880,Conference USA,0.011582
+Arkansas,0.342982,0.585551,Southeastern,0.006498
+Hawaii,-0.359277,-0.473235,Western Athletic,0.010246
