@@ -1,0 +1,23 @@
+metric,value
+season,2000
+nodes,115
+edges,613
+connected_components,1
+diameter,4
+average_shortest_path,2.508162
+density,0.093516
+average_degree,10.66087
+top_clustering_1,WakeForest (0.666667)
+top_clustering_2,Virginia (0.644444)
+top_clustering_3,Clemson (0.622222)
+top_clustering_4,Rutgers (0.600000)
+top_clustering_5,OregonState (0.577778)
+top_betweenness_1,NotreDame (0.033533)
+top_betweenness_2,BrighamYoung (0.032490)
+top_betweenness_3,Navy (0.029161)
+top_betweenness_4,LouisianaTech (0.028823)
+top_betweenness_5,CentralMichigan (0.025187)
+conferences_in_data,12
+modularity_real_conferences,0.553973
+edges_inside_conferences,394
+share_edges_inside_conferences,0.642741
