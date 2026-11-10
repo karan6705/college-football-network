@@ -42,7 +42,7 @@ PNGs are saved at 300 dpi. Running the script twice gives byte-identical PNGs.
 2. Compute node positions with `nx.spring_layout(G, seed=42)`.
 3. Compute betweenness with `nx.betweenness_centrality(G)` (normalized, exact).
 4. Size each node by `25 + 475 * betweenness / max betweenness`, in points squared.
-5. Color each node by its conference. There are 8 hues in a fixed order, assigned to conferences alphabetically. The 9th through 16th conferences reuse the hues with a square marker, so each conference has its own color and shape pair. Independents are gray.
+5. Color each node by its conference. Conferences are taken in alphabetical order: the first 8 get circles in 8 base hues, and the 9th through 12th get squares in 4 darker hues. Each conference therefore has its own color and shape pair, which keeps neighbors like ACC and SEC apart. Independents are gray circles. The hex values are in `COLORS` in the script.
 6. Draw edges as thin light-gray lines. Label the 5 teams with the highest betweenness.
 7. The legend lists each conference with its team count and explains the node sizes.
 

@@ -35,10 +35,12 @@ CONF_2000 = {
     8: "Pacific Ten", 9: "Southeastern", 10: "Sun Belt", 11: "Western Athletic",
 }
 
-# Eight categorical hues in fixed order. With more than eight groups, the
-# marker shape changes so every group has a unique color + shape pair.
+# Categorical hues in fixed order: groups 1-8 are circles in the eight base
+# hues, groups 9-12 are squares in four darker hues, so neighbors like ACC and
+# SEC differ in both color and shape. Every group gets a unique color + shape pair.
 COLORS = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100",
-          "#e87ba4", "#008300", "#6250d6", "#e34948"]
+          "#e87ba4", "#008300", "#6250d6", "#e34948",
+          "#1c2f73", "#8a5a2b", "#0e6f7a", "#8a2a5c"]
 SHAPES = ["o", "s", "^", "D"]
 INDEPENDENT_COLOR = "#8c8c8c"
 EDGE_COLOR = "#bdbdbd"
@@ -75,7 +77,7 @@ def assign_styles(groups):
         if is_independent(g):
             styles[g] = (INDEPENDENT_COLOR, "o")
         else:
-            styles[g] = (COLORS[i % len(COLORS)], SHAPES[i // len(COLORS)])
+            styles[g] = (COLORS[i % len(COLORS)], SHAPES[(i // 8) % len(SHAPES)])
             i += 1
     return styles
 
