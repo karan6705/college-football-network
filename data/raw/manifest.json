@@ -1,0 +1,52 @@
+{
+ "games_2025_regular.json": {
+  "fetched_at": "2026-11-10T00:11:56+00:00",
+  "params": {
+   "seasonType": "regular",
+   "year": 2025
+  },
+  "records": 3745,
+  "url": "https://api.collegefootballdata.com/games"
+ },
+ "games_2026_regular.json": {
+  "fetched_at": "2026-11-10T00:11:53+00:00",
+  "params": {
+   "seasonType": "regular",
+   "year": 2026
+  },
+  "records": 3683,
+  "url": "https://api.collegefootballdata.com/games"
+ },
+ "teams_all_2025.json": {
+  "fetched_at": "2026-11-10T00:11:56+00:00",
+  "params": {
+   "year": 2025
+  },
+  "records": 679,
+  "url": "https://api.collegefootballdata.com/teams"
+ },
+ "teams_all_2026.json": {
+  "fetched_at": "2026-11-10T00:11:54+00:00",
+  "params": {
+   "year": 2026
+  },
+  "records": 682,
+  "url": "https://api.collegefootballdata.com/teams"
+ },
+ "teams_fbs_2025.json": {
+  "fetched_at": "2026-11-10T00:11:56+00:00",
+  "params": {
+   "year": 2025
+  },
+  "records": 136,
+  "url": "https://api.collegefootballdata.com/teams/fbs"
+ },
+ "teams_fbs_2026.json": {
+  "fetched_at": "2026-11-10T00:11:54+00:00",
+  "params": {
+   "year": 2026
+  },
+  "records": 138,
+  "url": "https://api.collegefootballdata.com/teams/fbs"
+ }
+}
