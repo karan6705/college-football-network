@@ -1,0 +1,2 @@
+season,communities,modularity,ARI,NMI,matches_networkx,matches_networkx_same_tiebreak,best_level,real_conferences,first_split_tied_edges
+2025,9,0.631645,0.960306,0.974567,True,True,8,11,1

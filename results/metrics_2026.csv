@@ -1,0 +1,23 @@
+metric,value
+season,2026
+nodes,138
+edges,761
+connected_components,1
+diameter,4
+average_shortest_path,2.575902
+density,0.080504
+average_degree,11.028986
+top_clustering_1,North Dakota State (0.600000)
+top_clustering_2,Texas State (0.533333)
+top_clustering_3,Washington State (0.511111)
+top_clustering_4,New Mexico (0.509091)
+top_clustering_5,San José State (0.500000)
+top_betweenness_1,Notre Dame (0.028924)
+top_betweenness_2,UConn (0.027391)
+top_betweenness_3,Texas (0.022931)
+top_betweenness_4,Oklahoma (0.022028)
+top_betweenness_5,Tulane (0.019902)
+conferences_in_data,11
+modularity_real_conferences,0.649858
+edges_inside_conferences,573
+share_edges_inside_conferences,0.752957
