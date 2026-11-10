@@ -19,6 +19,7 @@ python figures/make_figures.py <graph file> <season label> <conference attribute
 | Season | Command | Inputs |
 |---|---|---|
 | 2000 | `python figures/make_figures.py data/football.gml 2000 value` | `data/football.gml`, `results/gn_2000_communities.csv` |
+| 2025 | `python figures/make_figures.py data/football_2025.graphml 2025 conference_2025` | `data/football_2025.graphml`, `results/gn_2025_communities.csv` |
 | 2026 | `python figures/make_figures.py data/football_2026.graphml 2026 conference_2026` | `data/football_2026.graphml`, `results/gn_2026_communities.csv` |
 
 Optional flags: `--communities <csv>` to use a different community file, and `--outdir <folder>` to write somewhere else.
