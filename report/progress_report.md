@@ -13,31 +13,26 @@ We model the 2026 FBS regular season as a network: each team is a node and each 
 The 2026 and 2025 networks are built from the CollegeFootballData.com API by `data/build_network.py`.
 - **Filters:** only FBS vs FBS regular-season games are kept, and conference championship games are dropped so the seasons match Newman's 2000 network.
 - **Traceability:** raw API responses are saved in `data/raw/`, and every edge stores its game ID, so each edge traces back to a game.
-- **Node attributes:** school, 2026 and 2025 conference, moved (yes/no), and latitude/longitude.
-- **Edge attributes:** game ID, week, conference game (yes/no), and played (yes/no).
+- **Attributes:** each team has its school, 2026 and 2025 conference, moved (yes/no), and latitude/longitude. Each game has its game ID, week, conference game (yes/no), and played (yes/no).
 - **2000:** Newman's `football.gml`.
-
-| Check | 2026 | 2025 | 2000 |
-|---|---|---|---|
-| Teams | 138 | 136 | 115 |
-| Edges (unique matchups) | 761 | 752 | 613 |
-| Connected components | 1 | 1 | 1 |
-| Conference-game edges | 573 | 546 | |
-| Conference groups | 11 | 11 | 12 |
 
 The 2026 split of played to not-yet-played games is 562 / 199 as of the Nov 9 pull. No team is duplicated or missing a conference or location, and no edge is missing a game ID.
 
-### Metrics
+### Network metrics
 
-Computed by `analysis/metrics.py` and saved in `results/metrics_<season>.csv`.
+Counts come from `data/build_network.py`, and the metrics from `analysis/metrics.py` (saved in `results/metrics_<season>.csv`).
 
-| Metric | 2026 | 2025 | 2000 |
+| | 2026 | 2025 | 2000 |
 |---|---|---|---|
+| Teams (nodes) | 138 | 136 | 115 |
+| Edges (unique matchups) | 761 | 752 | 613 |
+| Connected components | 1 | 1 | 1 |
+| Conference groups | 11 | 11 | 12 |
 | Diameter | 4 | 4 | 4 |
 | Average shortest path | 2.576 | 2.516 | 2.508 |
 | Density | 0.0805 | 0.0819 | 0.0935 |
 | Average degree | 11.03 | 11.06 | 10.66 |
-| Share of edges inside conferences | 75.3% | 73.0% | 64.3% |
+| Edges inside conferences | 573 (75.3%) | 549 (73.0%) | 394 (64.3%) |
 | Modularity of real conferences | 0.650 | 0.623 | 0.554 |
 
 - **Top 5 betweenness, 2026:** Notre Dame (0.0289), UConn (0.0274), Texas (0.0229), Oklahoma (0.0220), Tulane (0.0199).
@@ -65,22 +60,18 @@ In 2026 the schedule alone recovers the conferences almost exactly. Every confer
 
 `figures/make_figures.py` makes figures (a) and (b) for any season with one command. Every figure has a title and a legend, is saved at 300 dpi, and uses a fixed layout seed (42). The steps to reproduce them are in `figures/README.md`.
 
-![Figure (a)](../figures/fig_a_2026_conferences.png)
+![Figures (a) and (b), 2026](../figures/fig_ab_2026_panel.png)
 
-**Figure (a).** 2026 spring layout, colored by conference, with node size showing betweenness. The conferences form separate clusters, and the independents sit between them.
-
-![Figure (b)](../figures/fig_b_2026_gn_communities.png)
-
-**Figure (b).** The same positions, colored by Girvan-Newman community. Each community takes the color of its majority conference. Outlined teams belong to a different conference than their community's majority: only Notre Dame (placed with the ACC) and UConn (placed with the Sun Belt).
+**Figures (a) and (b).** Left: the 2026 spring layout, colored by conference, with node size showing betweenness. The conferences form separate clusters, and the independents sit between them. Right: the same positions, colored by Girvan-Newman community, where each community takes the color of its majority conference. Outlined teams belong to a different conference than their community's majority: only Notre Dame (placed with the ACC) and UConn (placed with the Sun Belt). Full-size versions of each figure are in `figures/`.
 
 ## 3. Challenges and changes
 
 - **2025 edge count.** The proposal expected 755 edges for 2025. That count included the 9 conference championship games, which the API labels as regular season. We drop them to match the 2000 network. Three of them were first meetings, so 2025 has 752 edges.
 - **Repeat game.** Oregon State and Washington State met twice in 2025. As the only two Pac-12 teams that year, they played a home-and-home series. Both games are real regular-season games, so both game IDs are kept on one edge.
+- **Two ways to count conference games.** In 2025 the API marks 546 edges as conference games, while 549 edges join two teams from the same conference. The difference is three games between same-conference teams that were scheduled as non-conference games: Army vs Navy, Arizona vs Kansas State, and NC State vs Virginia. The metrics table uses the same-conference count. In 2026 the two counts agree (573).
 - **Independents.** Notre Dame and UConn are scored as one "FBS Independents" group, as in Newman's file. Two teams cannot form a community, so they always count against ARI and NMI.
 - **New FBS schools.** North Dakota State and Sacramento State count as movers because they are new to FBS. Only 9 of the 11 movers appear in both 2025 and 2026, which affects the mover comparison and figure (d).
 - **Color.** With 11 or 12 conference groups, neighboring conferences shared similar colors. Conferences 9 to 12 now use darker hues and a square marker.
-- **Setup.** Homebrew Python blocks system-wide installs, so we use a project virtual environment. The API key is kept out of the repo, and the raw responses are committed so nobody needs a key to rebuild.
 
 ## 4. Remaining work and revised timeline
 

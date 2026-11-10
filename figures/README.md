@@ -33,6 +33,7 @@ Optional flags: `--communities <csv>` to use a different community file, and `--
 | `fig_a_<season>_conferences.png` | Figure (a) |
 | `fig_b_<season>_gn_communities.png` | Figure (b). Only made if `results/gn_<season>_communities.csv` exists |
 | `fig_b_<season>_misplaced.csv` | The teams outlined in figure (b), each with its conference and its community's majority conference |
+| `fig_ab_<season>_panel.png` | Figures (a) and (b) side by side with one shared legend, sized for a printed page (used in the progress report). Only made when figure (b) is made |
 | `layout_<season>.csv` | Node positions and betweenness, so later figures can reuse the same layout |
 
 PNGs are saved at 300 dpi. Running the script twice gives byte-identical PNGs.

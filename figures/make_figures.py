@@ -82,24 +82,24 @@ def assign_styles(groups):
     return styles
 
 
-def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None):
+def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None, scale=1.0):
     outline = outline or set()
     for (color, shape), nodes in nodes_by_style.items():
         if not nodes:
             continue
         ax.scatter(
             [pos[n][0] for n in nodes], [pos[n][1] for n in nodes],
-            s=[sizes[n] for n in nodes], c=color, marker=shape,
+            s=[sizes[n] * scale for n in nodes], c=color, marker=shape,
             edgecolors=["black" if n in outline else "white" for n in nodes],
-            linewidths=[2.2 if n in outline else 0.8 for n in nodes],
+            linewidths=[(2.2 if n in outline else 0.8) * scale ** 0.5 for n in nodes],
             zorder=3,
         )
 
 
-def label_nodes(ax, G, pos, nodes):
+def label_nodes(ax, G, pos, nodes, fontsize=7):
     for n in nodes:
         x, y = pos[n]
-        ax.text(x, y + 0.035, team_name(G, n), fontsize=7, ha="center", va="bottom",
+        ax.text(x, y + 0.035, team_name(G, n), fontsize=fontsize, ha="center", va="bottom",
                 path_effects=TEXT_HALO, zorder=4)
 
 
@@ -216,6 +216,47 @@ def figure_b(G, pos, conf, sizes, season, community, outdir):
         for n in sorted(misplaced, key=lambda n: team_name(G, n)):
             w.writerow([team_name(G, n), conf[n], community[n], majority[community[n]]])
     print(f"Saved {out_csv} ({len(misplaced)} teams outlined)")
+    return groups, majority, comm_style, misplaced
+
+
+def figure_panel(G, pos, conf, betweenness, sizes, season, gn, outdir):
+    """Figures (a) and (b) side by side with one shared legend, sized for a printed page."""
+    groups, majority, comm_style, misplaced = gn
+    confs = sorted(set(conf.values()), key=lambda c: (is_independent(c), c))
+    styles = assign_styles(confs)
+    scale = 0.3
+
+    fig, (ax_a, ax_b) = plt.subplots(1, 2, figsize=(12, 6.6))
+    for ax in (ax_a, ax_b):
+        nx.draw_networkx_edges(G, pos, ax=ax, edge_color=EDGE_COLOR, width=0.3, alpha=0.5)
+        ax.axis("off")
+    draw_nodes(ax_a, G, pos, {styles[c]: [n for n in G if conf[n] == c] for c in confs},
+               sizes, scale=scale)
+    label_nodes(ax_a, G, pos, sorted(G, key=lambda n: betweenness[n], reverse=True)[:5], fontsize=8)
+    draw_nodes(ax_b, G, pos, {comm_style[c]: groups[c] for c in groups}, sizes,
+               outline=misplaced, scale=scale)
+    label_nodes(ax_b, G, pos, sorted(misplaced, key=lambda n: team_name(G, n)), fontsize=8)
+    ax_a.set_title("(a) Colored by conference", fontsize=12)
+    ax_b.set_title(f"(b) Colored by Girvan-Newman community ({len(groups)} communities)", fontsize=12)
+
+    handles = [legend_marker(f"{c} ({sum(conf[n] == c for n in G)})", *styles[c]) for c in confs]
+    for c in sorted(groups, key=lambda c: (-len(groups[c]), str(c))):
+        if comm_style[c] != styles[majority[c]]:
+            handles.append(legend_marker(f"(b) community {c}, mostly {majority[c]}", *comm_style[c]))
+    handles.append(legend_marker(f"(b) outlined: conference differs from its\n"
+                                 f"community's majority ({len(misplaced)} teams)",
+                                 "white", "o", edge="black", width=1.8))
+    fig.legend(handles=handles, loc="lower center", ncol=4, fontsize=10, frameon=False,
+               title="Color = conference in (a), majority conference of the community in (b). "
+                     "Node size = betweenness. Labeled in (a): top 5 betweenness.",
+               title_fontsize=10, bbox_to_anchor=(0.5, -0.01))
+    fig.suptitle(f"{season} college football schedule network: {G.number_of_nodes()} teams, "
+                 f"{G.number_of_edges()} games, spring layout (seed {SEED})", fontsize=14)
+    fig.tight_layout(rect=(0, 0.16, 1, 1))
+    out_path = os.path.join(outdir, f"fig_ab_{season}_panel.png")
+    fig.savefig(out_path, dpi=DPI, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+    print(f"Saved {out_path}")
 
 
 def main():
@@ -247,7 +288,8 @@ def main():
 
     comm_path = args.communities or os.path.join("results", f"gn_{args.season}_communities.csv")
     if os.path.exists(comm_path):
-        figure_b(G, pos, conf, sizes, args.season, read_communities(comm_path, G), args.outdir)
+        gn = figure_b(G, pos, conf, sizes, args.season, read_communities(comm_path, G), args.outdir)
+        figure_panel(G, pos, conf, betweenness, sizes, args.season, gn, args.outdir)
     else:
         print(f"Skipping figure (b): {comm_path} not found yet")
 
