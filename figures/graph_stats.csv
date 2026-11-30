@@ -1,0 +1,4 @@
+season,nodes,edges,density,degree_min,degree_max,degree_mean,degree_std,max_over_mean_degree,avg_clustering,transitivity,random_avg_clustering,clustering_ratio,avg_shortest_path,random_avg_shortest_path,path_ratio,small_world_sigma,diameter,random_graphs,random_graphs_connected
+2000,115,613,0.0935,7,12,10.66,0.88,1.13,0.403,0.407,0.093,4.35,2.508,2.242,1.12,3.89,4,50,50
+2025,136,752,0.0819,10,12,11.06,0.29,1.09,0.317,0.317,0.083,3.84,2.516,2.293,1.1,3.5,4,50,50
+2026,138,761,0.0805,10,12,11.03,0.4,1.09,0.359,0.356,0.081,4.43,2.576,2.302,1.12,3.96,4,50,50

@@ -1,0 +1,781 @@
+{
+ "2025": {
+  "raw_games": 3745,
+  "not_both_fbs": 2983,
+  "both_fbs_games": 762,
+  "games_kept": 753,
+  "games_dropped_after_fbs_filter": 9,
+  "teams": 136,
+  "edges": 752,
+  "components": 1,
+  "conference_groups": 11,
+  "api_conference_game_edges": 546,
+  "movers": 9,
+  "diameter": 4,
+  "avg_shortest_path": 2.516,
+  "density": 0.0819,
+  "avg_degree": 11.06,
+  "edges_inside_conferences": 549,
+  "share_inside_pct": 73.0,
+  "modularity_real": 0.623,
+  "conferences_in_data": 11,
+  "top_betweenness": [
+   [
+    "Notre Dame",
+    0.025,
+    "FBS Independents"
+   ],
+   [
+    "UConn",
+    0.0216,
+    "FBS Independents"
+   ],
+   [
+    "Oregon State",
+    0.0208,
+    "Pac-12"
+   ],
+   [
+    "Washington State",
+    0.0208,
+    "Pac-12"
+   ],
+   [
+    "Texas",
+    0.0207,
+    "SEC"
+   ]
+  ],
+  "top_clustering": [
+   [
+    "Arizona",
+    0.436,
+    "Big 12"
+   ],
+   [
+    "Army",
+    0.418,
+    "American Athletic"
+   ],
+   [
+    "Kansas State",
+    0.418,
+    "Big 12"
+   ],
+   [
+    "Navy",
+    0.418,
+    "American Athletic"
+   ],
+   [
+    "Oklahoma State",
+    0.418,
+    "Big 12"
+   ]
+  ],
+  "gn_communities": 9,
+  "gn_modularity": 0.632,
+  "ari": 0.96,
+  "nmi": 0.975,
+  "first_split_matches_networkx": true,
+  "gn_edges_removed_total": 195,
+  "gn_tied_removals": 3,
+  "misplaced": 4,
+  "misplaced_teams": [
+   [
+    "Notre Dame",
+    "FBS Independents",
+    "ACC"
+   ],
+   [
+    "Oregon State",
+    "Pac-12",
+    "ACC"
+   ],
+   [
+    "UConn",
+    "FBS Independents",
+    "American Athletic"
+   ],
+   [
+    "Washington State",
+    "Pac-12",
+    "ACC"
+   ]
+  ],
+  "conference_sizes": {
+   "ACC": 17,
+   "American Athletic": 14,
+   "Big 12": 16,
+   "Big Ten": 18,
+   "Conference USA": 12,
+   "FBS Independents": 2,
+   "Mid-American": 13,
+   "Mountain West": 12,
+   "Pac-12": 2,
+   "SEC": 16,
+   "Sun Belt": 14
+  },
+  "median_conf_game_miles": 507,
+  "median_nonconf_game_miles": 568,
+  "conf_games_geo": 549,
+  "nonconf_games_geo": 203,
+  "stats": {
+   "nodes": 136,
+   "edges": 752,
+   "density": 0.0819,
+   "degree_min": 10,
+   "degree_max": 12,
+   "degree_mean": 11.06,
+   "degree_std": 0.29,
+   "max_over_mean_degree": 1.09,
+   "avg_clustering": 0.317,
+   "transitivity": 0.317,
+   "random_avg_clustering": 0.083,
+   "clustering_ratio": 3.84,
+   "avg_shortest_path": 2.516,
+   "random_avg_shortest_path": 2.293,
+   "path_ratio": 1.1,
+   "small_world_sigma": 3.5,
+   "diameter": 4,
+   "random_graphs": 50,
+   "random_graphs_connected": 50
+  },
+  "degree_counts": {
+   "10": 2,
+   "11": 124,
+   "12": 10
+  }
+ },
+ "2026": {
+  "raw_games": 3683,
+  "not_both_fbs": 2922,
+  "both_fbs_games": 761,
+  "games_kept": 761,
+  "games_dropped_after_fbs_filter": 0,
+  "teams": 138,
+  "edges": 761,
+  "components": 1,
+  "conference_groups": 11,
+  "api_conference_game_edges": 573,
+  "movers": 11,
+  "played_edges": 562,
+  "diameter": 4,
+  "avg_shortest_path": 2.576,
+  "density": 0.0805,
+  "avg_degree": 11.03,
+  "edges_inside_conferences": 573,
+  "share_inside_pct": 75.3,
+  "modularity_real": 0.65,
+  "conferences_in_data": 11,
+  "top_betweenness": [
+   [
+    "Notre Dame",
+    0.0289,
+    "FBS Independents"
+   ],
+   [
+    "UConn",
+    0.0274,
+    "FBS Independents"
+   ],
+   [
+    "Texas",
+    0.0229,
+    "SEC"
+   ],
+   [
+    "Oklahoma",
+    0.022,
+    "SEC"
+   ],
+   [
+    "Tulane",
+    0.0199,
+    "American Athletic"
+   ]
+  ],
+  "top_clustering": [
+   [
+    "North Dakota State",
+    0.6,
+    "Mountain West"
+   ],
+   [
+    "Texas State",
+    0.533,
+    "Pac-12"
+   ],
+   [
+    "Washington State",
+    0.511,
+    "Pac-12"
+   ],
+   [
+    "New Mexico",
+    0.509,
+    "Mountain West"
+   ],
+   [
+    "San Jos\u00e9 State",
+    0.5,
+    "Mountain West"
+   ]
+  ],
+  "gn_communities": 10,
+  "gn_modularity": 0.658,
+  "ari": 0.981,
+  "nmi": 0.986,
+  "first_split_matches_networkx": true,
+  "gn_edges_removed_total": 182,
+  "gn_tied_removals": 4,
+  "misplaced": 2,
+  "misplaced_teams": [
+   [
+    "Notre Dame",
+    "FBS Independents",
+    "ACC"
+   ],
+   [
+    "UConn",
+    "FBS Independents",
+    "Sun Belt"
+   ]
+  ],
+  "conference_sizes": {
+   "ACC": 17,
+   "American Athletic": 14,
+   "Big 12": 16,
+   "Big Ten": 18,
+   "Conference USA": 10,
+   "FBS Independents": 2,
+   "Mid-American": 13,
+   "Mountain West": 10,
+   "Pac-12": 8,
+   "SEC": 16,
+   "Sun Belt": 14
+  },
+  "modularity_by_communities": [
+   [
+    2,
+    0.278
+   ],
+   [
+    3,
+    0.333
+   ],
+   [
+    4,
+    0.405
+   ],
+   [
+    5,
+    0.565
+   ],
+   [
+    6,
+    0.61
+   ],
+   [
+    7,
+    0.624
+   ],
+   [
+    8,
+    0.643
+   ],
+   [
+    9,
+    0.652
+   ],
+   [
+    10,
+    0.658
+   ],
+   [
+    11,
+    0.656
+   ]
+  ],
+  "median_conf_game_miles": 535,
+  "median_nonconf_game_miles": 455,
+  "conf_games_geo": 573,
+  "nonconf_games_geo": 188,
+  "mwc_longest_game": [
+   4188,
+   [
+    "Hawai'i",
+    "Northern Illinois"
+   ]
+  ],
+  "stats": {
+   "nodes": 138,
+   "edges": 761,
+   "density": 0.0805,
+   "degree_min": 10,
+   "degree_max": 12,
+   "degree_mean": 11.03,
+   "degree_std": 0.4,
+   "max_over_mean_degree": 1.09,
+   "avg_clustering": 0.359,
+   "transitivity": 0.356,
+   "random_avg_clustering": 0.081,
+   "clustering_ratio": 4.43,
+   "avg_shortest_path": 2.576,
+   "random_avg_shortest_path": 2.302,
+   "path_ratio": 1.12,
+   "small_world_sigma": 3.96,
+   "diameter": 4,
+   "random_graphs": 50,
+   "random_graphs_connected": 50
+  },
+  "degree_counts": {
+   "10": 9,
+   "11": 116,
+   "12": 13
+  }
+ },
+ "2000": {
+  "teams": 115,
+  "edges": 613,
+  "components": 1,
+  "diameter": 4,
+  "avg_shortest_path": 2.508,
+  "density": 0.0935,
+  "avg_degree": 10.66,
+  "edges_inside_conferences": 394,
+  "share_inside_pct": 64.3,
+  "modularity_real": 0.554,
+  "conferences_in_data": 12,
+  "top_betweenness": [
+   [
+    "Notre Dame",
+    0.0335,
+    "Independents"
+   ],
+   [
+    "Brigham Young",
+    0.0325,
+    "Mountain West"
+   ],
+   [
+    "Navy",
+    0.0292,
+    "Independents"
+   ],
+   [
+    "Louisiana Tech",
+    0.0288,
+    "Western Athletic"
+   ],
+   [
+    "Central Michigan",
+    0.0252,
+    "Mid-American"
+   ]
+  ],
+  "top_clustering": [
+   [
+    "Wake Forest",
+    0.667,
+    "Atlantic Coast"
+   ],
+   [
+    "Virginia",
+    0.644,
+    "Atlantic Coast"
+   ],
+   [
+    "Clemson",
+    0.622,
+    "Atlantic Coast"
+   ],
+   [
+    "Rutgers",
+    0.6,
+    "Big East"
+   ],
+   [
+    "Oregon State",
+    0.578,
+    "Pacific Ten"
+   ]
+  ],
+  "gn_communities": 10,
+  "gn_modularity": 0.6,
+  "ari": 0.778,
+  "nmi": 0.879,
+  "first_split_matches_networkx": true,
+  "gn_edges_removed_total": 191,
+  "gn_tied_removals": 16,
+  "misplaced": 19,
+  "misplaced_teams": [
+   [
+    "AirForce",
+    "Mountain West",
+    "Pacific Ten"
+   ],
+   [
+    "BoiseState",
+    "Western Athletic",
+    "Sun Belt"
+   ],
+   [
+    "BrighamYoung",
+    "Mountain West",
+    "Pacific Ten"
+   ],
+   [
+    "CentralFlorida",
+    "Independents",
+    "Mid-American"
+   ],
+   [
+    "ColoradoState",
+    "Mountain West",
+    "Pacific Ten"
+   ],
+   [
+    "Connecticut",
+    "Independents",
+    "Mid-American"
+   ],
+   [
+    "LouisianaLafayette",
+    "Sun Belt",
+    "Southeastern"
+   ],
+   [
+    "LouisianaMonroe",
+    "Sun Belt",
+    "Southeastern"
+   ],
+   [
+    "LouisianaTech",
+    "Western Athletic",
+    "Southeastern"
+   ],
+   [
+    "MiddleTennesseeState",
+    "Sun Belt",
+    "Southeastern"
+   ],
+   [
+    "Navy",
+    "Independents",
+    "Big East"
+   ],
+   [
+    "NevadaLasVegas",
+    "Mountain West",
+    "Pacific Ten"
+   ],
+   [
+    "NewMexico",
+    "Mountain West",
+    "Pacific Ten"
+   ],
+   [
+    "NotreDame",
+    "Independents",
+    "Big Twelve"
+   ],
+   [
+    "SanDiegoState",
+    "Mountain West",
+    "Pacific Ten"
+   ],
+   [
+    "TexasChristian",
+    "Conference USA",
+    "Western Athletic"
+   ],
+   [
+    "Utah",
+    "Mountain West",
+    "Pacific Ten"
+   ],
+   [
+    "UtahState",
+    "Independents",
+    "Sun Belt"
+   ],
+   [
+    "Wyoming",
+    "Mountain West",
+    "Pacific Ten"
+   ]
+  ],
+  "conference_sizes": {
+   "Atlantic Coast": 9,
+   "Big East": 8,
+   "Big Ten": 11,
+   "Big Twelve": 12,
+   "Conference USA": 10,
+   "Independents": 5,
+   "Mid-American": 13,
+   "Mountain West": 8,
+   "Pacific Ten": 10,
+   "Southeastern": 12,
+   "Sun Belt": 7,
+   "Western Athletic": 10
+  },
+  "mwc_in_pac10_community": 8,
+  "mwc_teams": 8,
+  "sunbelt_in_sec_community": 3,
+  "sunbelt_teams": 7,
+  "stats": {
+   "nodes": 115,
+   "edges": 613,
+   "density": 0.0935,
+   "degree_min": 7,
+   "degree_max": 12,
+   "degree_mean": 10.66,
+   "degree_std": 0.88,
+   "max_over_mean_degree": 1.13,
+   "avg_clustering": 0.403,
+   "transitivity": 0.407,
+   "random_avg_clustering": 0.093,
+   "clustering_ratio": 4.35,
+   "avg_shortest_path": 2.508,
+   "random_avg_shortest_path": 2.242,
+   "path_ratio": 1.12,
+   "small_world_sigma": 3.89,
+   "diameter": 4,
+   "random_graphs": 50,
+   "random_graphs_connected": 50
+  },
+  "degree_counts": {
+   "7": 1,
+   "8": 3,
+   "9": 5,
+   "10": 28,
+   "11": 66,
+   "12": 12
+  }
+ },
+ "by_conference": {
+  "ACC": {
+   "2025": {
+    "teams": 17,
+    "games": 69,
+    "median": 516,
+    "longest": 2684
+   },
+   "2026": {
+    "teams": 17,
+    "games": 74,
+    "median": 604,
+    "longest": 2565
+   }
+  },
+  "American Athletic": {
+   "2025": {
+    "teams": 14,
+    "games": 57,
+    "median": 686,
+    "longest": 1601
+   },
+   "2026": {
+    "teams": 14,
+    "games": 57,
+    "median": 657,
+    "longest": 1444
+   }
+  },
+  "Big 12": {
+   "2025": {
+    "teams": 16,
+    "games": 73,
+    "median": 766,
+    "longest": 1901
+   },
+   "2026": {
+    "teams": 16,
+    "games": 72,
+    "median": 837,
+    "longest": 1901
+   }
+  },
+  "Big Ten": {
+   "2025": {
+    "teams": 18,
+    "games": 81,
+    "median": 623,
+    "longest": 2460
+   },
+   "2026": {
+    "teams": 18,
+    "games": 81,
+    "median": 550,
+    "longest": 2426
+   }
+  },
+  "Conference USA": {
+   "2025": {
+    "teams": 12,
+    "games": 48,
+    "median": 673,
+    "longest": 1799
+   },
+   "2026": {
+    "teams": 10,
+    "games": 40,
+    "median": 641,
+    "longest": 1796
+   }
+  },
+  "Mid-American": {
+   "2025": {
+    "teams": 13,
+    "games": 52,
+    "median": 199,
+    "longest": 831
+   },
+   "2026": {
+    "teams": 13,
+    "games": 52,
+    "median": 231,
+    "longest": 2548
+   }
+  },
+  "Mountain West": {
+   "2025": {
+    "teams": 12,
+    "games": 48,
+    "median": 611,
+    "longest": 3341
+   },
+   "2026": {
+    "teams": 10,
+    "games": 41,
+    "median": 912,
+    "longest": 4188
+   }
+  },
+  "Pac-12": {
+   "2025": {
+    "teams": 2,
+    "games": 1,
+    "median": 331,
+    "longest": 331
+   },
+   "2026": {
+    "teams": 8,
+    "games": 28,
+    "median": 718,
+    "longest": 1712
+   }
+  },
+  "SEC": {
+   "2025": {
+    "teams": 16,
+    "games": 64,
+    "median": 412,
+    "longest": 937
+   },
+   "2026": {
+    "teams": 16,
+    "games": 72,
+    "median": 381,
+    "longest": 959
+   }
+  },
+  "Sun Belt": {
+   "2025": {
+    "teams": 14,
+    "games": 56,
+    "median": 357,
+    "longest": 1235
+   },
+   "2026": {
+    "teams": 14,
+    "games": 56,
+    "median": 321,
+    "longest": 975
+   }
+  }
+ },
+ "movers": {
+  "total": 11,
+  "in_both_seasons": 9,
+  "new_to_fbs": [
+   "North Dakota State",
+   "Sacramento State"
+  ],
+  "with_old_conf_2025": 9,
+  "with_new_conf_2026": 11,
+  "to_pac12": [
+   "Boise State",
+   "Colorado State",
+   "Fresno State",
+   "San Diego State",
+   "Texas State",
+   "Utah State"
+  ],
+  "list": [
+   [
+    "Boise State",
+    "Mountain West",
+    "Pac-12"
+   ],
+   [
+    "Colorado State",
+    "Mountain West",
+    "Pac-12"
+   ],
+   [
+    "Fresno State",
+    "Mountain West",
+    "Pac-12"
+   ],
+   [
+    "Louisiana Tech",
+    "Conference USA",
+    "Sun Belt"
+   ],
+   [
+    "North Dakota State",
+    "Not FBS (MVFC)",
+    "Mountain West"
+   ],
+   [
+    "Northern Illinois",
+    "Mid-American",
+    "Mountain West"
+   ],
+   [
+    "Sacramento State",
+    "Not FBS (Big Sky)",
+    "Mid-American"
+   ],
+   [
+    "San Diego State",
+    "Mountain West",
+    "Pac-12"
+   ],
+   [
+    "Texas State",
+    "Sun Belt",
+    "Pac-12"
+   ],
+   [
+    "UTEP",
+    "Conference USA",
+    "Mountain West"
+   ],
+   [
+    "Utah State",
+    "Mountain West",
+    "Pac-12"
+   ]
+  ]
+ },
+ "scale_free_reference": {
+  "seed": 42,
+  "nodes": 138,
+  "edges": 792,
+  "degree_min": 6,
+  "degree_max": 53
+ }
+}

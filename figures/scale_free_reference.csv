@@ -1,0 +1,2 @@
+model,seed,nodes,edges,degree_min,degree_max
+barabasi_albert,42,138,792,6,53
