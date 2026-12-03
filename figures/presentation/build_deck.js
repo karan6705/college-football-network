@@ -496,4 +496,38 @@ s.addNotes([
   "Thank you. We're happy to take questions.",
 ].join("\n"));
 
+// 16. References
+s = content("References", "Karan", S3, null);
+const refs = [
+  ["Data", [
+    "CollegeFootballData.com API: 2025 and 2026 games and teams. https://collegefootballdata.com",
+    "Girvan, M. and Newman, M. E. J. American football network (2000 season), football.gml. https://websites.umich.edu/~mejn/netdata/",
+    "US Atlas TopoJSON 3.0.1 (state outlines, from U.S. Census Bureau data). https://github.com/topojson/us-atlas",
+  ]],
+  ["Methods", [
+    "Girvan, M. and Newman, M. E. J. (2002). Community structure in social and biological networks. PNAS 99, 7821–7826.",
+    "Watts, D. J. and Strogatz, S. H. (1998). Collective dynamics of \"small-world\" networks. Nature 393, 440–442.",
+    "Barabási, A.-L. and Albert, R. (1999). Emergence of scaling in random networks. Science 286, 509–512.",
+    "Humphries, M. D. and Gurney, K. (2008). Network \"small-world-ness\". PLoS ONE 3(4), e0002051.",
+    "Brandes, U. (2001). A faster algorithm for betweenness centrality. J. Mathematical Sociology 25(2), 163–177.",
+  ]],
+  ["Software", [
+    "Hagberg, A., Schult, D. and Swart, P. (2008). Exploring network structure, dynamics, and function using NetworkX. Proc. SciPy 2008.",
+    "Pedregosa, F. et al. (2011). Scikit-learn: Machine learning in Python. JMLR 12, 2825–2830.",
+    "Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. Computing in Science & Engineering 9(3), 90–95.",
+  ]],
+];
+let ry = 1.35;
+refs.forEach(([head, items]) => {
+  s.addText(head, { x: 0.6, y: ry, w: 12.1, h: 0.36, isTextBox: true, margin: 0, fontSize: 16, bold: true, color: C.green });
+  ry += 0.4;
+  s.addText(items.map((t, i) => ({ text: t, options: { bullet: true, breakLine: i < items.length - 1, paraSpaceAfter: 3 } })),
+    { x: 0.6, y: ry, w: 12.1, h: items.length * 0.33 + 0.05, isTextBox: true, margin: 0, fontSize: 13, color: C.ink, valign: "top" });
+  ry += items.length * 0.33 + 0.25;
+});
+s.addNotes([
+  "KARAN · reference slide, shown after the talk (not timed)",
+  "No need to read this slide. Leave it up during questions, or show it briefly after the thank-you slide.",
+].join("\n"));
+
 pres.writeFile({ fileName: OUT }).then(() => console.log("wrote", OUT));

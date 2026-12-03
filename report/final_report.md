@@ -192,8 +192,10 @@ Each member wrote and checked their own sections.
 - Barabási, A.-L., and Albert, R. (1999). Emergence of scaling in random networks. *Science* 286, 509–512.
 - CollegeFootballData.com API. https://collegefootballdata.com
 - Girvan, M., and Newman, M. E. J. (2002). Community structure in social and biological networks. *PNAS* 99, 7821–7826.
+- Newman, M. E. J. Network data: American College football (`football.gml`). https://websites.umich.edu/~mejn/netdata/
 - Brandes, U. (2001). A faster algorithm for betweenness centrality. *Journal of Mathematical Sociology* 25(2), 163–177.
 - Hagberg, A., Schult, D., and Swart, P. (2008). Exploring network structure, dynamics, and function using NetworkX. *Proc. SciPy 2008*.
+- Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. *Computing in Science & Engineering* 9(3), 90–95.
 - Humphries, M. D., and Gurney, K. (2008). Network "small-world-ness": a quantitative method for determining canonical network equivalence. *PLoS ONE* 3(4), e0002051.
 - Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. *JMLR* 12, 2825–2830.
 - US Atlas TopoJSON 3.0.1 (state boundaries from the U.S. Census Bureau). https://github.com/topojson/us-atlas
