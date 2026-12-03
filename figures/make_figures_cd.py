@@ -30,7 +30,7 @@ import matplotlib.pyplot as plt
 import networkx as nx
 from matplotlib.lines import Line2D
 
-from make_figures import (DPI, SEED, TEXT_HALO, assign_styles, draw_nodes, is_independent,
+from make_figures import (DPI, SEED, TEXT_HALO, assign_styles, draw_nodes, is_independent, place_labels,
                           legend_marker, load_graph, read_communities, team_name)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -220,29 +220,6 @@ def community_majority(G, attr, community):
     return {n: majority[community[n]] for n in G}
 
 
-def place_labels(fig, ax, items):
-    """Put each label at the first nearby offset that doesn't overlap a label already placed."""
-    offsets = [(0, 0.045), (0, -0.06), (0.1, 0.02), (-0.1, 0.02), (0.1, -0.05), (-0.1, -0.05),
-               (0, 0.1), (0, -0.11), (0.16, 0.06), (-0.16, 0.06), (0.16, -0.08), (-0.16, -0.08)]
-    renderer = fig.canvas.get_renderer()
-    placed = []
-    for (x, y), name in sorted(items, key=lambda it: -it[0][1]):
-        for dx, dy in offsets:
-            t = ax.text(x + dx, y + dy, name, fontsize=9, ha="center", va="center",
-                        fontweight="bold", path_effects=TEXT_HALO, zorder=5)
-            box = t.get_window_extent(renderer).expanded(1.05, 1.15)
-            if not any(box.overlaps(b) for b in placed):
-                break
-            t.remove()
-        else:
-            t = ax.text(x, y + 0.045, name, fontsize=9, ha="center", va="center",
-                        fontweight="bold", path_effects=TEXT_HALO, zorder=5)
-            box = t.get_window_extent(renderer)
-        if (dx, dy) != (0, 0.045):
-            ax.plot([x, x + dx * 0.8], [y, y + dy * 0.8], color="#555", lw=0.6, zorder=4)
-        placed.append(box)
-
-
 def figure_d(seasons):
     """Figure (d): 2025 and 2026 side by side, colored by community majority conference, movers outlined and labeled; saves fig_d_movers.csv."""
     confs = set()
@@ -272,7 +249,7 @@ def figure_d(seasons):
         by_style = {}
         for n in G:
             by_style.setdefault(styles[land[n]], []).append(n)
-        draw_nodes(ax, G, pos, by_style, sizes, outline=set(movers), scale=0.35)
+        draw_nodes(ax, G, pos, by_style, sizes, outline=set(movers), scale=0.35, outline_lw=4.0)
         place_labels(fig, ax, [(pos[n], team_name(G, n)) for n in movers])
         ax.set_title(f"{season}: {len(movers)} movers outlined "
                      f"({'before' if season == '2025' else 'after'} realignment)", fontsize=13)

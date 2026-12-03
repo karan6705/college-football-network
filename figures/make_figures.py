@@ -15,6 +15,7 @@ See figures/README.md for details.
 import argparse
 import csv
 import os
+import re
 from collections import Counter
 
 import matplotlib
@@ -57,8 +58,11 @@ def load_graph(path):
 
 
 def team_name(G, n):
-    """Return the display name of node n (the "school" attribute, or the node id for 2000)."""
-    return str(G.nodes[n].get("school", n))
+    """Return the display name of node n: the "school" attribute, or for 2000 the node id with spaces
+    added between words (Newman's file writes "BrighamYoung" for Brigham Young)."""
+    if "school" in G.nodes[n]:
+        return str(G.nodes[n]["school"])
+    return re.sub(r"(?<=[a-z])(?=[A-Z])", " ", str(n))
 
 
 def conference(G, n, attr):
@@ -86,8 +90,9 @@ def assign_styles(groups):
     return styles
 
 
-def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None, scale=1.0):
-    """Scatter nodes grouped by (color, shape); outlined nodes get a thick black edge; scale shrinks sizes for small panels."""
+def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None, scale=1.0, outline_lw=2.2):
+    """Scatter nodes grouped by (color, shape); outlined nodes get a black edge of width outline_lw
+    (shrunk with scale); scale shrinks sizes for small panels."""
     outline = outline or set()
     for (color, shape), nodes in nodes_by_style.items():
         if not nodes:
@@ -96,7 +101,7 @@ def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None, scale=1.0):
             [pos[n][0] for n in nodes], [pos[n][1] for n in nodes],
             s=[sizes[n] * scale for n in nodes], c=color, marker=shape,
             edgecolors=["black" if n in outline else "white" for n in nodes],
-            linewidths=[(2.2 if n in outline else 0.8) * scale ** 0.5 for n in nodes],
+            linewidths=[(outline_lw if n in outline else 0.8) * scale ** 0.5 for n in nodes],
             zorder=3,
         )
 
@@ -107,6 +112,33 @@ def label_nodes(ax, G, pos, nodes, fontsize=7):
         x, y = pos[n]
         ax.text(x, y + 0.035, team_name(G, n), fontsize=fontsize, ha="center", va="bottom",
                 path_effects=TEXT_HALO, zorder=4)
+
+
+def place_labels(fig, ax, items, fontsize=9, bold=True):
+    """Put each (position, name) label at the first nearby offset that doesn't overlap a label
+    already placed; a short leader line connects any label that had to move to its node."""
+    offsets = [(0, 0.045), (0, -0.06), (0.1, 0.02), (-0.1, 0.02), (0.1, -0.05), (-0.1, -0.05),
+               (0, 0.1), (0, -0.11), (0.16, 0.06), (-0.16, 0.06), (0.16, -0.08), (-0.16, -0.08),
+               (0.22, 0.0), (-0.22, 0.0), (0, 0.15), (0, -0.16)]
+    weight = "bold" if bold else "normal"
+    renderer = fig.canvas.get_renderer()
+    placed = []
+    for (x, y), name in sorted(items, key=lambda it: -it[0][1]):
+        for dx, dy in offsets:
+            t = ax.text(x + dx, y + dy, name, fontsize=fontsize, ha="center", va="center",
+                        fontweight=weight, path_effects=TEXT_HALO, zorder=5)
+            box = t.get_window_extent(renderer).expanded(1.05, 1.15)
+            if not any(box.overlaps(b) for b in placed):
+                break
+            t.remove()
+        else:
+            dx, dy = 0, 0.045
+            t = ax.text(x + dx, y + dy, name, fontsize=fontsize, ha="center", va="center",
+                        fontweight=weight, path_effects=TEXT_HALO, zorder=5)
+            box = t.get_window_extent(renderer)
+        if (dx, dy) != (0, 0.045):
+            ax.plot([x, x + dx * 0.8], [y, y + dy * 0.8], color="#555", lw=0.6, zorder=4)
+        placed.append(box)
 
 
 def finish(ax, fig, title, handles, legend_title, out_path):
@@ -242,10 +274,11 @@ def figure_panel(G, pos, conf, betweenness, sizes, season, gn, outdir):
         ax.axis("off")
     draw_nodes(ax_a, G, pos, {styles[c]: [n for n in G if conf[n] == c] for c in confs},
                sizes, scale=scale)
-    label_nodes(ax_a, G, pos, sorted(G, key=lambda n: betweenness[n], reverse=True)[:5], fontsize=8)
+    top5 = sorted(G, key=lambda n: betweenness[n], reverse=True)[:5]
+    place_labels(fig, ax_a, [(pos[n], team_name(G, n)) for n in top5], fontsize=8.5, bold=False)
     draw_nodes(ax_b, G, pos, {comm_style[c]: groups[c] for c in groups}, sizes,
-               outline=misplaced, scale=scale)
-    label_nodes(ax_b, G, pos, sorted(misplaced, key=lambda n: team_name(G, n)), fontsize=8)
+               outline=misplaced, scale=scale, outline_lw=4.5)
+    place_labels(fig, ax_b, [(pos[n], team_name(G, n)) for n in misplaced], fontsize=8.5, bold=False)
     ax_a.set_title("(a) Colored by conference", fontsize=12)
     ax_b.set_title(f"(b) Colored by Girvan-Newman community ({len(groups)} communities)", fontsize=12)
 
@@ -255,7 +288,7 @@ def figure_panel(G, pos, conf, betweenness, sizes, season, gn, outdir):
             handles.append(legend_marker(f"(b) community {c}, mostly {majority[c]}", *comm_style[c]))
     handles.append(legend_marker(f"(b) outlined: conference differs from its\n"
                                  f"community's majority ({len(misplaced)} teams)",
-                                 "white", "o", edge="black", width=1.8))
+                                 "white", "o", edge="black", width=2.6))
     fig.legend(handles=handles, loc="lower center", ncol=4, fontsize=10, frameon=False,
                title="Color = conference in (a), majority conference of the community in (b). "
                      "Node size = betweenness. Labeled in (a): top 5 betweenness.",
