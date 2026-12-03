@@ -140,7 +140,7 @@ s.addText("Nimran Kazi  ·  Sarah Khadder  ·  Karan Raval", { x: 0.8, y: 5.2, w
   margin: 0, fontSize: 18, color: C.white });
 presenter(s, "Nimran", true);
 s.addNotes([
-  "NIMRAN (about 20 seconds)",
+  "NIMRAN · slide 1 of 5 · 0:00–0:20 of your 4:00",
   "Hi, we're Nimran, Sarah and Karan.",
   "Our question is simple. If you only know who plays whom in college football, can you find the conferences?",
   "I'll explain the question and the data. Sarah will show the analysis. Karan will show what changed over time.",
@@ -168,7 +168,7 @@ stat(s, 10.45, 3.2, 2.25, 1.55, "3", "seasons compared: 2000, 2025, 2026", C.ora
 s.addText("Why 2026? It is the first season after a big conference shake-up (realignment).", { x: 8.0, y: 4.95,
   w: 4.7, h: 0.9, isTextBox: true, margin: 0, fontSize: 14, italic: true, color: C.muted });
 s.addNotes([
-  "NIMRAN (about 50 seconds)",
+  "NIMRAN · slide 2 of 5 · 0:20–1:10",
   "Think of every team as a dot, and every game as a line between two dots.",
   "We give the computer only those dots and lines. We never tell it the conferences.",
   "Then we ask: can it find the conferences by itself?",
@@ -193,7 +193,7 @@ funnel.forEach(([v, label, color], i) => {
 s.addText("Raw downloads are saved in the repo, so every line can be traced back to a real game.", { x: 0.6, y: 5.55,
   w: 6.0, h: 0.8, isTextBox: true, margin: 0, fontSize: 14, italic: true, color: C.muted });
 s.addNotes([
-  "NIMRAN (about 55 seconds)",
+  "NIMRAN · slide 3 of 5 · 1:10–2:00",
   "We built the network in three steps.",
   "First, we downloaded every regular-season game and the list of FBS teams from the CollegeFootballData API.",
   "Second, we filtered. We keep a game only if both teams are FBS. We remove bowl games and conference championship games, so our data matches the 2000 data.",
@@ -225,7 +225,7 @@ fhm(s, 9.0, 1.45, 3.7,
   "NetworkX on each season's network, built with the same rules.",
   "Modern schedules are more regular and more conference-centered, which is why the conferences are easier to find in 2025–26.", 0.25, 14);
 s.addNotes([
-  "NIMRAN (about 60 seconds)",
+  "NIMRAN · slide 4 of 5 · 2:00–3:00",
   "Here are the graph statistics for all three seasons side by side.",
   `2026 has ${T["2026"].nodes} teams and ${T["2026"].edges} games. 2000 had ${T["2000"].nodes} teams and ${T["2000"].edges} games. Every season is one connected network, with diameter ${T["2026"].diameter}.`,
   `Comparing 2000 with today: density went down, from ${T["2000"].density.toFixed(4)} to ${T["2026"].density.toFixed(4)}, because there are more teams but each still plays about 11 games.`,
@@ -252,7 +252,7 @@ fhm(s, 8.9, 1.45, 3.8,
   `For each season we built ${T["2026"].random_graphs} random graphs with the same number of teams and games (Erdős–Rényi) and averaged C and L.`,
   "Conferences make tight clusters, and a few non-conference games keep every team close to every other.", 0.25, 14);
 s.addNotes([
-  "NIMRAN (about 55 seconds, then hand over to Sarah)",
+  "NIMRAN · slide 5 of 5 · 3:00–4:00, then hand over to Sarah",
   "Is this a small-world network? That needs two things: high clustering and short paths, both compared with a random network of the same size.",
   `For each season we made ${T["2026"].random_graphs} random graphs with the same number of teams and games.`,
   `Clustering: in 2026 it's ${T["2026"].avg_clustering.toFixed(3)}, versus ${T["2026"].random_avg_clustering.toFixed(3)} for random graphs. That's ${T["2026"].clustering_ratio.toFixed(2)} times higher.`,
@@ -276,7 +276,7 @@ s.addText([
   { text: `A scale-free graph of the same size has hubs with up to ${SF.degree_max} links.`, options: { bold: true, color: C.orange } },
 ], { x: 0.6, y: 6.28, w: 12.1, h: 0.4, isTextBox: true, margin: 0, fontSize: 15, color: C.ink });
 s.addNotes([
-  "SARAH (about 55 seconds)",
+  "SARAH · slide 1 of 5 · 0:00–0:50 of your 4:00",
   "Thanks Nimran. A power-law, or scale-free, network has a few hubs with a huge number of links. On a log-log plot its degree distribution is a long straight tail.",
   `Our schedule doesn't look like that. In 2026, ${d26["11"]} of the ${Y26.teams} teams play exactly 11 FBS opponents, and nobody plays more than ${T["2026"].degree_max}.`,
   `The dashed line is a scale-free network of the same size, made with the Barabási–Albert model. Its biggest hub has ${SF.degree_max} links.`,
@@ -308,14 +308,13 @@ fhm(s, 9.3, 1.35, 3.4,
   "Betweenness: how often a team is on the shortest path between others. Clustering: how many of a team's opponents also play each other.",
   "Independents hold the network together. Small conferences, where teams play nearly every rival, form the tightest groups.", 0.22, 14);
 s.addNotes([
-  "SARAH (about 60 seconds)",
-  "Next: which teams stand out? Two measures, for all three seasons.",
-  "Betweenness is a bridge score: how often a team sits on the shortest path between two other teams.",
+  "SARAH · slide 2 of 5 · 0:50–1:50",
+  "Which teams stand out? Two measures, all three seasons. Betweenness is a bridge score: how often a team is on the shortest path between two others.",
   `An independent is number one every season. Notre Dame is first in 2000, 2025 and 2026. ${tb[1][0]} is second in 2025 and 2026. They have no conference, so every game links them to a different group.`,
-  "The clustering coefficient asks: of a team's opponents, how many also play each other?",
+  "Clustering asks: how many of a team's opponents also play each other?",
   `In 2000, ${accTop} of the top 5 are from the ACC, which had only ${Y00.conference_sizes["Atlantic Coast"]} teams. In 2026, all ${small26} are from the Mountain West or the Pac-12, the small conferences where teams play almost every rival.`,
   `2025 is the exception: its top values are lower, at most ${f3(Y25.top_clustering[0][1])}, and come from the Big 12 and the American.`,
-  "So independents are the bridges, and small conferences are the tightest clusters. Girvan-Newman cuts the bridges first.",
+  "So independents are the bridges, and small conferences are the tightest clusters.",
 ].join("\n"));
 
 // 8. Method
@@ -334,7 +333,7 @@ s.addChart(pres.charts.LINE, [{ name: "Modularity, 2026", labels: mod.map((m) =>
   showValAxisTitle: true, valAxisTitle: "Modularity", valAxisTitleFontSize: 12, valAxisTitleColor: C.muted,
   ...chartText, valGridLine: { color: "DDE3DE", size: 0.5 } });
 s.addNotes([
-  "SARAH (about 60 seconds)",
+  "SARAH · slide 3 of 5 · 1:50–2:40",
   "Here's how Girvan-Newman works, in four steps.",
   "One: find the busiest line, the game that the most shortest paths run through.",
   "Two: cut it, and repeat until the network breaks into one more piece.",
@@ -359,7 +358,7 @@ fhm(s, 7.6, 1.5, 5.1,
   "ARI and NMI compare our groups with the real conferences. 1 means a perfect match.",
   "Today's schedules are so conference-heavy that the conferences almost jump out of the network.");
 s.addNotes([
-  "SARAH (about 55 seconds)",
+  "SARAH · slide 4 of 5 · 2:40–3:20",
   "Now the main result. How well do our groups match the real conferences?",
   "We use two scores, ARI and NMI. Both equal 1 for a perfect match.",
   `In 2026 the ARI is ${f3(Y26.ari)}. In 2025 it's ${f3(Y25.ari)}. In 2000 it's only ${f3(Y00.ari)}.`,
@@ -376,7 +375,7 @@ fhm(s, 9.8, 1.45, 2.95,
   "Same layout on both sides. Left: real conferences. Right: our groups, colored by their main conference.",
   "Independents are the only teams with no natural group.", 0.2, 14);
 s.addNotes([
-  "SARAH (about 50 seconds, then hand over to Karan)",
+  "SARAH · slide 5 of 5 · 3:20–4:00, then hand over to Karan",
   "This picture shows that result.",
   "Both sides use the same layout. On the left, each team is colored by its real conference. On the right, by the group the computer found.",
   "The two sides look almost the same.",
@@ -396,8 +395,8 @@ fhm(s, 9.8, 1.45, 2.95,
   "Same method and same figures, run on the 2000 network.",
   `In 2000 only ${Y00.share_inside_pct}% of games were conference games, so the borders were blurrier.`, 0.2, 14);
 s.addNotes([
-  "KARAN (about 50 seconds)",
-  "Thanks Sarah. Here's the same picture for 2000.",
+  "KARAN · slide 1 of 5 · 0:00–0:45 of your 4:00",
+  "Thanks Sarah. Here's the same picture for 2000: real conferences on the left, the computer's groups on the right, same layout and same colors as before.",
   `The two sides look much less alike. ${Y00.misplaced} teams are outlined, compared with ${Y26.misplaced} in 2026.`,
   `The biggest miss: all ${Y00.mwc_in_pac10_community} Mountain West teams merged with the Pac-10 into one western group.`,
   `The Sun Belt also split up. ${Y00.sunbelt_in_sec_community} of its ${Y00.sunbelt_teams} teams landed in a group that's mostly SEC.`,
@@ -414,9 +413,9 @@ s.addText([
   { text: `now longer than the median non-conference game (${Y26.median_nonconf_game_miles} mi)`, options: { bold: true, color: C.orange } },
 ], { x: 0.6, y: 6.3, w: 12.1, h: 0.45, isTextBox: true, margin: 0, fontSize: 16, color: C.ink });
 s.addNotes([
-  "KARAN (about 55 seconds)",
+  "KARAN · slide 2 of 5 · 0:45–1:30",
   "Next, geography. We put every team at its campus.",
-  "Left map: conference games in blue. Right map: non-conference games in orange. Hawaii is the small box.",
+  "Each dot is a campus and each line is one game. Left map: conference games in blue. Right map: non-conference games in orange. Hawaii is the small box.",
   "For each game we measured the straight-line distance between the two campuses.",
   `The median conference game went from ${Y25.median_conf_game_miles} miles in 2025 to ${Y26.median_conf_game_miles} miles in 2026.`,
   `And in 2026 it's now longer than the median non-conference game, which is ${Y26.median_nonconf_game_miles} miles.`,
@@ -440,8 +439,8 @@ fhm(s, 8.9, 1.5, 3.8,
   "Same distances as the map, grouped by conference.",
   `Adding far-apart members stretches a conference. The Mountain West's longest game is now ${n(Y26.mwc_longest_game[0])} miles (${Y26.mwc_longest_game[1].join(" vs ")}).`);
 s.addNotes([
-  "KARAN (about 50 seconds)",
-  "Here are the same distances, broken down by conference.",
+  "KARAN · slide 3 of 5 · 1:30–2:10",
+  "Here are the same distances, broken down by conference. Each pair of bars is one conference: gray is 2025, green is 2026.",
   `The Mountain West stretched the most: its median conference game went from ${mw["2025"].median} to ${mw["2026"].median} miles. It added North Dakota State, Northern Illinois and UTEP.`,
   `Its longest conference game is now ${n(Y26.mwc_longest_game[0])} miles, ${Y26.mwc_longest_game[1].join(" against ")}.`,
   `The Pac-12 grew from ${pac["2025"].teams} teams to ${pac["2026"].teams}, and its median game is ${pac["2026"].median} miles.`,
@@ -459,8 +458,8 @@ s.addText([
   { text: `${MV.with_new_conf_2026} of ${MV.total} sit with their new conference.`, options: { bold: true, color: C.orange } },
 ], { x: 0.6, y: 6.33, w: 12.1, h: 0.45, isTextBox: true, margin: 0, fontSize: 16, color: C.ink, align: "center" });
 s.addNotes([
-  "KARAN (about 55 seconds)",
-  "Last output: the schools that changed conference. They're outlined and labeled.",
+  "KARAN · slide 4 of 5 · 2:10–2:55",
+  "Last output: the schools that changed conference. Each outlined, labeled dot is a mover, and its color shows which group the computer put it in.",
   `Left is 2025. All ${MV.with_old_conf_2025} movers that were already FBS sit with their old conference. For example, Boise State sits with the Mountain West.`,
   `Right is 2026. All ${MV.with_new_conf_2026} movers now sit with their new conference.`,
   `${MV.to_pac12.length} schools form the new Pac-12 group on the right: ${MV.to_pac12.join(", ")}.`,
@@ -487,7 +486,7 @@ s.addText("Thank you. Questions?", { x: 0.8, y: 6.2, w: 11.7, h: 0.5, isTextBox:
   fontSize: 22, bold: true, color: C.white });
 presenter(s, "Karan", true);
 s.addNotes([
-  "KARAN (about 45 seconds)",
+  "KARAN · slide 5 of 5 · 2:55–4:00",
   "So what did we get out of it? Four things.",
   `One: the schedule alone finds the 2026 conferences, with a score of ${f3(Y26.ari)}, much better than ${f3(Y00.ari)} in 2000. Only the ${Y26.misplaced} independents are misplaced.`,
   `Two: the network is a small world in every season, with sigma ${T["2026"].small_world_sigma.toFixed(2)} in 2026, but it is not a power law. The fixed number of games means there are no hubs.`,

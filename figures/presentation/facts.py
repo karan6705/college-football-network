@@ -21,16 +21,19 @@ OUT = os.path.join(ROOT, "figures", "presentation", "facts.json")
 
 
 def read_kv(path):
+    """Read a two-column metric,value CSV into a dict."""
     with open(path) as f:
         return {r["metric"]: r["value"] for r in csv.DictReader(f)}
 
 
 def read_rows(path):
+    """Read a CSV file into a list of row dicts."""
     with open(path) as f:
         return list(csv.DictReader(f))
 
 
 def split_name_value(s):
+    """Split a "Team (0.123)" string from metrics CSVs into (team, value)."""
     name, value = s.rsplit(" (", 1)
     return name, float(value.rstrip(")"))
 

@@ -48,6 +48,7 @@ TEXT_HALO = [pe.withStroke(linewidth=2.5, foreground="white")]
 
 
 def load_graph(path):
+    """Read a .gml or .graphml file and return it as a simple undirected graph."""
     if path.endswith(".gml"):
         G = nx.read_gml(path)
     else:
@@ -56,10 +57,12 @@ def load_graph(path):
 
 
 def team_name(G, n):
+    """Return the display name of node n (the "school" attribute, or the node id for 2000)."""
     return str(G.nodes[n].get("school", n))
 
 
 def conference(G, n, attr):
+    """Return node n's conference name; for 2000 the numeric "value" code is mapped through CONF_2000."""
     value = G.nodes[n].get(attr)
     if attr == "value":
         return CONF_2000[int(value)]
@@ -67,6 +70,7 @@ def conference(G, n, attr):
 
 
 def is_independent(name):
+    """True if a conference label means "independent" (no conference)."""
     return "independ" in name.lower() or name.lower().startswith("fbs ind")
 
 
@@ -83,6 +87,7 @@ def assign_styles(groups):
 
 
 def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None, scale=1.0):
+    """Scatter nodes grouped by (color, shape); outlined nodes get a thick black edge; scale shrinks sizes for small panels."""
     outline = outline or set()
     for (color, shape), nodes in nodes_by_style.items():
         if not nodes:
@@ -97,6 +102,7 @@ def draw_nodes(ax, G, pos, nodes_by_style, sizes, outline=None, scale=1.0):
 
 
 def label_nodes(ax, G, pos, nodes, fontsize=7):
+    """Write each node's team name just above it, with a white halo for readability."""
     for n in nodes:
         x, y = pos[n]
         ax.text(x, y + 0.035, team_name(G, n), fontsize=fontsize, ha="center", va="bottom",
@@ -104,6 +110,7 @@ def label_nodes(ax, G, pos, nodes, fontsize=7):
 
 
 def finish(ax, fig, title, handles, legend_title, out_path):
+    """Add title and legend to a single-figure plot, save it as a 300 dpi PNG, and close it."""
     ax.set_title(title, fontsize=14, pad=12)
     ax.axis("off")
     ax.legend(handles=handles, title=legend_title, loc="upper left",
@@ -115,12 +122,14 @@ def finish(ax, fig, title, handles, legend_title, out_path):
 
 
 def legend_marker(label, color, shape, edge="white", width=0.8):
+    """Build a legend entry (marker only) with the given label, fill color, shape and edge."""
     return Line2D([0], [0], marker=shape, linestyle="", markersize=8,
                   markerfacecolor=color, markeredgecolor=edge,
                   markeredgewidth=width, label=label)
 
 
 def figure_a(G, pos, conf, betweenness, sizes, season, outdir):
+    """Figure (a): spring layout colored by conference, node size by betweenness, top 5 betweenness labeled."""
     confs = sorted(set(conf.values()), key=lambda c: (is_independent(c), c))
     styles = assign_styles(confs)
     by_style = {styles[c]: [n for n in G if conf[n] == c] for c in confs}
@@ -161,6 +170,7 @@ def read_communities(path, G):
 
 
 def figure_b(G, pos, conf, sizes, season, community, outdir):
+    """Figure (b): same positions colored by Girvan-Newman community; misplaced teams outlined. Returns (groups, majority, styles, misplaced)."""
     groups = {}
     for n, c in community.items():
         groups.setdefault(c, []).append(n)
@@ -260,6 +270,7 @@ def figure_panel(G, pos, conf, betweenness, sizes, season, gn, outdir):
 
 
 def main():
+    """Parse the command-line arguments, compute layout and betweenness, and make figures (a), (b) and the print panel."""
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("graph", help="path to .gml or .graphml file")
     p.add_argument("season", help="season label used in file names, e.g. 2000 or 2026")

@@ -61,6 +61,7 @@ HAWAII_OFFSET = (-0.20, -0.14)
 
 
 def project(lon, lat):
+    """Project (longitude, latitude) to map coordinates; Hawai'i goes to a same-scale inset south-west of California."""
     if lon < -150:
         x = math.radians(lon + 157.5) * math.cos(math.radians(20.5))
         y = math.radians(lat - 20.5)
@@ -86,6 +87,7 @@ def load_state_borders(path):
         arcs.append(pts)
 
     def arc_ids(geom):
+        """Return the set of TopoJSON arc indices used by one state geometry (negative ids mean a reversed arc)."""
         rings = geom["arcs"] if geom["type"] == "Polygon" else [r for p in geom["arcs"] for r in p]
         return {a if a >= 0 else ~a for ring in rings for a in ring}
 
@@ -98,6 +100,7 @@ def load_state_borders(path):
 
 
 def draw_us(ax, borders):
+    """Draw the state borders and the Hawai'i inset box on ax, with equal aspect and no axes."""
     for line in borders:
         ax.plot([p[0] for p in line], [p[1] for p in line], color=STATE_EDGE, lw=0.4, zorder=1)
     x0, y0 = HAWAII_OFFSET
@@ -111,6 +114,7 @@ def draw_us(ax, borders):
 # ---------- distances ----------
 
 def miles(G, u, v):
+    """Great-circle (haversine) distance in miles between the campuses of teams u and v."""
     la1, lo1, la2, lo2 = map(math.radians, (G.nodes[u]["latitude"], G.nodes[u]["longitude"],
                                             G.nodes[v]["latitude"], G.nodes[v]["longitude"]))
     h = (math.sin((la2 - la1) / 2) ** 2
@@ -119,11 +123,13 @@ def miles(G, u, v):
 
 
 def same_conference(G, u, v, attr):
+    """True if u and v share a conference in this season (independents never count as a conference)."""
     cu, cv = G.nodes[u][attr], G.nodes[v][attr]
     return cu == cv and not is_independent(cu)
 
 
 def geography(seasons):
+    """Compute median conference / non-conference game distances per season and per conference, and save both CSVs."""
     rows, by_conf = [], []
     for season, G in seasons.items():
         attr = f"conference_{season}"
@@ -160,6 +166,7 @@ def geography(seasons):
 # ---------- figure (c) ----------
 
 def figure_c(G, season, geo, borders):
+    """Figure (c): two US maps of one season, conference games (blue) and non-conference games (orange)."""
     attr = f"conference_{season}"
     pos = {n: project(G.nodes[n]["longitude"], G.nodes[n]["latitude"]) for n in G}
     conf_edges = [(u, v) for u, v in G.edges() if same_conference(G, u, v, attr)]
@@ -199,6 +206,7 @@ def figure_c(G, season, geo, borders):
 # ---------- figure (d) ----------
 
 def community_majority(G, attr, community):
+    """Map every team to the majority conference of its Girvan-Newman community (ties broken alphabetically)."""
     groups = {}
     for n, c in community.items():
         groups.setdefault(c, []).append(n)
@@ -236,6 +244,7 @@ def place_labels(fig, ax, items):
 
 
 def figure_d(seasons):
+    """Figure (d): 2025 and 2026 side by side, colored by community majority conference, movers outlined and labeled; saves fig_d_movers.csv."""
     confs = set()
     for season, G in seasons.items():
         confs |= {G.nodes[n][f"conference_{season}"] for n in G}
@@ -298,6 +307,7 @@ def figure_d(seasons):
 
 
 def main():
+    """Load 2025 and 2026, compute geography, and make figures (c) and (d)."""
     seasons = {s: load_graph(os.path.join("data", f"football_{s}.graphml")) for s in ("2025", "2026")}
     geo = geography(seasons)
     borders = load_state_borders(os.path.join(HERE, "us_states_10m.json"))

@@ -38,6 +38,7 @@ RANDOM_SEEDS = range(50)
 
 
 def random_baseline(n, m):
+    """Average clustering and average shortest path over Erdős–Rényi graphs G(n, m), one per seed; returns (C_rand, L_rand, connected_count)."""
     cs, ls = [], []
     for seed in RANDOM_SEEDS:
         R = nx.gnm_random_graph(n, m, seed=seed)
@@ -48,6 +49,7 @@ def random_baseline(n, m):
 
 
 def main():
+    """Compute graph statistics and the small-world test for each season, save the CSVs, and draw figure (e)."""
     rows, dist = [], {}
     for season, path in SEASONS.items():
         G = load_graph(path)
