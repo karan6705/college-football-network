@@ -1,0 +1,918 @@
+week,date,a,b,notes,played
+1,"Aug 29, 2026",eastern-michigan,sacramento-state,,True
+1,"Aug 29, 2026",florida-state,new-mexico-state,,True
+1,"Aug 29, 2026",memphis,nevada-las-vegas,,True
+1,"Aug 29, 2026",north-carolina,texas-christian,,True
+1,"Aug 29, 2026",north-dakota-state,jacksonville-state,,True
+1,"Aug 29, 2026",southern-california,san-jose-state,,True
+1,"Aug 29, 2026",stanford,hawaii,,True
+1,"Aug 29, 2026",virginia,north-carolina-state,,True
+,,FCS:,FCS:,,False
+2,"Sep 3, 2026",buffalo,FCS:Albany,,True
+2,"Sep 3, 2026",central-florida,FCS:Bethune-Cookman,,True
+2,"Sep 3, 2026",colorado,georgia-tech,,True
+2,"Sep 3, 2026",delaware,FCS:Merrimack,,True
+2,"Sep 3, 2026",illinois,alabama-birmingham,,True
+2,"Sep 3, 2026",kennesaw-state,FCS:West Georgia,,True
+2,"Sep 3, 2026",massachusetts,rutgers,,True
+2,"Sep 3, 2026",minnesota,FCS:Eastern Illinois,,True
+2,"Sep 3, 2026",missouri,FCS:Arkansas-Pine Bluff,,True
+2,"Sep 3, 2026",utah,FCS:Idaho,,True
+2,"Sep 3, 2026",wake-forest,akron,,True
+2,"Sep 4, 2026",georgia-state,FCS:North Carolina A&amp;T,,True
+2,"Sep 4, 2026",kansas,FCS:Long Island,,True
+2,"Sep 4, 2026",miami-fl,stanford,,True
+2,"Sep 4, 2026",michigan-state,toledo,,True
+2,"Sep 4, 2026",oklahoma,texas-el-paso,,True
+2,"Sep 4, 2026",purdue,FCS:Indiana State,,True
+2,"Sep 4, 2026",san-jose-state,eastern-michigan,,True
+2,"Sep 4, 2026",southern-california,fresno-state,,True
+2,"Sep 5, 2026",air-force,FCS:Duquesne,,True
+2,"Sep 5, 2026",alabama,east-carolina,,True
+2,"Sep 5, 2026",appalachian-state,FCS:Maine,,True
+2,"Sep 5, 2026",arizona,FCS:Northern Arizona,,True
+2,"Sep 5, 2026",arizona-state,FCS:Morgan State,,True
+2,"Sep 5, 2026",arkansas,FCS:North Alabama,,True
+2,"Sep 5, 2026",army,FCS:Bryant,,True
+2,"Sep 5, 2026",auburn,baylor,,True
+2,"Sep 5, 2026",brigham-young,FCS:Utah Tech,,True
+2,"Sep 5, 2026",cincinnati,boston-college,,True
+2,"Sep 5, 2026",FCS:Citadel,charlotte,,True
+2,"Sep 5, 2026",colorado-state,wyoming,,True
+2,"Sep 5, 2026",connecticut,FCS:Lafayette,,True
+2,"Sep 5, 2026",duke,tulane,,True
+2,"Sep 5, 2026",florida,florida-atlantic,,True
+2,"Sep 5, 2026",georgia,FCS:Tennessee State,,True
+2,"Sep 5, 2026",georgia-southern,FCS:Charleston Southern,,True
+2,"Sep 5, 2026",houston,oregon-state,,True
+2,"Sep 5, 2026",FCS:Idaho State,utah-state,,True
+2,"Sep 5, 2026",indiana,north-texas,,True
+2,"Sep 5, 2026",iowa,northern-illinois,,True
+2,"Sep 5, 2026",iowa-state,FCS:Southeast Missouri State,,True
+2,"Sep 5, 2026",jacksonville-state,FCS:Eastern Kentucky,,True
+2,"Sep 5, 2026",james-madison,liberty,,True
+2,"Sep 5, 2026",kansas-state,FCS:Nicholls State,,True
+2,"Sep 5, 2026",kentucky,FCS:Youngstown State,,True
+2,"Sep 5, 2026",louisiana-lafayette,FCS:Lamar,,True
+2,"Sep 5, 2026",louisiana-state,clemson,,True
+2,"Sep 5, 2026",louisiana-tech,FCS:Northwestern State,,True
+2,"Sep 5, 2026",maryland,FCS:Hampton,,True
+2,"Sep 5, 2026",memphis,arkansas-state,,True
+2,"Sep 5, 2026",michigan,western-michigan,,True
+2,"Sep 5, 2026",middle-tennessee-state,FCS:Murray State,,True
+2,"Sep 5, 2026",mississippi-state,louisiana-monroe,,True
+2,"Sep 5, 2026",navy,FCS:Towson,,True
+2,"Sep 5, 2026",nebraska,ohio,,True
+2,"Sep 5, 2026",nevada,western-kentucky,,True
+2,"Sep 5, 2026",nevada-las-vegas,hawaii,,True
+2,"Sep 5, 2026",new-mexico,central-michigan,,True
+2,"Sep 5, 2026",new-mexico-state,FCS:Mercyhurst,,True
+2,"Sep 5, 2026",north-dakota-state,FCS:Fordham,,True
+2,"Sep 5, 2026",northwestern,FCS:South Dakota State,,True
+2,"Sep 5, 2026",ohio-state,ball-state,,True
+2,"Sep 5, 2026",old-dominion,FCS:Norfolk State,,True
+2,"Sep 5, 2026",oregon,boise-state,,True
+2,"Sep 5, 2026",penn-state,marshall,,True
+2,"Sep 5, 2026",pittsburgh,miami-oh,,True
+2,"Sep 5, 2026",rice,FCS:Houston Baptist,,True
+2,"Sep 5, 2026",sacramento-state,FCS:Mississippi Valley State,,True
+2,"Sep 5, 2026",san-diego-state,FCS:Portland State,,True
+2,"Sep 5, 2026",south-alabama,FCS:Southeastern Louisiana,,True
+2,"Sep 5, 2026",south-carolina,kent-state,,True
+2,"Sep 5, 2026",south-florida,florida-international,,True
+2,"Sep 5, 2026",southern-mississippi,FCS:Alcorn State,,True
+2,"Sep 5, 2026",syracuse,FCS:New Hampshire,,True
+2,"Sep 5, 2026",FCS:Tarleton State,bowling-green-state,,True
+2,"Sep 5, 2026",temple,FCS:Rhode Island,,True
+2,"Sep 5, 2026",tennessee,FCS:Furman,,True
+2,"Sep 5, 2026",texas,texas-state,,True
+2,"Sep 5, 2026",texas-am,missouri-state,,True
+2,"Sep 5, 2026",texas-tech,FCS:Abilene Christian,,True
+2,"Sep 5, 2026",texas-san-antonio,FCS:UTRGV,,True
+2,"Sep 5, 2026",troy,sam-houston-state,,True
+2,"Sep 5, 2026",tulsa,oklahoma-state,,True
+2,"Sep 5, 2026",ucla,california,,True
+2,"Sep 5, 2026",vanderbilt,FCS:Austin Peay,,True
+2,"Sep 5, 2026",virginia-tech,FCS:Virginia Military Institute,,True
+2,"Sep 5, 2026",west-virginia,coastal-carolina,,True
+2,"Sep 6, 2026",mississippi,louisville,,True
+2,"Sep 6, 2026",notre-dame,wisconsin,,True
+2,"Sep 6, 2026",washington,washington-state,,True
+2,"Sep 7, 2026",southern-methodist,florida-state,,True
+,,FCS:,FCS:,,False
+3,"Sep 10, 2026",miami-fl,FCS:Florida A&amp;M,,True
+3,"Sep 11, 2026",boston-college,rutgers,,True
+3,"Sep 11, 2026",louisville,FCS:Villanova,,True
+3,"Sep 11, 2026",missouri,kansas,,True
+3,"Sep 11, 2026",north-carolina-state,FCS:Richmond,,True
+3,"Sep 11, 2026",virginia,FCS:Norfolk State,,True
+3,"Sep 12, 2026",akron,FCS:Robert Morris,,True
+3,"Sep 12, 2026",alabama,kentucky,,True
+3,"Sep 12, 2026",alabama-birmingham,louisiana-monroe,,True
+3,"Sep 12, 2026",appalachian-state,east-carolina,,True
+3,"Sep 12, 2026",arkansas-state,FCS:West Georgia,,True
+3,"Sep 12, 2026",auburn,southern-mississippi,,True
+3,"Sep 12, 2026",ball-state,FCS:Stony Brook,,True
+3,"Sep 12, 2026",baylor,FCS:Prairie View A&amp;M,,True
+3,"Sep 12, 2026",boise-state,memphis,,True
+3,"Sep 12, 2026",brigham-young,arizona,,True
+3,"Sep 12, 2026",california,syracuse,,True
+3,"Sep 12, 2026",central-michigan,FCS:Colgate,,True
+3,"Sep 12, 2026",cincinnati,FCS:Western Carolina,,True
+3,"Sep 12, 2026",clemson,georgia-southern,,True
+3,"Sep 12, 2026",coastal-carolina,FCS:Fordham,,True
+3,"Sep 12, 2026",colorado,FCS:Weber State,,True
+3,"Sep 12, 2026",colorado-state,FCS:Southern Utah,,True
+3,"Sep 12, 2026",duke,illinois,,True
+3,"Sep 12, 2026",florida,FCS:Campbell,,True
+3,"Sep 12, 2026",florida-atlantic,navy,,True
+3,"Sep 12, 2026",florida-international,buffalo,,True
+3,"Sep 12, 2026",fresno-state,sacramento-state,,True
+3,"Sep 12, 2026",georgia,western-kentucky,,True
+3,"Sep 12, 2026",georgia-state,kennesaw-state,,True
+3,"Sep 12, 2026",houston,FCS:Southern,,True
+3,"Sep 12, 2026",FCS:Illinois State,northern-illinois,,True
+3,"Sep 12, 2026",indiana,FCS:Howard,,True
+3,"Sep 12, 2026",iowa,iowa-state,,True
+3,"Sep 12, 2026",james-madison,FCS:Wagner,,True
+3,"Sep 12, 2026",kansas-state,washington-state,,True
+3,"Sep 12, 2026",kent-state,FCS:Wofford,,True
+3,"Sep 12, 2026",liberty,FCS:Gardner-Webb,,True
+3,"Sep 12, 2026",louisiana-state,louisiana-tech,,True
+3,"Sep 12, 2026",marshall,middle-tennessee-state,,True
+3,"Sep 12, 2026",maryland,connecticut,,True
+3,"Sep 12, 2026",massachusetts,FCS:Sacred Heart,,True
+3,"Sep 12, 2026",miami-oh,FCS:Holy Cross,,True
+3,"Sep 12, 2026",michigan,oklahoma,,True
+3,"Sep 12, 2026",michigan-state,eastern-michigan,,True
+3,"Sep 12, 2026",mississippi,charlotte,,True
+3,"Sep 12, 2026",mississippi-state,minnesota,,True
+3,"Sep 12, 2026",missouri-state,FCS:Lindenwood,,True
+3,"Sep 12, 2026",FCS:Montana State,nevada,,True
+3,"Sep 12, 2026",nebraska,bowling-green-state,,True
+3,"Sep 12, 2026",new-mexico,FCS:Mercyhurst,,True
+3,"Sep 12, 2026",north-carolina,FCS:East Tennessee State,,True
+3,"Sep 12, 2026",north-dakota-state,air-force,,True
+3,"Sep 12, 2026",north-texas,nevada-las-vegas,,True
+3,"Sep 12, 2026",notre-dame,rice,,True
+3,"Sep 12, 2026",ohio,jacksonville-state,,True
+3,"Sep 12, 2026",oklahoma-state,oregon,,True
+3,"Sep 12, 2026",penn-state,temple,,True
+3,"Sep 12, 2026",pittsburgh,central-florida,,True
+3,"Sep 12, 2026",san-jose-state,FCS:Cal Poly,,True
+3,"Sep 12, 2026",south-carolina,FCS:Towson,,True
+3,"Sep 12, 2026",south-florida,army,,True
+3,"Sep 12, 2026",southern-california,louisiana-lafayette,,True
+3,"Sep 12, 2026",southern-methodist,FCS:California-Davis,,True
+3,"Sep 12, 2026",tennessee,georgia-tech,,True
+3,"Sep 12, 2026",texas,ohio-state,,True
+3,"Sep 12, 2026",texas-am,arizona-state,,True
+3,"Sep 12, 2026",texas-christian,FCS:Grambling State,,True
+3,"Sep 12, 2026",texas-tech,oregon-state,,True
+3,"Sep 12, 2026",texas-el-paso,FCS:Texas Southern,,True
+3,"Sep 12, 2026",texas-san-antonio,texas-state,,True
+3,"Sep 12, 2026",toledo,FCS:Central Connecticut State,,True
+3,"Sep 12, 2026",troy,FCS:Alabama State,,True
+3,"Sep 12, 2026",tulane,south-alabama,,True
+3,"Sep 12, 2026",tulsa,sam-houston-state,,True
+3,"Sep 12, 2026",ucla,san-diego-state,,True
+3,"Sep 12, 2026",utah,arkansas,,True
+3,"Sep 12, 2026",vanderbilt,delaware,,True
+3,"Sep 12, 2026",virginia-tech,old-dominion,,True
+3,"Sep 12, 2026",wake-forest,purdue,,True
+3,"Sep 12, 2026",washington,utah-state,,True
+3,"Sep 12, 2026",west-virginia,FCS:Tennessee-Martin,,True
+3,"Sep 12, 2026",western-michigan,FCS:Monmouth,,True
+3,"Sep 12, 2026",wisconsin,FCS:Western Illinois,,True
+3,"Sep 12, 2026",wyoming,FCS:Northern Colorado,,True
+3,"Sep 13, 2026",hawaii,new-mexico-state,,True
+,,FCS:,FCS:,,False
+4,"Sep 17, 2026",pittsburgh,syracuse,,True
+4,"Sep 18, 2026",miami-fl,wake-forest,,True
+4,"Sep 18, 2026",oregon,FCS:Portland State,,True
+4,"Sep 18, 2026",texas-tech,houston,,True
+4,"Sep 19, 2026",alabama,florida-state,,True
+4,"Sep 19, 2026",appalachian-state,charlotte,,True
+4,"Sep 19, 2026",arizona,northern-illinois,,True
+4,"Sep 19, 2026",arizona-state,kansas,,True
+4,"Sep 19, 2026",baylor,louisiana-tech,,True
+4,"Sep 19, 2026",boise-state,FCS:South Dakota,,True
+4,"Sep 19, 2026",boston-college,FCS:Maine,,True
+4,"Sep 19, 2026",brigham-young,colorado-state,,True
+4,"Sep 19, 2026",california,FCS:Wagner,,True
+4,"Sep 19, 2026",central-florida,georgia-state,,True
+4,"Sep 19, 2026",central-michigan,wyoming,,True
+4,"Sep 19, 2026",cincinnati,miami-oh,,True
+4,"Sep 19, 2026",clemson,north-carolina,,True
+4,"Sep 19, 2026",connecticut,southern-mississippi,,True
+4,"Sep 19, 2026",delaware,coastal-carolina,,True
+4,"Sep 19, 2026",duke,stanford,,True
+4,"Sep 19, 2026",east-carolina,old-dominion,,True
+4,"Sep 19, 2026",florida,auburn,,True
+4,"Sep 19, 2026",florida-atlantic,florida-international,,True
+4,"Sep 19, 2026",fresno-state,san-jose-state,,True
+4,"Sep 19, 2026",georgia,arkansas,,True
+4,"Sep 19, 2026",georgia-tech,FCS:Mercer,,True
+4,"Sep 19, 2026",illinois,FCS:Southern Illinois,,True
+4,"Sep 19, 2026",indiana,western-kentucky,,True
+4,"Sep 19, 2026",iowa,FCS:Northern Iowa,,True
+4,"Sep 19, 2026",iowa-state,bowling-green-state,,True
+4,"Sep 19, 2026",jacksonville-state,georgia-southern,,True
+4,"Sep 19, 2026",james-madison,san-diego-state,,True
+4,"Sep 19, 2026",kansas-state,tulane,,True
+4,"Sep 19, 2026",kentucky,texas-am,,True
+4,"Sep 19, 2026",liberty,ball-state,,True
+4,"Sep 19, 2026",louisiana-lafayette,alabama-birmingham,,True
+4,"Sep 19, 2026",louisville,southern-methodist,,True
+4,"Sep 19, 2026",marshall,missouri-state,,True
+4,"Sep 19, 2026",massachusetts,FCS:Stonehill,,True
+4,"Sep 19, 2026",memphis,FCS:Tennessee-Martin,,True
+4,"Sep 19, 2026",michigan,texas-el-paso,,True
+4,"Sep 19, 2026",middle-tennessee-state,nevada,,True
+4,"Sep 19, 2026",minnesota,akron,,True
+4,"Sep 19, 2026",mississippi,louisiana-state,,True
+4,"Sep 19, 2026",mississippi-state,south-carolina,,True
+4,"Sep 19, 2026",missouri,troy,,True
+4,"Sep 19, 2026",nebraska,FCS:North Dakota,,True
+4,"Sep 19, 2026",north-dakota-state,sacramento-state,,True
+4,"Sep 19, 2026",northwestern,colorado,,True
+4,"Sep 19, 2026",notre-dame,michigan-state,,True
+4,"Sep 19, 2026",ohio-state,kent-state,,True
+4,"Sep 19, 2026",oklahoma,new-mexico,,True
+4,"Sep 19, 2026",oklahoma-state,FCS:Murray State,,True
+4,"Sep 19, 2026",oregon-state,FCS:Montana,,True
+4,"Sep 19, 2026",penn-state,buffalo,,True
+4,"Sep 19, 2026",sam-houston-state,FCS:Nicholls State,,True
+4,"Sep 19, 2026",south-alabama,ohio,,True
+4,"Sep 19, 2026",south-florida,FCS:Delaware State,,True
+4,"Sep 19, 2026",FCS:Southeastern Louisiana,louisiana-monroe,,True
+4,"Sep 19, 2026",southern-california,rutgers,,True
+4,"Sep 19, 2026",tennessee,kennesaw-state,,True
+4,"Sep 19, 2026",texas,texas-san-antonio,,True
+4,"Sep 19, 2026",texas-christian,arkansas-state,,True
+4,"Sep 19, 2026",texas-state,north-texas,,True
+4,"Sep 19, 2026",toledo,temple,,True
+4,"Sep 19, 2026",tulsa,FCS:East Texas A&amp;M,,True
+4,"Sep 19, 2026",ucla,purdue,,True
+4,"Sep 19, 2026",utah,utah-state,,True
+4,"Sep 19, 2026",vanderbilt,north-carolina-state,,True
+4,"Sep 19, 2026",virginia-tech,maryland,,True
+4,"Sep 19, 2026",washington,FCS:Eastern Washington,,True
+4,"Sep 19, 2026",washington-state,FCS:Duquesne,,True
+4,"Sep 19, 2026",west-virginia,virginia,,True
+4,"Sep 19, 2026",western-michigan,rice,,True
+4,"Sep 19, 2026",wisconsin,eastern-michigan,,True
+,,FCS:,FCS:,,False
+5,"Sep 24, 2026",liberty,coastal-carolina,,True
+5,"Sep 25, 2026",alabama-birmingham,navy,,True
+5,"Sep 25, 2026",army,temple,,True
+5,"Sep 25, 2026",clemson,california,,True
+5,"Sep 25, 2026",indiana,northwestern,,True
+5,"Sep 25, 2026",rutgers,FCS:Howard,,True
+5,"Sep 26, 2026",air-force,nevada,,True
+5,"Sep 26, 2026",alabama,south-carolina,,True
+5,"Sep 26, 2026",arizona,washington-state,,True
+5,"Sep 26, 2026",arkansas,tulsa,,True
+5,"Sep 26, 2026",arkansas-state,kennesaw-state,,True
+5,"Sep 26, 2026",auburn,vanderbilt,,True
+5,"Sep 26, 2026",baylor,colorado,,True
+5,"Sep 26, 2026",boise-state,western-michigan,,True
+5,"Sep 26, 2026",buffalo,FCS:Robert Morris,,True
+5,"Sep 26, 2026",central-florida,texas-christian,,True
+5,"Sep 26, 2026",cincinnati,kansas-state,,True
+5,"Sep 26, 2026",duke,FCS:William &amp; Mary,,True
+5,"Sep 26, 2026",east-carolina,FCS:North Carolina Central,,True
+5,"Sep 26, 2026",eastern-michigan,FCS:Lindenwood,,True
+5,"Sep 26, 2026",florida,mississippi,,True
+5,"Sep 26, 2026",florida-atlantic,louisiana-monroe,,True
+5,"Sep 26, 2026",florida-international,FCS:Long Island,,True
+5,"Sep 26, 2026",florida-state,FCS:Central Arkansas,,True
+5,"Sep 26, 2026",fresno-state,rice,,True
+5,"Sep 26, 2026",georgia,oklahoma,,True
+5,"Sep 26, 2026",georgia-state,northern-illinois,,True
+5,"Sep 26, 2026",houston,georgia-southern,,True
+5,"Sep 26, 2026",iowa,michigan,,True
+5,"Sep 26, 2026",jacksonville-state,middle-tennessee-state,,True
+5,"Sep 26, 2026",james-madison,old-dominion,,True
+5,"Sep 26, 2026",kent-state,ball-state,,True
+5,"Sep 26, 2026",kentucky,south-alabama,,True
+5,"Sep 26, 2026",louisiana-lafayette,charlotte,,True
+5,"Sep 26, 2026",louisiana-state,texas-am,,True
+5,"Sep 26, 2026",marshall,FCS:Gardner-Webb,,True
+5,"Sep 26, 2026",massachusetts,sacramento-state,,True
+5,"Sep 26, 2026",miami-fl,central-michigan,,True
+5,"Sep 26, 2026",miami-oh,connecticut,,True
+5,"Sep 26, 2026",minnesota,washington,,True
+5,"Sep 26, 2026",mississippi-state,missouri,,True
+5,"Sep 26, 2026",nebraska,michigan-state,,True
+5,"Sep 26, 2026",nevada-las-vegas,akron,,True
+5,"Sep 26, 2026",new-mexico,new-mexico-state,,True
+5,"Sep 26, 2026",north-carolina-state,appalachian-state,,True
+5,"Sep 26, 2026",north-texas,FCS:Houston Baptist,,True
+5,"Sep 26, 2026",notre-dame,purdue,,True
+5,"Sep 26, 2026",ohio,FCS:Stonehill,,True
+5,"Sep 26, 2026",ohio-state,illinois,,True
+5,"Sep 26, 2026",oklahoma-state,west-virginia,,True
+5,"Sep 26, 2026",oregon,southern-california,,True
+5,"Sep 26, 2026",oregon-state,texas-el-paso,,True
+5,"Sep 26, 2026",pittsburgh,FCS:Bucknell,,True
+5,"Sep 26, 2026",south-florida,bowling-green-state,,True
+5,"Sep 26, 2026",southern-methodist,missouri-state,,True
+5,"Sep 26, 2026",stanford,georgia-tech,,True
+5,"Sep 26, 2026",texas,tennessee,,True
+5,"Sep 26, 2026",texas-state,FCS:Incarnate Word,,True
+5,"Sep 26, 2026",texas-tech,sam-houston-state,,True
+5,"Sep 26, 2026",texas-san-antonio,colorado-state,,True
+5,"Sep 26, 2026",toledo,san-diego-state,,True
+5,"Sep 26, 2026",tulane,southern-mississippi,,True
+5,"Sep 26, 2026",ucla,maryland,,True
+5,"Sep 26, 2026",utah,iowa-state,,True
+5,"Sep 26, 2026",utah-state,troy,,True
+5,"Sep 26, 2026",virginia,delaware,,True
+5,"Sep 26, 2026",virginia-tech,boston-college,,True
+5,"Sep 26, 2026",wake-forest,louisville,,True
+5,"Sep 26, 2026",western-kentucky,FCS:Mercyhurst,,True
+5,"Sep 26, 2026",wisconsin,penn-state,,True
+5,"Sep 26, 2026",wyoming,hawaii,,True
+,,FCS:,FCS:,,False
+6,"Oct 1, 2026",new-mexico-state,western-kentucky,,True
+6,"Oct 1, 2026",north-texas,tulsa,,True
+6,"Oct 2, 2026",liberty,delaware,,True
+6,"Oct 2, 2026",northwestern,penn-state,,True
+6,"Oct 2, 2026",pittsburgh,virginia-tech,,True
+6,"Oct 3, 2026",air-force,navy,,True
+6,"Oct 3, 2026",alabama,mississippi-state,,True
+6,"Oct 3, 2026",alabama-birmingham,FCS:Samford,,True
+6,"Oct 3, 2026",arizona,cincinnati,,True
+6,"Oct 3, 2026",baylor,arizona-state,,True
+6,"Oct 3, 2026",boise-state,utah-state,,True
+6,"Oct 3, 2026",bowling-green-state,miami-oh,,True
+6,"Oct 3, 2026",brigham-young,texas-christian,,True
+6,"Oct 3, 2026",central-michigan,akron,,True
+6,"Oct 3, 2026",eastern-michigan,massachusetts,,True
+6,"Oct 3, 2026",florida-atlantic,FCS:Texas Southern,,True
+6,"Oct 3, 2026",florida-state,virginia,,True
+6,"Oct 3, 2026",fresno-state,washington-state,,True
+6,"Oct 3, 2026",georgia,vanderbilt,,True
+6,"Oct 3, 2026",georgia-southern,coastal-carolina,,True
+6,"Oct 3, 2026",georgia-state,old-dominion,,True
+6,"Oct 3, 2026",houston,central-florida,,True
+6,"Oct 3, 2026",indiana,rutgers,,True
+6,"Oct 3, 2026",iowa-state,west-virginia,,True
+6,"Oct 3, 2026",james-madison,marshall,,True
+6,"Oct 3, 2026",kansas,middle-tennessee-state,,True
+6,"Oct 3, 2026",kentucky,south-carolina,,True
+6,"Oct 3, 2026",louisiana-lafayette,arkansas-state,,True
+6,"Oct 3, 2026",louisiana-state,FCS:McNeese State,,True
+6,"Oct 3, 2026",louisiana-tech,army,,True
+6,"Oct 3, 2026",memphis,charlotte,,True
+6,"Oct 3, 2026",miami-fl,clemson,,True
+6,"Oct 3, 2026",minnesota,michigan,,True
+6,"Oct 3, 2026",missouri,florida,,True
+6,"Oct 3, 2026",nebraska,maryland,,True
+6,"Oct 3, 2026",nevada-las-vegas,california,,True
+6,"Oct 3, 2026",new-mexico,texas-el-paso,,True
+6,"Oct 3, 2026",north-carolina-state,louisville,,True
+6,"Oct 3, 2026",north-dakota-state,wyoming,,True
+6,"Oct 3, 2026",notre-dame,north-carolina,,True
+6,"Oct 3, 2026",ohio,kent-state,,True
+6,"Oct 3, 2026",ohio-state,iowa,,True
+6,"Oct 3, 2026",oregon-state,colorado-state,,True
+6,"Oct 3, 2026",purdue,illinois,,True
+6,"Oct 3, 2026",san-diego-state,texas-state,,True
+6,"Oct 3, 2026",south-alabama,louisiana-monroe,,True
+6,"Oct 3, 2026",southern-california,washington,,True
+6,"Oct 3, 2026",southern-methodist,boston-college,,True
+6,"Oct 3, 2026",syracuse,connecticut,,True
+6,"Oct 3, 2026",temple,south-florida,,True
+6,"Oct 3, 2026",tennessee,auburn,,True
+6,"Oct 3, 2026",texas-am,arkansas,,True
+6,"Oct 3, 2026",texas-tech,colorado,,True
+6,"Oct 3, 2026",texas-san-antonio,rice,,True
+6,"Oct 3, 2026",toledo,ball-state,,True
+6,"Oct 3, 2026",wake-forest,stanford,,True
+6,"Oct 3, 2026",western-michigan,buffalo,,True
+6,"Oct 3, 2026",wisconsin,michigan-state,,True
+6,"Oct 4, 2026",san-jose-state,hawaii,,True
+,,FCS:,FCS:,,False
+7,"Oct 6, 2026",troy,southern-mississippi,,True
+7,"Oct 7, 2026",florida-international,new-mexico-state,,True
+7,"Oct 7, 2026",jacksonville-state,kennesaw-state,,True
+7,"Oct 8, 2026",liberty,sam-houston-state,,True
+7,"Oct 8, 2026",south-alabama,arkansas-state,,True
+7,"Oct 8, 2026",texas-san-antonio,south-florida,,True
+7,"Oct 8, 2026",western-kentucky,missouri-state,,True
+7,"Oct 9, 2026",brigham-young,iowa-state,,True
+7,"Oct 9, 2026",iowa,washington,,True
+7,"Oct 9, 2026",louisville,florida-state,,True
+7,"Oct 9, 2026",utah-state,washington-state,,True
+7,"Oct 9, 2026",wyoming,san-jose-state,,True
+7,"Oct 10, 2026",air-force,northern-illinois,,True
+7,"Oct 10, 2026",arizona,west-virginia,,True
+7,"Oct 10, 2026",arizona-state,hawaii,,True
+7,"Oct 10, 2026",army,tulane,,True
+7,"Oct 10, 2026",boise-state,fresno-state,,True
+7,"Oct 10, 2026",bowling-green-state,sacramento-state,,True
+7,"Oct 10, 2026",buffalo,toledo,,True
+7,"Oct 10, 2026",california,virginia-tech,,True
+7,"Oct 10, 2026",coastal-carolina,marshall,,True
+7,"Oct 10, 2026",connecticut,temple,,True
+7,"Oct 10, 2026",east-carolina,rice,,True
+7,"Oct 10, 2026",eastern-michigan,akron,,True
+7,"Oct 10, 2026",georgia,alabama,,True
+7,"Oct 10, 2026",georgia-tech,duke,,True
+7,"Oct 10, 2026",houston,kansas-state,,True
+7,"Oct 10, 2026",illinois,michigan-state,,True
+7,"Oct 10, 2026",indiana,nebraska,,True
+7,"Oct 10, 2026",james-madison,georgia-southern,,True
+7,"Oct 10, 2026",kentucky,louisiana-state,,True
+7,"Oct 10, 2026",louisiana-tech,louisiana-lafayette,,True
+7,"Oct 10, 2026",memphis,alabama-birmingham,,True
+7,"Oct 10, 2026",miami-oh,massachusetts,,True
+7,"Oct 10, 2026",mississippi,vanderbilt,,True
+7,"Oct 10, 2026",missouri,texas-am,,True
+7,"Oct 10, 2026",navy,tulsa,,True
+7,"Oct 10, 2026",nevada,texas-el-paso,,True
+7,"Oct 10, 2026",nevada-las-vegas,north-dakota-state,,True
+7,"Oct 10, 2026",north-carolina,pittsburgh,,True
+7,"Oct 10, 2026",north-texas,charlotte,,True
+7,"Oct 10, 2026",northwestern,ball-state,,True
+7,"Oct 10, 2026",notre-dame,stanford,,True
+7,"Oct 10, 2026",ohio,central-michigan,,True
+7,"Oct 10, 2026",ohio-state,maryland,,True
+7,"Oct 10, 2026",oklahoma,texas,,True
+7,"Oct 10, 2026",oklahoma-state,central-florida,,True
+7,"Oct 10, 2026",old-dominion,appalachian-state,,True
+7,"Oct 10, 2026",oregon-state,san-diego-state,,True
+7,"Oct 10, 2026",purdue,minnesota,,True
+7,"Oct 10, 2026",south-carolina,florida,,True
+7,"Oct 10, 2026",southern-california,penn-state,,True
+7,"Oct 10, 2026",tennessee,arkansas,,True
+7,"Oct 10, 2026",ucla,oregon,,True
+7,"Oct 10, 2026",utah,kansas,,True
+7,"Oct 10, 2026",virginia,syracuse,,True
+7,"Oct 10, 2026",wake-forest,north-carolina-state,,True
+7,"Oct 10, 2026",western-michigan,kent-state,,True
+,,FCS:,FCS:,,False
+8,"Oct 13, 2026",jacksonville-state,florida-international,,True
+8,"Oct 13, 2026",middle-tennessee-state,delaware,,True
+8,"Oct 14, 2026",missouri-state,kennesaw-state,,True
+8,"Oct 14, 2026",western-kentucky,sam-houston-state,,True
+8,"Oct 15, 2026",alabama-birmingham,east-carolina,,True
+8,"Oct 15, 2026",georgia-southern,old-dominion,,True
+8,"Oct 15, 2026",texas-state,colorado-state,,True
+8,"Oct 16, 2026",appalachian-state,coastal-carolina,,True
+8,"Oct 16, 2026",tulane,memphis,,True
+8,"Oct 16, 2026",washington,purdue,,True
+8,"Oct 17, 2026",air-force,nevada-las-vegas,,True
+8,"Oct 17, 2026",arkansas,vanderbilt,,True
+8,"Oct 17, 2026",arkansas-state,southern-mississippi,,True
+8,"Oct 17, 2026",army,florida-atlantic,,True
+8,"Oct 17, 2026",auburn,georgia,,True
+8,"Oct 17, 2026",ball-state,bowling-green-state,,True
+8,"Oct 17, 2026",boston-college,pittsburgh,,True
+8,"Oct 17, 2026",brigham-young,notre-dame,,True
+8,"Oct 17, 2026",buffalo,massachusetts,,True
+8,"Oct 17, 2026",charlotte,temple,,True
+8,"Oct 17, 2026",clemson,FCS:Charleston Southern,,True
+8,"Oct 17, 2026",florida,texas,,True
+8,"Oct 17, 2026",houston,oklahoma-state,,True
+8,"Oct 17, 2026",james-madison,georgia-state,,True
+8,"Oct 17, 2026",kansas-state,kansas,,True
+8,"Oct 17, 2026",kentucky,oklahoma,,True
+8,"Oct 17, 2026",louisiana-lafayette,troy,,True
+8,"Oct 17, 2026",louisiana-state,mississippi-state,,True
+8,"Oct 17, 2026",louisiana-tech,louisiana-monroe,,True
+8,"Oct 17, 2026",louisville,syracuse,,True
+8,"Oct 17, 2026",miami-fl,florida-state,,True
+8,"Oct 17, 2026",miami-oh,akron,,True
+8,"Oct 17, 2026",michigan,penn-state,,True
+8,"Oct 17, 2026",mississippi,missouri,,True
+8,"Oct 17, 2026",new-mexico,hawaii,,True
+8,"Oct 17, 2026",north-carolina,duke,,True
+8,"Oct 17, 2026",north-dakota-state,nevada,,True
+8,"Oct 17, 2026",northwestern,michigan-state,,True
+8,"Oct 17, 2026",ohio,sacramento-state,,True
+8,"Oct 17, 2026",ohio-state,indiana,,True
+8,"Oct 17, 2026",oregon,nebraska,,True
+8,"Oct 17, 2026",oregon-state,washington-state,,True
+8,"Oct 17, 2026",rutgers,maryland,,True
+8,"Oct 17, 2026",san-diego-state,fresno-state,,True
+8,"Oct 17, 2026",san-jose-state,texas-el-paso,,True
+8,"Oct 17, 2026",south-florida,kent-state,,True
+8,"Oct 17, 2026",southern-methodist,virginia,,True
+8,"Oct 17, 2026",stanford,FCS:Elon,,True
+8,"Oct 17, 2026",tennessee,alabama,,True
+8,"Oct 17, 2026",texas-am,FCS:Citadel,,True
+8,"Oct 17, 2026",texas-christian,baylor,,True
+8,"Oct 17, 2026",texas-tech,arizona-state,,True
+8,"Oct 17, 2026",texas-san-antonio,navy,,True
+8,"Oct 17, 2026",toledo,eastern-michigan,,True
+8,"Oct 17, 2026",tulsa,rice,,True
+8,"Oct 17, 2026",ucla,wisconsin,,True
+8,"Oct 17, 2026",utah,colorado,,True
+8,"Oct 17, 2026",virginia-tech,georgia-tech,,True
+8,"Oct 17, 2026",wake-forest,california,,True
+8,"Oct 17, 2026",west-virginia,cincinnati,,True
+8,"Oct 17, 2026",western-michigan,central-michigan,,True
+8,"Oct 17, 2026",wyoming,northern-illinois,,True
+,,FCS:,FCS:,,False
+9,"Oct 20, 2026",delaware,missouri-state,,True
+9,"Oct 20, 2026",marshall,south-alabama,,True
+9,"Oct 20, 2026",middle-tennessee-state,florida-international,,True
+9,"Oct 21, 2026",new-mexico-state,sam-houston-state,,True
+9,"Oct 22, 2026",appalachian-state,james-madison,,True
+9,"Oct 22, 2026",liberty,kennesaw-state,,True
+9,"Oct 22, 2026",memphis,east-carolina,,True
+9,"Oct 23, 2026",army,tulsa,,True
+9,"Oct 23, 2026",connecticut,massachusetts,,True
+9,"Oct 23, 2026",duke,virginia,,True
+9,"Oct 23, 2026",stanford,north-carolina-state,,True
+9,"Oct 23, 2026",wyoming,air-force,,True
+9,"Oct 24, 2026",alabama,texas-am,,True
+9,"Oct 24, 2026",arizona,iowa-state,,True
+9,"Oct 24, 2026",arizona-state,kansas-state,,True
+9,"Oct 24, 2026",arkansas-state,georgia-state,,True
+9,"Oct 24, 2026",ball-state,sacramento-state,,True
+9,"Oct 24, 2026",boise-state,washington-state,,True
+9,"Oct 24, 2026",boston-college,georgia-tech,,True
+9,"Oct 24, 2026",buffalo,bowling-green-state,,True
+9,"Oct 24, 2026",central-florida,brigham-young,,True
+9,"Oct 24, 2026",cincinnati,texas-tech,,True
+9,"Oct 24, 2026",colorado-state,san-diego-state,,True
+9,"Oct 24, 2026",florida-atlantic,rice,,True
+9,"Oct 24, 2026",hawaii,northern-illinois,,True
+9,"Oct 24, 2026",illinois,oregon,,True
+9,"Oct 24, 2026",indiana,michigan,,True
+9,"Oct 24, 2026",kansas,baylor,,True
+9,"Oct 24, 2026",kent-state,akron,,True
+9,"Oct 24, 2026",kentucky,vanderbilt,,True
+9,"Oct 24, 2026",louisiana-state,auburn,,True
+9,"Oct 24, 2026",louisiana-tech,old-dominion,,True
+9,"Oct 24, 2026",louisiana-monroe,troy,,True
+9,"Oct 24, 2026",miami-fl,pittsburgh,,True
+9,"Oct 24, 2026",miami-oh,central-michigan,,True
+9,"Oct 24, 2026",minnesota,iowa,,True
+9,"Oct 24, 2026",nevada,san-jose-state,,True
+9,"Oct 24, 2026",new-mexico,north-dakota-state,,True
+9,"Oct 24, 2026",north-texas,navy,,True
+9,"Oct 24, 2026",northwestern,rutgers,,True
+9,"Oct 24, 2026",ohio,eastern-michigan,,True
+9,"Oct 24, 2026",oklahoma,mississippi-state,,True
+9,"Oct 24, 2026",oklahoma-state,colorado,,True
+9,"Oct 24, 2026",south-carolina,tennessee,,True
+9,"Oct 24, 2026",southern-methodist,california,,True
+9,"Oct 24, 2026",southern-mississippi,louisiana-lafayette,,True
+9,"Oct 24, 2026",syracuse,north-carolina,,True
+9,"Oct 24, 2026",texas,mississippi,,True
+9,"Oct 24, 2026",texas-state,utah-state,,True
+9,"Oct 24, 2026",texas-san-antonio,tulane,,True
+9,"Oct 24, 2026",toledo,western-michigan,,True
+9,"Oct 24, 2026",ucla,michigan-state,,True
+9,"Oct 24, 2026",utah,houston,,True
+9,"Oct 24, 2026",virginia-tech,clemson,,True
+9,"Oct 24, 2026",west-virginia,texas-christian,,True
+9,"Oct 24, 2026",wisconsin,southern-california,,True
+,,FCS:,FCS:,,False
+10,"Oct 27, 2026",delaware,western-kentucky,,True
+10,"Oct 27, 2026",missouri-state,sam-houston-state,,True
+10,"Oct 28, 2026",jacksonville-state,new-mexico-state,,True
+10,"Oct 28, 2026",kennesaw-state,middle-tennessee-state,,True
+10,"Oct 29, 2026",north-texas,florida-atlantic,,True
+10,"Oct 29, 2026",troy,james-madison,,True
+10,"Oct 30, 2026",baylor,central-florida,,True
+10,"Oct 30, 2026",sacramento-state,kent-state,,True
+10,"Oct 30, 2026",tulane,charlotte,,True
+10,"Oct 31, 2026",air-force,connecticut,,True
+10,"Oct 31, 2026",boise-state,texas-state,,True
+10,"Oct 31, 2026",brigham-young,arizona-state,,True
+10,"Oct 31, 2026",clemson,florida-state,,True
+10,"Oct 31, 2026",coastal-carolina,georgia-state,,True
+10,"Oct 31, 2026",colorado,kansas-state,,True
+10,"Oct 31, 2026",duke,boston-college,,True
+10,"Oct 31, 2026",east-carolina,temple,,True
+10,"Oct 31, 2026",fresno-state,oregon-state,,True
+10,"Oct 31, 2026",georgia,florida,,True
+10,"Oct 31, 2026",georgia-southern,appalachian-state,,True
+10,"Oct 31, 2026",illinois,maryland,,True
+10,"Oct 31, 2026",indiana,minnesota,,True
+10,"Oct 31, 2026",iowa,wisconsin,,True
+10,"Oct 31, 2026",iowa-state,oklahoma-state,,True
+10,"Oct 31, 2026",liberty,florida-international,,True
+10,"Oct 31, 2026",louisiana-tech,south-alabama,,True
+10,"Oct 31, 2026",louisville,stanford,,True
+10,"Oct 31, 2026",marshall,old-dominion,,True
+10,"Oct 31, 2026",memphis,army,,True
+10,"Oct 31, 2026",miami-fl,north-carolina,,True
+10,"Oct 31, 2026",michigan,rutgers,,True
+10,"Oct 31, 2026",mississippi,auburn,,True
+10,"Oct 31, 2026",missouri,arkansas,,True
+10,"Oct 31, 2026",nevada-las-vegas,northern-illinois,,True
+10,"Oct 31, 2026",new-mexico,san-jose-state,,True
+10,"Oct 31, 2026",north-carolina-state,california,,True
+10,"Oct 31, 2026",north-dakota-state,texas-el-paso,,True
+10,"Oct 31, 2026",notre-dame,navy,,True
+10,"Oct 31, 2026",oregon,northwestern,,True
+10,"Oct 31, 2026",penn-state,purdue,,True
+10,"Oct 31, 2026",pittsburgh,georgia-tech,,True
+10,"Oct 31, 2026",san-diego-state,washington-state,,True
+10,"Oct 31, 2026",south-carolina,oklahoma,,True
+10,"Oct 31, 2026",south-florida,alabama-birmingham,,True
+10,"Oct 31, 2026",southern-california,ohio-state,,True
+10,"Oct 31, 2026",southern-mississippi,louisiana-monroe,,True
+10,"Oct 31, 2026",syracuse,southern-methodist,,True
+10,"Oct 31, 2026",texas,mississippi-state,,True
+10,"Oct 31, 2026",texas-christian,kansas,,True
+10,"Oct 31, 2026",texas-tech,arizona,,True
+10,"Oct 31, 2026",ucla,nevada,,True
+10,"Oct 31, 2026",utah,cincinnati,,True
+10,"Oct 31, 2026",utah-state,colorado-state,,True
+10,"Oct 31, 2026",wake-forest,virginia,,True
+10,"Oct 31, 2026",washington,nebraska,,True
+10,"Oct 31, 2026",western-michigan,bowling-green-state,,True
+,,FCS:,FCS:,,False
+11,"Nov 3, 2026",buffalo,miami-oh,,True
+11,"Nov 3, 2026",ohio,akron,,True
+11,"Nov 4, 2026",central-michigan,eastern-michigan,,True
+11,"Nov 4, 2026",massachusetts,ball-state,,True
+11,"Nov 4, 2026",toledo,sacramento-state,,True
+11,"Nov 5, 2026",florida-atlantic,texas-san-antonio,,True
+11,"Nov 5, 2026",james-madison,southern-mississippi,,True
+11,"Nov 6, 2026",arizona,texas-christian,,True
+11,"Nov 6, 2026",east-carolina,south-florida,,True
+11,"Nov 6, 2026",illinois,nebraska,,True
+11,"Nov 6, 2026",new-mexico,nevada,,True
+11,"Nov 6, 2026",southern-methodist,virginia-tech,,True
+11,"Nov 7, 2026",air-force,army,,True
+11,"Nov 7, 2026",alabama,louisiana-state,,True
+11,"Nov 7, 2026",alabama-birmingham,charlotte,,True
+11,"Nov 7, 2026",arizona-state,colorado,,True
+11,"Nov 7, 2026",auburn,arkansas,,True
+11,"Nov 7, 2026",baylor,iowa-state,,True
+11,"Nov 7, 2026",boise-state,colorado-state,,True
+11,"Nov 7, 2026",central-florida,kansas,,True
+11,"Nov 7, 2026",clemson,syracuse,,True
+11,"Nov 7, 2026",duke,north-carolina-state,,True
+11,"Nov 7, 2026",florida-international,missouri-state,,True
+11,"Nov 7, 2026",florida-state,boston-college,,True
+11,"Nov 7, 2026",georgia,mississippi,,True
+11,"Nov 7, 2026",georgia-southern,marshall,,True
+11,"Nov 7, 2026",georgia-state,appalachian-state,,True
+11,"Nov 7, 2026",hawaii,texas-el-paso,,True
+11,"Nov 7, 2026",houston,cincinnati,,True
+11,"Nov 7, 2026",iowa,northwestern,,True
+11,"Nov 7, 2026",jacksonville-state,sam-houston-state,,True
+11,"Nov 7, 2026",kennesaw-state,delaware,,True
+11,"Nov 7, 2026",liberty,new-mexico-state,,True
+11,"Nov 7, 2026",louisiana-lafayette,south-alabama,,True
+11,"Nov 7, 2026",louisiana-tech,troy,,True
+11,"Nov 7, 2026",louisiana-monroe,arkansas-state,,True
+11,"Nov 7, 2026",louisville,georgia-tech,,True
+11,"Nov 7, 2026",maryland,purdue,,True
+11,"Nov 7, 2026",michigan-state,michigan,,True
+11,"Nov 7, 2026",middle-tennessee-state,western-kentucky,,True
+11,"Nov 7, 2026",navy,temple,,True
+11,"Nov 7, 2026",north-carolina,connecticut,,True
+11,"Nov 7, 2026",north-texas,rice,,True
+11,"Nov 7, 2026",notre-dame,miami-fl,,True
+11,"Nov 7, 2026",oklahoma,florida,,True
+11,"Nov 7, 2026",oklahoma-state,kansas-state,,True
+11,"Nov 7, 2026",old-dominion,coastal-carolina,,True
+11,"Nov 7, 2026",oregon,ohio-state,,True
+11,"Nov 7, 2026",penn-state,washington,,True
+11,"Nov 7, 2026",san-jose-state,northern-illinois,,True
+11,"Nov 7, 2026",south-carolina,texas-am,,True
+11,"Nov 7, 2026",tennessee,kentucky,,True
+11,"Nov 7, 2026",texas,missouri,,True
+11,"Nov 7, 2026",texas-state,oregon-state,,True
+11,"Nov 7, 2026",texas-tech,west-virginia,,True
+11,"Nov 7, 2026",tulsa,tulane,,True
+11,"Nov 7, 2026",ucla,minnesota,,True
+11,"Nov 7, 2026",utah,brigham-young,,True
+11,"Nov 7, 2026",utah-state,fresno-state,,True
+11,"Nov 7, 2026",vanderbilt,mississippi-state,,True
+11,"Nov 7, 2026",wake-forest,FCS:Merrimack,,True
+11,"Nov 7, 2026",wisconsin,rutgers,,True
+11,"Nov 7, 2026",wyoming,nevada-las-vegas,,True
+,,FCS:,FCS:,,False
+12,"Nov 10, 2026",bowling-green-state,kent-state,,True
+12,"Nov 10, 2026",miami-oh,ohio,,True
+12,"Nov 10, 2026",western-michigan,akron,,True
+12,"Nov 11, 2026",buffalo,ball-state,,True
+12,"Nov 11, 2026",central-michigan,sacramento-state,,True
+12,"Nov 11, 2026",toledo,massachusetts,,True
+12,"Nov 12, 2026",louisiana-lafayette,louisiana-monroe,,True
+12,"Nov 12, 2026",memphis,south-florida,,True
+12,"Nov 13, 2026",colorado,houston,,True
+12,"Nov 13, 2026",florida-state,pittsburgh,,True
+12,"Nov 13, 2026",ucla,illinois,,True
+12,"Nov 14, 2026",air-force,san-jose-state,,True
+12,"Nov 14, 2026",alabama,vanderbilt,,True
+12,"Nov 14, 2026",alabama-birmingham,temple,,True
+12,"Nov 14, 2026",appalachian-state,marshall,,True
+12,"Nov 14, 2026",arizona-state,central-florida,,True
+12,"Nov 14, 2026",arkansas,south-carolina,,True
+12,"Nov 14, 2026",auburn,mississippi-state,,True
+12,"Nov 14, 2026",boise-state,oregon-state,,True
+12,"Nov 14, 2026",brigham-young,baylor,,True
+12,"Nov 14, 2026",coastal-carolina,arkansas-state,,True
+12,"Nov 14, 2026",connecticut,james-madison,,True
+12,"Nov 14, 2026",delaware,florida-international,,True
+12,"Nov 14, 2026",east-carolina,charlotte,,True
+12,"Nov 14, 2026",florida,kentucky,,True
+12,"Nov 14, 2026",georgia,missouri,,True
+12,"Nov 14, 2026",georgia-southern,georgia-state,,True
+12,"Nov 14, 2026",georgia-tech,clemson,,True
+12,"Nov 14, 2026",indiana,southern-california,,True
+12,"Nov 14, 2026",iowa,purdue,,True
+12,"Nov 14, 2026",iowa-state,cincinnati,,True
+12,"Nov 14, 2026",kansas,west-virginia,,True
+12,"Nov 14, 2026",kennesaw-state,sam-houston-state,,True
+12,"Nov 14, 2026",liberty,middle-tennessee-state,,True
+12,"Nov 14, 2026",louisiana-tech,southern-mississippi,,True
+12,"Nov 14, 2026",louisville,north-carolina,,True
+12,"Nov 14, 2026",maryland,wisconsin,,True
+12,"Nov 14, 2026",miami-fl,duke,,True
+12,"Nov 14, 2026",missouri-state,new-mexico-state,,True
+12,"Nov 14, 2026",nebraska,rutgers,,True
+12,"Nov 14, 2026",nevada,northern-illinois,,True
+12,"Nov 14, 2026",nevada-las-vegas,new-mexico,,True
+12,"Nov 14, 2026",north-dakota-state,hawaii,,True
+12,"Nov 14, 2026",notre-dame,boston-college,,True
+12,"Nov 14, 2026",ohio-state,northwestern,,True
+12,"Nov 14, 2026",oregon,michigan,,True
+12,"Nov 14, 2026",penn-state,minnesota,,True
+12,"Nov 14, 2026",san-diego-state,utah-state,,True
+12,"Nov 14, 2026",south-alabama,troy,,True
+12,"Nov 14, 2026",stanford,virginia-tech,,True
+12,"Nov 14, 2026",syracuse,north-carolina-state,,True
+12,"Nov 14, 2026",tennessee,texas-am,,True
+12,"Nov 14, 2026",texas,louisiana-state,,True
+12,"Nov 14, 2026",texas-christian,kansas-state,,True
+12,"Nov 14, 2026",texas-state,fresno-state,,True
+12,"Nov 14, 2026",texas-tech,oklahoma-state,,True
+12,"Nov 14, 2026",texas-san-antonio,north-texas,,True
+12,"Nov 14, 2026",tulane,rice,,True
+12,"Nov 14, 2026",tulsa,florida-atlantic,,True
+12,"Nov 14, 2026",utah,arizona,,True
+12,"Nov 14, 2026",virginia,california,,True
+12,"Nov 14, 2026",wake-forest,southern-methodist,,True
+12,"Nov 14, 2026",washington,michigan-state,,True
+12,"Nov 14, 2026",washington-state,colorado-state,,True
+12,"Nov 14, 2026",western-kentucky,jacksonville-state,,True
+12,"Nov 14, 2026",wyoming,texas-el-paso,,True
+12,"Nov 15, 2026",oklahoma,mississippi,,True
+,,FCS:,FCS:,,False
+13,"Nov 17, 2026",miami-oh,kent-state,,True
+13,"Nov 17, 2026",ohio,ball-state,,True
+13,"Nov 17, 2026",western-michigan,eastern-michigan,,True
+13,"Nov 18, 2026",akron,massachusetts,,True
+13,"Nov 18, 2026",buffalo,central-michigan,,True
+13,"Nov 19, 2026",rice,temple,,True
+13,"Nov 20, 2026",air-force,texas-el-paso,,True
+13,"Nov 20, 2026",central-florida,iowa-state,,True
+13,"Nov 20, 2026",clemson,duke,,True
+13,"Nov 20, 2026",new-mexico,wyoming,,True
+13,"Nov 20, 2026",oregon,michigan-state,,True
+13,"Nov 20, 2026",toledo,bowling-green-state,,True
+13,"Nov 21, 2026",alabama,FCS:Chattanooga,,True
+13,"Nov 21, 2026",appalachian-state,louisiana-monroe,,True
+13,"Nov 21, 2026",arizona,kansas-state,,True
+13,"Nov 21, 2026",auburn,FCS:Samford,,True
+13,"Nov 21, 2026",boston-college,syracuse,,True
+13,"Nov 21, 2026",brigham-young,kansas,,True
+13,"Nov 21, 2026",cincinnati,colorado,,True
+13,"Nov 21, 2026",connecticut,old-dominion,,True
+13,"Nov 21, 2026",delaware,new-mexico-state,,True
+13,"Nov 21, 2026",east-carolina,army,,True
+13,"Nov 21, 2026",florida,vanderbilt,,True
+13,"Nov 21, 2026",florida-atlantic,south-florida,,True
+13,"Nov 21, 2026",fresno-state,colorado-state,,True
+13,"Nov 21, 2026",georgia,south-carolina,,True
+13,"Nov 21, 2026",georgia-southern,troy,,True
+13,"Nov 21, 2026",houston,west-virginia,,True
+13,"Nov 21, 2026",iowa,illinois,,True
+13,"Nov 21, 2026",jacksonville-state,missouri-state,,True
+13,"Nov 21, 2026",kennesaw-state,florida-international,,True
+13,"Nov 21, 2026",liberty,western-kentucky,,True
+13,"Nov 21, 2026",louisiana-lafayette,coastal-carolina,,True
+13,"Nov 21, 2026",louisiana-tech,arkansas-state,,True
+13,"Nov 21, 2026",louisville,pittsburgh,,True
+13,"Nov 21, 2026",marshall,georgia-state,,True
+13,"Nov 21, 2026",miami-fl,virginia-tech,,True
+13,"Nov 21, 2026",michigan,ucla,,True
+13,"Nov 21, 2026",middle-tennessee-state,sam-houston-state,,True
+13,"Nov 21, 2026",minnesota,northwestern,,True
+13,"Nov 21, 2026",mississippi,FCS:Wofford,,True
+13,"Nov 21, 2026",mississippi-state,FCS:Tennessee Tech,,True
+13,"Nov 21, 2026",missouri,kentucky,,True
+13,"Nov 21, 2026",navy,memphis,,True
+13,"Nov 21, 2026",nebraska,ohio-state,,True
+13,"Nov 21, 2026",nevada,hawaii,,True
+13,"Nov 21, 2026",nevada-las-vegas,san-jose-state,,True
+13,"Nov 21, 2026",north-carolina-state,florida-state,,True
+13,"Nov 21, 2026",north-dakota-state,northern-illinois,,True
+13,"Nov 21, 2026",notre-dame,southern-methodist,,True
+13,"Nov 21, 2026",oklahoma,texas-am,,True
+13,"Nov 21, 2026",oklahoma-state,arizona-state,,True
+13,"Nov 21, 2026",oregon-state,utah-state,,True
+13,"Nov 21, 2026",rutgers,penn-state,,True
+13,"Nov 21, 2026",san-diego-state,boise-state,,True
+13,"Nov 21, 2026",south-alabama,southern-mississippi,,True
+13,"Nov 21, 2026",southern-california,maryland,,True
+13,"Nov 21, 2026",stanford,california,,True
+13,"Nov 21, 2026",tennessee,louisiana-state,,True
+13,"Nov 21, 2026",texas,arkansas,,True
+13,"Nov 21, 2026",texas-state,washington-state,,True
+13,"Nov 21, 2026",texas-tech,baylor,,True
+13,"Nov 21, 2026",texas-san-antonio,alabama-birmingham,,True
+13,"Nov 21, 2026",tulane,north-texas,,True
+13,"Nov 21, 2026",tulsa,charlotte,,True
+13,"Nov 21, 2026",utah,texas-christian,,True
+13,"Nov 21, 2026",virginia,north-carolina,,True
+13,"Nov 21, 2026",wake-forest,georgia-tech,,True
+13,"Nov 21, 2026",washington,indiana,,True
+13,"Nov 21, 2026",wisconsin,purdue,,True
+,,FCS:,FCS:,,False
+14,"Nov 24, 2026",eastern-michigan,kent-state,,True
+14,"Nov 24, 2026",miami-oh,western-michigan,,True
+14,"Nov 26, 2026",texas-tech,texas-christian,,True
+14,"Nov 27, 2026",buffalo,akron,,True
+14,"Nov 27, 2026",florida,florida-state,,True
+14,"Nov 27, 2026",iowa,nebraska,,True
+14,"Nov 27, 2026",mississippi,mississippi-state,,True
+14,"Nov 27, 2026",new-mexico,air-force,,True
+14,"Nov 27, 2026",north-dakota-state,san-jose-state,,True
+14,"Nov 27, 2026",south-alabama,appalachian-state,,True
+14,"Nov 27, 2026",temple,memphis,,True
+14,"Nov 27, 2026",texas,texas-am,,True
+14,"Nov 27, 2026",texas-san-antonio,tulsa,,True
+14,"Nov 27, 2026",toledo,ohio,,True
+14,"Nov 27, 2026",utah,west-virginia,,True
+14,"Nov 27, 2026",wisconsin,minnesota,,True
+14,"Nov 28, 2026",arizona,arizona-state,,True
+14,"Nov 28, 2026",arkansas-state,troy,,True
+14,"Nov 28, 2026",army,rice,,True
+14,"Nov 28, 2026",auburn,alabama,,True
+14,"Nov 28, 2026",boise-state,colorado-state,,True
+14,"Nov 28, 2026",brigham-young,cincinnati,,True
+14,"Nov 28, 2026",california,pittsburgh,,True
+14,"Nov 28, 2026",central-michigan,ball-state,,True
+14,"Nov 28, 2026",clemson,south-carolina,,True
+14,"Nov 28, 2026",colorado,central-florida,,True
+14,"Nov 28, 2026",connecticut,wyoming,,True
+14,"Nov 28, 2026",florida-atlantic,east-carolina,,True
+14,"Nov 28, 2026",florida-international,sam-houston-state,,True
+14,"Nov 28, 2026",georgia,georgia-tech,,True
+14,"Nov 28, 2026",georgia-southern,louisiana-tech,,True
+14,"Nov 28, 2026",hawaii,sacramento-state,,True
+14,"Nov 28, 2026",houston,baylor,,True
+14,"Nov 28, 2026",indiana,purdue,,True
+14,"Nov 28, 2026",iowa-state,kansas-state,,True
+14,"Nov 28, 2026",jacksonville-state,delaware,,True
+14,"Nov 28, 2026",james-madison,coastal-carolina,,True
+14,"Nov 28, 2026",kennesaw-state,western-kentucky,,True
+14,"Nov 28, 2026",kentucky,louisville,,True
+14,"Nov 28, 2026",liberty,missouri-state,,True
+14,"Nov 28, 2026",louisiana-lafayette,georgia-state,,True
+14,"Nov 28, 2026",louisiana-state,arkansas,,True
+14,"Nov 28, 2026",marshall,louisiana-monroe,,True
+14,"Nov 28, 2026",massachusetts,bowling-green-state,,True
+14,"Nov 28, 2026",miami-fl,boston-college,,True
+14,"Nov 28, 2026",michigan-state,rutgers,,True
+14,"Nov 28, 2026",middle-tennessee-state,new-mexico-state,,True
+14,"Nov 28, 2026",navy,charlotte,,True
+14,"Nov 28, 2026",nevada-las-vegas,nevada,,True
+14,"Nov 28, 2026",north-carolina,north-carolina-state,,True
+14,"Nov 28, 2026",north-texas,alabama-birmingham,,True
+14,"Nov 28, 2026",northern-illinois,texas-el-paso,,True
+14,"Nov 28, 2026",northwestern,illinois,,True
+14,"Nov 28, 2026",notre-dame,syracuse,,True
+14,"Nov 28, 2026",ohio-state,michigan,,True
+14,"Nov 28, 2026",oklahoma,missouri,,True
+14,"Nov 28, 2026",oklahoma-state,kansas,,True
+14,"Nov 28, 2026",oregon-state,fresno-state,,True
+14,"Nov 28, 2026",penn-state,maryland,,True
+14,"Nov 28, 2026",south-florida,tulane,,True
+14,"Nov 28, 2026",southern-california,ucla,,True
+14,"Nov 28, 2026",southern-mississippi,old-dominion,,True
+14,"Nov 28, 2026",stanford,southern-methodist,,True
+14,"Nov 28, 2026",tennessee,vanderbilt,,True
+14,"Nov 28, 2026",utah-state,texas-state,,True
+14,"Nov 28, 2026",virginia,virginia-tech,,True
+14,"Nov 28, 2026",wake-forest,duke,,True
+14,"Nov 28, 2026",washington,oregon,,True
+14,"Nov 28, 2026",washington-state,san-diego-state,,True
+,,FCS:,FCS:,,False
+15,"Dec 4, 2026",jacksonville-state,liberty,,False
+15,"Dec 4, 2026",louisiana-tech,georgia-southern,,False
+15,"Dec 4, 2026",north-dakota-state,new-mexico,,False
+15,"Dec 4, 2026",san-diego-state,boise-state,,False
+15,"Dec 4, 2026",texas-tech,utah,,False
+15,"Dec 5, 2026",north-texas,texas-san-antonio,,False
+15,"Dec 5, 2026",texas,georgia,,False
+15,"Dec 5, 2026",toledo,buffalo,,False
+15,"Dec 5, 2026",ucla,indiana,,False
+15,"Dec 5, 2026",wake-forest,miami-fl,,False
+,,FCS:,FCS:,,False
+16,"Dec 12, 2026",navy,army,,False

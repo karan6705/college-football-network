@@ -1,0 +1,3463 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="conf_game" attr.type="long"/>
+<key id="d1" for="edge" attr.name="games" attr.type="long"/>
+<key id="d0" for="node" attr.name="conference" attr.type="string"/>
+<graph edgedefault="undirected"><node id="miami-fl">
+  <data key="d0">ACC</data>
+</node>
+<node id="wake-forest">
+  <data key="d0">ACC</data>
+</node>
+<node id="louisville">
+  <data key="d0">ACC</data>
+</node>
+<node id="clemson">
+  <data key="d0">ACC</data>
+</node>
+<node id="southern-methodist">
+  <data key="d0">ACC</data>
+</node>
+<node id="stanford">
+  <data key="d0">ACC</data>
+</node>
+<node id="virginia">
+  <data key="d0">ACC</data>
+</node>
+<node id="duke">
+  <data key="d0">ACC</data>
+</node>
+<node id="north-carolina">
+  <data key="d0">ACC</data>
+</node>
+<node id="boston-college">
+  <data key="d0">ACC</data>
+</node>
+<node id="florida-state">
+  <data key="d0">ACC</data>
+</node>
+<node id="pittsburgh">
+  <data key="d0">ACC</data>
+</node>
+<node id="virginia-tech">
+  <data key="d0">ACC</data>
+</node>
+<node id="north-carolina-state">
+  <data key="d0">ACC</data>
+</node>
+<node id="syracuse">
+  <data key="d0">ACC</data>
+</node>
+<node id="california">
+  <data key="d0">ACC</data>
+</node>
+<node id="georgia-tech">
+  <data key="d0">ACC</data>
+</node>
+<node id="texas-san-antonio">
+  <data key="d0">American</data>
+</node>
+<node id="north-texas">
+  <data key="d0">American</data>
+</node>
+<node id="florida-atlantic">
+  <data key="d0">American</data>
+</node>
+<node id="memphis">
+  <data key="d0">American</data>
+</node>
+<node id="east-carolina">
+  <data key="d0">American</data>
+</node>
+<node id="army">
+  <data key="d0">American</data>
+</node>
+<node id="tulsa">
+  <data key="d0">American</data>
+</node>
+<node id="tulane">
+  <data key="d0">American</data>
+</node>
+<node id="alabama-birmingham">
+  <data key="d0">American</data>
+</node>
+<node id="navy">
+  <data key="d0">American</data>
+</node>
+<node id="south-florida">
+  <data key="d0">American</data>
+</node>
+<node id="temple">
+  <data key="d0">American</data>
+</node>
+<node id="rice">
+  <data key="d0">American</data>
+</node>
+<node id="charlotte">
+  <data key="d0">American</data>
+</node>
+<node id="utah">
+  <data key="d0">Big 12</data>
+</node>
+<node id="arizona">
+  <data key="d0">Big 12</data>
+</node>
+<node id="houston">
+  <data key="d0">Big 12</data>
+</node>
+<node id="arizona-state">
+  <data key="d0">Big 12</data>
+</node>
+<node id="central-florida">
+  <data key="d0">Big 12</data>
+</node>
+<node id="cincinnati">
+  <data key="d0">Big 12</data>
+</node>
+<node id="colorado">
+  <data key="d0">Big 12</data>
+</node>
+<node id="texas-tech">
+  <data key="d0">Big 12</data>
+</node>
+<node id="brigham-young">
+  <data key="d0">Big 12</data>
+</node>
+<node id="oklahoma-state">
+  <data key="d0">Big 12</data>
+</node>
+<node id="baylor">
+  <data key="d0">Big 12</data>
+</node>
+<node id="iowa-state">
+  <data key="d0">Big 12</data>
+</node>
+<node id="texas-christian">
+  <data key="d0">Big 12</data>
+</node>
+<node id="west-virginia">
+  <data key="d0">Big 12</data>
+</node>
+<node id="kansas">
+  <data key="d0">Big 12</data>
+</node>
+<node id="kansas-state">
+  <data key="d0">Big 12</data>
+</node>
+<node id="indiana">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="iowa">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="ucla">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="southern-california">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="ohio-state">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="oregon">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="wisconsin">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="washington">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="nebraska">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="northwestern">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="penn-state">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="illinois">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="minnesota">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="michigan">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="maryland">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="michigan-state">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="purdue">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="rutgers">
+  <data key="d0">Big Ten</data>
+</node>
+<node id="liberty">
+  <data key="d0">CUSA</data>
+</node>
+<node id="jacksonville-state">
+  <data key="d0">CUSA</data>
+</node>
+<node id="middle-tennessee-state">
+  <data key="d0">CUSA</data>
+</node>
+<node id="kennesaw-state">
+  <data key="d0">CUSA</data>
+</node>
+<node id="delaware">
+  <data key="d0">CUSA</data>
+</node>
+<node id="florida-international">
+  <data key="d0">CUSA</data>
+</node>
+<node id="missouri-state">
+  <data key="d0">CUSA</data>
+</node>
+<node id="western-kentucky">
+  <data key="d0">CUSA</data>
+</node>
+<node id="new-mexico-state">
+  <data key="d0">CUSA</data>
+</node>
+<node id="sam-houston-state">
+  <data key="d0">CUSA</data>
+</node>
+<node id="notre-dame">
+  <data key="d0">Ind</data>
+</node>
+<node id="connecticut">
+  <data key="d0">Ind</data>
+</node>
+<node id="toledo">
+  <data key="d0">MAC</data>
+</node>
+<node id="buffalo">
+  <data key="d0">MAC</data>
+</node>
+<node id="miami-oh">
+  <data key="d0">MAC</data>
+</node>
+<node id="ohio">
+  <data key="d0">MAC</data>
+</node>
+<node id="western-michigan">
+  <data key="d0">MAC</data>
+</node>
+<node id="central-michigan">
+  <data key="d0">MAC</data>
+</node>
+<node id="eastern-michigan">
+  <data key="d0">MAC</data>
+</node>
+<node id="massachusetts">
+  <data key="d0">MAC</data>
+</node>
+<node id="bowling-green-state">
+  <data key="d0">MAC</data>
+</node>
+<node id="ball-state">
+  <data key="d0">MAC</data>
+</node>
+<node id="kent-state">
+  <data key="d0">MAC</data>
+</node>
+<node id="akron">
+  <data key="d0">MAC</data>
+</node>
+<node id="sacramento-state">
+  <data key="d0">MAC</data>
+</node>
+<node id="new-mexico">
+  <data key="d0">MWC</data>
+</node>
+<node id="north-dakota-state">
+  <data key="d0">MWC</data>
+</node>
+<node id="nevada-las-vegas">
+  <data key="d0">MWC</data>
+</node>
+<node id="wyoming">
+  <data key="d0">MWC</data>
+</node>
+<node id="air-force">
+  <data key="d0">MWC</data>
+</node>
+<node id="nevada">
+  <data key="d0">MWC</data>
+</node>
+<node id="san-jose-state">
+  <data key="d0">MWC</data>
+</node>
+<node id="hawaii">
+  <data key="d0">MWC</data>
+</node>
+<node id="northern-illinois">
+  <data key="d0">MWC</data>
+</node>
+<node id="texas-el-paso">
+  <data key="d0">MWC</data>
+</node>
+<node id="boise-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="texas-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="san-diego-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="oregon-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="fresno-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="utah-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="colorado-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="washington-state">
+  <data key="d0">Pac-12</data>
+</node>
+<node id="georgia">
+  <data key="d0">SEC</data>
+</node>
+<node id="tennessee">
+  <data key="d0">SEC</data>
+</node>
+<node id="texas">
+  <data key="d0">SEC</data>
+</node>
+<node id="alabama">
+  <data key="d0">SEC</data>
+</node>
+<node id="oklahoma">
+  <data key="d0">SEC</data>
+</node>
+<node id="auburn">
+  <data key="d0">SEC</data>
+</node>
+<node id="florida">
+  <data key="d0">SEC</data>
+</node>
+<node id="kentucky">
+  <data key="d0">SEC</data>
+</node>
+<node id="mississippi">
+  <data key="d0">SEC</data>
+</node>
+<node id="louisiana-state">
+  <data key="d0">SEC</data>
+</node>
+<node id="missouri">
+  <data key="d0">SEC</data>
+</node>
+<node id="south-carolina">
+  <data key="d0">SEC</data>
+</node>
+<node id="mississippi-state">
+  <data key="d0">SEC</data>
+</node>
+<node id="arkansas">
+  <data key="d0">SEC</data>
+</node>
+<node id="texas-am">
+  <data key="d0">SEC</data>
+</node>
+<node id="vanderbilt">
+  <data key="d0">SEC</data>
+</node>
+<node id="georgia-southern">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="james-madison">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="appalachian-state">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="marshall">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="coastal-carolina">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="georgia-state">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="old-dominion">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="louisiana-tech">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="louisiana-lafayette">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="south-alabama">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="arkansas-state">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="southern-mississippi">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="troy">
+  <data key="d0">Sun Belt</data>
+</node>
+<node id="louisiana-monroe">
+  <data key="d0">Sun Belt</data>
+</node>
+<edge source="miami-fl" target="stanford">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="wake-forest">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="central-michigan">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="miami-fl" target="clemson">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="florida-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="pittsburgh">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="north-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="miami-fl" target="duke">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="virginia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-fl" target="boston-college">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="wake-forest" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="wake-forest" target="louisville">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="stanford">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="north-carolina-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="southern-methodist">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wake-forest" target="duke">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="mississippi">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="louisville" target="southern-methodist">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="north-carolina-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="florida-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="stanford">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="north-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="pittsburgh">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisville" target="kentucky">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="clemson" target="louisiana-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="clemson" target="georgia-southern">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="clemson" target="north-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="clemson" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="clemson" target="virginia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="clemson" target="florida-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="clemson" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="clemson" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="clemson" target="duke">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="clemson" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="southern-methodist" target="florida-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-methodist" target="missouri-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="southern-methodist" target="boston-college">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-methodist" target="virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-methodist" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-methodist" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-methodist" target="virginia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-methodist" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="southern-methodist" target="stanford">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="stanford" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="stanford" target="duke">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="stanford" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="stanford" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="stanford" target="north-carolina-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="stanford" target="virginia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="stanford" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia" target="north-carolina-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="virginia" target="delaware">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="virginia" target="florida-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia" target="duke">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia" target="north-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia" target="virginia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="duke" target="tulane">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="duke" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="duke" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="duke" target="north-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="duke" target="boston-college">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="duke" target="north-carolina-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-carolina" target="texas-christian">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-carolina" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-carolina" target="pittsburgh">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-carolina" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-carolina" target="connecticut">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-carolina" target="north-carolina-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boston-college" target="cincinnati">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="boston-college" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="boston-college" target="virginia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boston-college" target="pittsburgh">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boston-college" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boston-college" target="florida-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boston-college" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="boston-college" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-state" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="florida-state" target="alabama">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="florida-state" target="pittsburgh">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-state" target="north-carolina-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-state" target="florida">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="pittsburgh" target="miami-oh">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="pittsburgh" target="central-florida">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="pittsburgh" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="pittsburgh" target="virginia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="pittsburgh" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="pittsburgh" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia-tech" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="virginia-tech" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="virginia-tech" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="virginia-tech" target="georgia-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-carolina-state" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-carolina-state" target="appalachian-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-carolina-state" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-carolina-state" target="syracuse">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="syracuse" target="california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="syracuse" target="connecticut">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="syracuse" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="california" target="ucla">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="california" target="nevada-las-vegas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="georgia-tech" target="colorado">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="georgia-tech" target="tennessee">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="georgia-tech" target="georgia">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-san-antonio" target="texas-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-san-antonio" target="texas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-san-antonio" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-san-antonio" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-san-antonio" target="south-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-san-antonio" target="navy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-san-antonio" target="tulane">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-san-antonio" target="florida-atlantic">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-san-antonio" target="north-texas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-san-antonio" target="alabama-birmingham">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-san-antonio" target="tulsa">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-texas" target="indiana">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-texas" target="nevada-las-vegas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-texas" target="texas-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="north-texas" target="tulsa">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-texas" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-texas" target="navy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-texas" target="florida-atlantic">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-texas" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-texas" target="tulane">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-texas" target="alabama-birmingham">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-atlantic" target="florida">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="florida-atlantic" target="navy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-atlantic" target="florida-international">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="florida-atlantic" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="florida-atlantic" target="army">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-atlantic" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-atlantic" target="tulsa">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-atlantic" target="south-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-atlantic" target="east-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="nevada-las-vegas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="memphis" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="memphis" target="boise-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="memphis" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="alabama-birmingham">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="tulane">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="east-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="army">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="south-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="navy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="memphis" target="temple">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="east-carolina" target="alabama">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="east-carolina" target="appalachian-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="east-carolina" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="east-carolina" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="east-carolina" target="alabama-birmingham">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="east-carolina" target="temple">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="east-carolina" target="south-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="east-carolina" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="east-carolina" target="army">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="army" target="south-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="army" target="temple">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="army" target="louisiana-tech">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="army" target="tulane">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="army" target="tulsa">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="army" target="air-force">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="army" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="army" target="navy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tulsa" target="oklahoma-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="tulsa" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="tulsa" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="tulsa" target="navy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tulsa" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tulsa" target="tulane">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tulsa" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tulane" target="south-alabama">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="tulane" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="tulane" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="tulane" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tulane" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tulane" target="south-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama-birmingham" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="alabama-birmingham" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="alabama-birmingham" target="louisiana-lafayette">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="alabama-birmingham" target="navy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama-birmingham" target="south-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama-birmingham" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama-birmingham" target="temple">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="navy" target="air-force">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="navy" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="navy" target="temple">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="navy" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-florida" target="florida-international">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="south-florida" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="south-florida" target="temple">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-florida" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="temple" target="penn-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="temple" target="toledo">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="temple" target="connecticut">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="temple" target="charlotte">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="temple" target="rice">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="rice" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="rice" target="western-michigan">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="rice" target="fresno-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="charlotte" target="mississippi">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="charlotte" target="appalachian-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="charlotte" target="louisiana-lafayette">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="utah" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="utah" target="utah-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="utah" target="iowa-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="colorado">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="houston">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="cincinnati">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="brigham-young">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="arizona">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="texas-christian">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="brigham-young">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="arizona" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="arizona" target="cincinnati">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="iowa-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="texas-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="texas-christian">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona" target="arizona-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="oregon-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="houston" target="texas-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="georgia-southern">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="houston" target="central-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="oklahoma-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="cincinnati">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="colorado">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="houston" target="baylor">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="arizona-state" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="baylor">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="arizona-state" target="texas-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="brigham-young">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="colorado">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="central-florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arizona-state" target="oklahoma-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-florida" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="central-florida" target="texas-christian">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-florida" target="oklahoma-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-florida" target="brigham-young">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-florida" target="baylor">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-florida" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-florida" target="iowa-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-florida" target="colorado">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="cincinnati" target="miami-oh">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="cincinnati" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="cincinnati" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="cincinnati" target="texas-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="cincinnati" target="iowa-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="cincinnati" target="colorado">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="cincinnati" target="brigham-young">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="colorado" target="northwestern">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="colorado" target="baylor">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="colorado" target="texas-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="colorado" target="oklahoma-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="colorado" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-tech" target="oregon-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-tech" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-tech" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-tech" target="oklahoma-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-tech" target="baylor">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-tech" target="texas-christian">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="brigham-young" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="brigham-young" target="texas-christian">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="brigham-young" target="iowa-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="brigham-young" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="brigham-young" target="baylor">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="brigham-young" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma-state" target="oregon">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="oklahoma-state" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma-state" target="iowa-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma-state" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma-state" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="baylor" target="auburn">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="baylor" target="louisiana-tech">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="baylor" target="texas-christian">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="baylor" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="baylor" target="iowa-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa-state" target="iowa">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="iowa-state" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="iowa-state" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa-state" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-christian" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-christian" target="west-virginia">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-christian" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-christian" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="west-virginia" target="coastal-carolina">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="west-virginia" target="kansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kansas" target="missouri">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="kansas" target="middle-tennessee-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="kansas" target="kansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kansas-state" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="indiana" target="western-kentucky">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="indiana" target="northwestern">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="nebraska">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="ohio-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="minnesota">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="southern-california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="washington">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="indiana" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="iowa" target="michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="ohio-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="washington">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="minnesota">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="wisconsin">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="northwestern">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="iowa" target="nebraska">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="san-diego-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="ucla" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="oregon">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="wisconsin">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="nevada">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="ucla" target="minnesota">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ucla" target="southern-california">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-california" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="southern-california" target="fresno-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="southern-california" target="louisiana-lafayette">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="southern-california" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-california" target="oregon">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-california" target="washington">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-california" target="penn-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-california" target="wisconsin">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-california" target="ohio-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-california" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio-state" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="ohio-state" target="texas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="ohio-state" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="ohio-state" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio-state" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio-state" target="oregon">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio-state" target="northwestern">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio-state" target="nebraska">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio-state" target="michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon" target="boise-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="oregon" target="nebraska">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon" target="northwestern">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon" target="michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon" target="washington">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wisconsin" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="wisconsin" target="eastern-michigan">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="wisconsin" target="penn-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wisconsin" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wisconsin" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wisconsin" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wisconsin" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wisconsin" target="minnesota">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="washington" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="washington" target="utah-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="washington" target="minnesota">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="washington" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="washington" target="nebraska">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="washington" target="penn-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="washington" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nebraska" target="ohio">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="nebraska" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="nebraska" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nebraska" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nebraska" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nebraska" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="northwestern" target="penn-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="northwestern" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="northwestern" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="northwestern" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="northwestern" target="minnesota">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="northwestern" target="illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="penn-state" target="marshall">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="penn-state" target="buffalo">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="penn-state" target="michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="penn-state" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="penn-state" target="minnesota">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="penn-state" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="penn-state" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="illinois" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="illinois" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="illinois" target="maryland">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="minnesota" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="minnesota" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="minnesota" target="michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="minnesota" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="michigan" target="western-michigan">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="michigan" target="oklahoma">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="michigan" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="michigan" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="michigan" target="michigan-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="maryland" target="connecticut">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="maryland" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="maryland" target="purdue">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="michigan-state" target="toledo">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="michigan-state" target="eastern-michigan">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="michigan-state" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="michigan-state" target="rutgers">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="purdue" target="notre-dame">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="rutgers" target="massachusetts">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="liberty" target="james-madison">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="liberty" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="liberty" target="coastal-carolina">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="liberty" target="delaware">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="liberty" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="liberty" target="kennesaw-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="liberty" target="florida-international">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="liberty" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="liberty" target="middle-tennessee-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="liberty" target="western-kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="liberty" target="missouri-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="north-dakota-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="jacksonville-state" target="ohio">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="jacksonville-state" target="georgia-southern">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="jacksonville-state" target="middle-tennessee-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="kennesaw-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="florida-international">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="western-kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="missouri-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="jacksonville-state" target="delaware">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="middle-tennessee-state" target="marshall">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="middle-tennessee-state" target="nevada">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="middle-tennessee-state" target="delaware">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="middle-tennessee-state" target="florida-international">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="middle-tennessee-state" target="kennesaw-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="middle-tennessee-state" target="western-kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="middle-tennessee-state" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="middle-tennessee-state" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kennesaw-state" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="kennesaw-state" target="tennessee">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="kennesaw-state" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="kennesaw-state" target="missouri-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kennesaw-state" target="delaware">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kennesaw-state" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kennesaw-state" target="florida-international">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kennesaw-state" target="western-kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="delaware" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="delaware" target="coastal-carolina">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="delaware" target="missouri-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="delaware" target="western-kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="delaware" target="florida-international">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="delaware" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-international" target="buffalo">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="florida-international" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-international" target="missouri-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida-international" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="missouri-state" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="missouri-state" target="marshall">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="missouri-state" target="western-kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="missouri-state" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="missouri-state" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="western-kentucky" target="nevada">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="western-kentucky" target="georgia">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="western-kentucky" target="new-mexico-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="western-kentucky" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico-state" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="new-mexico-state" target="new-mexico">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="new-mexico-state" target="sam-houston-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="sam-houston-state" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="connecticut" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="connecticut" target="miami-oh">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="connecticut" target="massachusetts">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="connecticut" target="air-force">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="connecticut" target="james-madison">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="connecticut" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="connecticut" target="wyoming">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="toledo" target="san-diego-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="toledo" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="toledo" target="buffalo">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="toledo" target="eastern-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="toledo" target="western-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="toledo" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="toledo" target="massachusetts">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="toledo" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="toledo" target="ohio">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="buffalo" target="western-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="buffalo" target="massachusetts">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="buffalo" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="buffalo" target="miami-oh">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="buffalo" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="buffalo" target="central-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="buffalo" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-oh" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-oh" target="massachusetts">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-oh" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-oh" target="central-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-oh" target="ohio">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-oh" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="miami-oh" target="western-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio" target="south-alabama">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="ohio" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio" target="central-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio" target="eastern-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ohio" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="western-michigan" target="boise-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="western-michigan" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="western-michigan" target="central-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="western-michigan" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="western-michigan" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="western-michigan" target="eastern-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-michigan" target="new-mexico">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="central-michigan" target="wyoming">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="central-michigan" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-michigan" target="eastern-michigan">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-michigan" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="central-michigan" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="eastern-michigan" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="eastern-michigan" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="eastern-michigan" target="massachusetts">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="eastern-michigan" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="eastern-michigan" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="massachusetts" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="massachusetts" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="massachusetts" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="massachusetts" target="bowling-green-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="bowling-green-state" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="bowling-green-state" target="ball-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="bowling-green-state" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ball-state" target="kent-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="ball-state" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kent-state" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="kent-state" target="akron">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kent-state" target="sacramento-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="akron" target="nevada-las-vegas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="sacramento-state" target="fresno-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="sacramento-state" target="north-dakota-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="sacramento-state" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="new-mexico" target="oklahoma">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="new-mexico" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico" target="north-dakota-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico" target="nevada">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico" target="nevada-las-vegas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico" target="wyoming">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="new-mexico" target="air-force">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="air-force">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="wyoming">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="nevada-las-vegas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="nevada">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="north-dakota-state" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada-las-vegas" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada-las-vegas" target="air-force">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada-las-vegas" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada-las-vegas" target="wyoming">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada-las-vegas" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada-las-vegas" target="nevada">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wyoming" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="wyoming" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wyoming" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wyoming" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wyoming" target="air-force">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="wyoming" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="air-force" target="nevada">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="air-force" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="air-force" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="air-force" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada" target="san-jose-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="nevada" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-jose-state" target="fresno-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="san-jose-state" target="hawaii">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-jose-state" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-jose-state" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="hawaii" target="northern-illinois">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="hawaii" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="northern-illinois" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="northern-illinois" target="texas-el-paso">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-el-paso" target="oklahoma">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-el-paso" target="oregon-state">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="boise-state" target="utah-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boise-state" target="fresno-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boise-state" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boise-state" target="texas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boise-state" target="colorado-state">
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boise-state" target="oregon-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="boise-state" target="san-diego-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-state" target="texas">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="texas-state" target="san-diego-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-state" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-state" target="utah-state">
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-state" target="oregon-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-state" target="fresno-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas-state" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-diego-state" target="james-madison">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="san-diego-state" target="oregon-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-diego-state" target="fresno-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-diego-state" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-diego-state" target="washington-state">
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="san-diego-state" target="utah-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon-state" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon-state" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon-state" target="fresno-state">
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oregon-state" target="utah-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="fresno-state" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="fresno-state" target="utah-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="fresno-state" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah-state" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="utah-state" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="utah-state" target="colorado-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="colorado-state" target="washington-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="oklahoma">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="alabama">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="auburn">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="missouri">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="texas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="auburn">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="alabama">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="louisiana-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="tennessee" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="oklahoma">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="missouri">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="louisiana-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="texas" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama" target="kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama" target="louisiana-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="alabama" target="auburn">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma" target="kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma" target="florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma" target="mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="oklahoma" target="missouri">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="auburn" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="auburn" target="florida">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="auburn" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="auburn" target="louisiana-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="auburn" target="mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="auburn" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="auburn" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida" target="mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida" target="missouri">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida" target="kentucky">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="florida" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kentucky" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kentucky" target="south-alabama">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="kentucky" target="south-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kentucky" target="louisiana-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kentucky" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="kentucky" target="missouri">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="mississippi" target="louisiana-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="mississippi" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="mississippi" target="missouri">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="mississippi" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-state" target="louisiana-tech">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="louisiana-state" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-state" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-state" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="missouri" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="missouri" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="missouri" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="missouri" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-carolina" target="mississippi-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-carolina" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-carolina" target="arkansas">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="mississippi-state" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">0</data>
+</edge>
+<edge source="mississippi-state" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arkansas" target="texas-am">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arkansas" target="vanderbilt">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="coastal-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="james-madison">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="appalachian-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="marshall">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-southern" target="louisiana-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="james-madison" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="james-madison" target="marshall">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="james-madison" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="james-madison" target="appalachian-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="james-madison" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="james-madison" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="james-madison" target="coastal-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="appalachian-state" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="appalachian-state" target="coastal-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="appalachian-state" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="appalachian-state" target="marshall">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="appalachian-state" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="appalachian-state" target="south-alabama">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="marshall" target="coastal-carolina">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="marshall" target="south-alabama">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="marshall" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="marshall" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="marshall" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="coastal-carolina" target="georgia-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="coastal-carolina" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="coastal-carolina" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="coastal-carolina" target="louisiana-lafayette">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-state" target="old-dominion">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-state" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="georgia-state" target="louisiana-lafayette">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="old-dominion" target="louisiana-tech">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="old-dominion" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-tech" target="louisiana-lafayette">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-tech" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-tech" target="south-alabama">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-tech" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-tech" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-tech" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-lafayette" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-lafayette" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-lafayette" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-lafayette" target="south-alabama">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="louisiana-lafayette" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-alabama" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-alabama" target="arkansas-state">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-alabama" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="south-alabama" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arkansas-state" target="southern-mississippi">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arkansas-state" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="arkansas-state" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-mississippi" target="troy">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="southern-mississippi" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+<edge source="troy" target="louisiana-monroe">
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+</edge>
+</graph></graphml>

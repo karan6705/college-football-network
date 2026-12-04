@@ -12,7 +12,7 @@ Python 3.12 with:
 pip install -r requirements.txt
 ```
 
-Tested with networkx 3.3, matplotlib 3.9.2, scikit-learn 1.7.2, pandas 2.2.2, numpy 1.26.4 and scipy 1.13.1.
+Tested with networkx 3.3, matplotlib 3.9.2, scikit-learn 1.7.2, pandas 2.2.2, numpy 1.26.4, scipy 1.13.1 and powerlaw 2.0.0.
 
 ## Run everything
 
@@ -31,6 +31,7 @@ Individual steps:
 | Build networks | `python data/build_network.py` (add `--refresh` to re-download; needs `CFBD_API_KEY` in `.env`) |
 | Metrics | `python analysis/metrics.py <graph> <season> <conference attribute>` |
 | Girvan-Newman | `python analysis/girvan_newman.py <graph> <season> <conference attribute>` |
+| Small world and power-law test | `python analysis/small_world.py <graph> <season>` |
 | Figures (a), (b) | `python figures/make_figures.py <graph> <season> <conference attribute>` |
 | Figures (c), (d), geography | `python figures/make_figures_cd.py` |
 | Figure (e), graph stats, small world | `python figures/make_figures_stats.py` |
@@ -45,8 +46,9 @@ Graph files and conference attributes:
 | Folder | Contents |
 |---|---|
 | `data/` | `build_network.py`; raw API responses in `raw/` with a `manifest.json`; `football_2025.graphml` and `football_2026.graphml`; Newman's `football.gml` and `football.txt` (2000) |
-| `analysis/` | `metrics.py` (required metrics), `girvan_newman.py` (our Girvan-Newman loop, ARI/NMI), `common.py` (shared helpers) |
-| `results/` | Per season: `metrics_<season>.csv`, `gn_<season>_levels.csv`, `gn_<season>_removed_edges.csv`, `gn_<season>_communities.csv`, `gn_<season>_summary.csv` |
+| `analysis/` | `metrics.py` (required metrics), `girvan_newman.py` (our Girvan-Newman loop, ARI/NMI), `small_world.py` (small-world test against 100 random graphs, power-law fit), `common.py` (shared helpers) |
+| `results/` | Per season: `metrics_<season>.csv`, `gn_<season>_levels.csv`, `gn_<season>_removed_edges.csv`, `gn_<season>_communities.csv`, `gn_<season>_summary.csv`, `degrees_<season>.txt`; all seasons: `small_world.jsonl` |
+| `report_extras/` | Independent cross-check: rebuilds 2025 and 2026 from Sports-Reference schedules with the same rules (matches our networks exactly), reruns Girvan-Newman, and draws the report figures. Run with `cd report_extras && bash run_extras.sh`; see `report_extras/README.md` |
 | `figures/` | Figure scripts, all figures (300 dpi PNG), derived CSVs (graph statistics, degree distribution, geography, movers), and `README.md` with the exact steps for each figure |
 | `figures/presentation/` | `facts.py` collects every number used in the slides; `build_deck.js` builds the presentation |
 | `report/` | Final report source (`final_report.md`, `report.css`), the presentation, and the team's report sections |

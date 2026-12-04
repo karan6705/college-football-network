@@ -1,0 +1,957 @@
+week,date,a,b,notes,played
+1,"Aug 23, 2025",hawaii,stanford,,True
+1,"Aug 23, 2025",iowa-state,kansas-state,,True
+1,"Aug 23, 2025",kansas,fresno-state,,True
+1,"Aug 23, 2025",nevada-las-vegas,FCS:Idaho State,,True
+1,"Aug 23, 2025",western-kentucky,sam-houston-state,,True
+,,FCS:,FCS:,,False
+2,"Aug 28, 2025",alabama-birmingham,FCS:Alabama State,,True
+2,"Aug 28, 2025",bowling-green-state,FCS:Lafayette,,True
+2,"Aug 28, 2025",central-florida,jacksonville-state,,True
+2,"Aug 28, 2025",delaware,FCS:Delaware State,,True
+2,"Aug 28, 2025",duke,FCS:Elon,,True
+2,"Aug 28, 2025",houston,FCS:Stephen F. Austin,,True
+2,"Aug 28, 2025",louisiana-monroe,FCS:St. Francis (PA),,True
+2,"Aug 28, 2025",minnesota,buffalo,,True
+2,"Aug 28, 2025",missouri,FCS:Central Arkansas,,True
+2,"Aug 28, 2025",nebraska,cincinnati,,True
+2,"Aug 28, 2025",north-carolina-state,east-carolina,,True
+2,"Aug 28, 2025",oklahoma-state,FCS:Tennessee-Martin,,True
+2,"Aug 28, 2025",rutgers,ohio,,True
+2,"Aug 28, 2025",san-diego-state,FCS:Stony Brook,,True
+2,"Aug 28, 2025",south-florida,boise-state,,True
+2,"Aug 28, 2025",wisconsin,miami-oh,,True
+2,"Aug 28, 2025",wyoming,akron,,True
+2,"Aug 29, 2025",appalachian-state,charlotte,,True
+2,"Aug 29, 2025",auburn,baylor,,True
+2,"Aug 29, 2025",central-michigan,san-jose-state,,True
+2,"Aug 29, 2025",florida-international,FCS:Bethune-Cookman,,True
+2,"Aug 29, 2025",georgia-tech,colorado,,True
+2,"Aug 29, 2025",illinois,FCS:Western Illinois,,True
+2,"Aug 29, 2025",kansas,FCS:Wagner,,True
+2,"Aug 29, 2025",michigan-state,western-michigan,,True
+2,"Aug 29, 2025",nevada-las-vegas,sam-houston-state,,True
+2,"Aug 29, 2025",FCS:Tarleton State,army,,True
+2,"Aug 29, 2025",wake-forest,kennesaw-state,,True
+2,"Aug 30, 2025",air-force,FCS:Bucknell,,True
+2,"Aug 30, 2025",arizona,hawaii,,True
+2,"Aug 30, 2025",arizona-state,FCS:Northern Arizona,,True
+2,"Aug 30, 2025",arkansas,FCS:Alabama A&amp;M,,True
+2,"Aug 30, 2025",arkansas-state,FCS:Southeast Missouri State,,True
+2,"Aug 30, 2025",FCS:Austin Peay,middle-tennessee-state,,True
+2,"Aug 30, 2025",boston-college,FCS:Fordham,,True
+2,"Aug 30, 2025",brigham-young,FCS:Portland State,,True
+2,"Aug 30, 2025",california,oregon-state,,True
+2,"Aug 30, 2025",connecticut,FCS:Central Connecticut State,,True
+2,"Aug 30, 2025",florida,FCS:Long Island,,True
+2,"Aug 30, 2025",florida-state,alabama,,True
+2,"Aug 30, 2025",fresno-state,georgia-southern,,True
+2,"Aug 30, 2025",georgia,marshall,,True
+2,"Aug 30, 2025",indiana,old-dominion,,True
+2,"Aug 30, 2025",iowa,FCS:Albany,,True
+2,"Aug 30, 2025",iowa-state,FCS:South Dakota,,True
+2,"Aug 30, 2025",james-madison,FCS:Weber State,,True
+2,"Aug 30, 2025",kansas-state,FCS:North Dakota,,True
+2,"Aug 30, 2025",kent-state,FCS:Merrimack,,True
+2,"Aug 30, 2025",kentucky,toledo,,True
+2,"Aug 30, 2025",liberty,FCS:Maine,,True
+2,"Aug 30, 2025",louisiana-state,clemson,,True
+2,"Aug 30, 2025",louisiana-tech,FCS:Southeastern Louisiana,,True
+2,"Aug 30, 2025",louisville,FCS:Eastern Kentucky,,True
+2,"Aug 30, 2025",maryland,florida-atlantic,,True
+2,"Aug 30, 2025",memphis,FCS:Chattanooga,,True
+2,"Aug 30, 2025",michigan,new-mexico,,True
+2,"Aug 30, 2025",mississippi,georgia-state,,True
+2,"Aug 30, 2025",mississippi-state,southern-mississippi,,True
+2,"Aug 30, 2025",navy,FCS:Virginia Military Institute,,True
+2,"Aug 30, 2025",new-mexico-state,FCS:Bryant,,True
+2,"Aug 30, 2025",north-texas,FCS:Lamar,,True
+2,"Aug 30, 2025",northern-illinois,FCS:Holy Cross,,True
+2,"Aug 30, 2025",ohio-state,texas,,True
+2,"Aug 30, 2025",oklahoma,FCS:Illinois State,,True
+2,"Aug 30, 2025",oregon,FCS:Montana State,,True
+2,"Aug 30, 2025",penn-state,nevada,,True
+2,"Aug 30, 2025",pittsburgh,FCS:Duquesne,,True
+2,"Aug 30, 2025",purdue,ball-state,,True
+2,"Aug 30, 2025",rice,louisiana-lafayette,,True
+2,"Aug 30, 2025",south-alabama,FCS:Morgan State,,True
+2,"Aug 30, 2025",southern-california,missouri-state,,True
+2,"Aug 30, 2025",southern-methodist,FCS:East Texas A&amp;M,,True
+2,"Aug 30, 2025",temple,massachusetts,,True
+2,"Aug 30, 2025",tennessee,syracuse,,True
+2,"Aug 30, 2025",texas-am,texas-san-antonio,,True
+2,"Aug 30, 2025",texas-state,eastern-michigan,,True
+2,"Aug 30, 2025",texas-tech,FCS:Arkansas-Pine Bluff,,True
+2,"Aug 30, 2025",troy,FCS:Nicholls State,,True
+2,"Aug 30, 2025",tulane,northwestern,,True
+2,"Aug 30, 2025",tulsa,FCS:Abilene Christian,,True
+2,"Aug 30, 2025",utah,ucla,,True
+2,"Aug 30, 2025",utah-state,texas-el-paso,,True
+2,"Aug 30, 2025",vanderbilt,FCS:Charleston Southern,,True
+2,"Aug 30, 2025",virginia,coastal-carolina,,True
+2,"Aug 30, 2025",washington,colorado-state,,True
+2,"Aug 30, 2025",washington-state,FCS:Idaho,,True
+2,"Aug 30, 2025",west-virginia,FCS:Robert Morris,,True
+2,"Aug 30, 2025",western-kentucky,FCS:North Alabama,,True
+2,"Aug 31, 2025",miami-fl,notre-dame,,True
+2,"Aug 31, 2025",south-carolina,virginia-tech,,True
+2,"Sep 1, 2025",texas-christian,north-carolina,,True
+,,FCS:,FCS:,,False
+3,"Sep 5, 2025",boise-state,FCS:Eastern Washington,,True
+3,"Sep 5, 2025",louisville,james-madison,,True
+3,"Sep 5, 2025",maryland,northern-illinois,,True
+3,"Sep 5, 2025",northwestern,FCS:Western Illinois,,True
+3,"Sep 6, 2025",alabama,louisiana-monroe,,True
+3,"Sep 6, 2025",appalachian-state,FCS:Lindenwood,,True
+3,"Sep 6, 2025",arizona,FCS:Weber State,,True
+3,"Sep 6, 2025",arkansas,arkansas-state,,True
+3,"Sep 6, 2025",army,kansas-state,,True
+3,"Sep 6, 2025",auburn,ball-state,,True
+3,"Sep 6, 2025",baylor,southern-methodist,,True
+3,"Sep 6, 2025",brigham-young,stanford,,True
+3,"Sep 6, 2025",FCS:Bryant,massachusetts,,True
+3,"Sep 6, 2025",buffalo,FCS:St. Francis (PA),,True
+3,"Sep 6, 2025",california,FCS:Texas Southern,,True
+3,"Sep 6, 2025",central-florida,FCS:North Carolina A&amp;T,,True
+3,"Sep 6, 2025",cincinnati,bowling-green-state,,True
+3,"Sep 6, 2025",clemson,troy,,True
+3,"Sep 6, 2025",coastal-carolina,FCS:Charleston Southern,,True
+3,"Sep 6, 2025",colorado,delaware,,True
+3,"Sep 6, 2025",colorado-state,FCS:Northern Colorado,,True
+3,"Sep 6, 2025",east-carolina,FCS:Campbell,,True
+3,"Sep 6, 2025",florida-atlantic,FCS:Florida A&amp;M,,True
+3,"Sep 6, 2025",florida-state,FCS:East Texas A&amp;M,,True
+3,"Sep 6, 2025",fresno-state,oregon-state,,True
+3,"Sep 6, 2025",georgia,FCS:Austin Peay,,True
+3,"Sep 6, 2025",georgia-tech,FCS:Gardner-Webb,,True
+3,"Sep 6, 2025",houston,rice,,True
+3,"Sep 6, 2025",illinois,duke,,True
+3,"Sep 6, 2025",indiana,kennesaw-state,,True
+3,"Sep 6, 2025",iowa-state,iowa,,True
+3,"Sep 6, 2025",jacksonville-state,liberty,,True
+3,"Sep 6, 2025",FCS:Long Island,eastern-michigan,,True
+3,"Sep 6, 2025",louisiana-lafayette,FCS:McNeese State,,True
+3,"Sep 6, 2025",louisiana-state,louisiana-tech,,True
+3,"Sep 6, 2025",memphis,georgia-state,,True
+3,"Sep 6, 2025",miami-fl,FCS:Bethune-Cookman,,True
+3,"Sep 6, 2025",michigan-state,boston-college,,True
+3,"Sep 6, 2025",minnesota,FCS:Northwestern State,,True
+3,"Sep 6, 2025",mississippi,kentucky,,True
+3,"Sep 6, 2025",mississippi-state,arizona-state,,True
+3,"Sep 6, 2025",missouri,kansas,,True
+3,"Sep 6, 2025",missouri-state,marshall,,True
+3,"Sep 6, 2025",navy,alabama-birmingham,,True
+3,"Sep 6, 2025",nebraska,akron,,True
+3,"Sep 6, 2025",nevada,FCS:Sacramento State,,True
+3,"Sep 6, 2025",nevada-las-vegas,ucla,,True
+3,"Sep 6, 2025",new-mexico,FCS:Idaho State,,True
+3,"Sep 6, 2025",new-mexico-state,tulsa,,True
+3,"Sep 6, 2025",north-carolina,charlotte,,True
+3,"Sep 6, 2025",north-carolina-state,virginia,,True
+3,"Sep 6, 2025",north-texas,western-michigan,,True
+3,"Sep 6, 2025",ohio,west-virginia,,True
+3,"Sep 6, 2025",ohio-state,FCS:Grambling State,,True
+3,"Sep 6, 2025",oklahoma,michigan,,True
+3,"Sep 6, 2025",old-dominion,FCS:North Carolina Central,,True
+3,"Sep 6, 2025",oregon,oklahoma-state,,True
+3,"Sep 6, 2025",penn-state,florida-international,,True
+3,"Sep 6, 2025",pittsburgh,central-michigan,,True
+3,"Sep 6, 2025",purdue,FCS:Southern Illinois,,True
+3,"Sep 6, 2025",rutgers,miami-oh,,True
+3,"Sep 6, 2025",south-carolina,FCS:South Carolina State,,True
+3,"Sep 6, 2025",south-florida,florida,,True
+3,"Sep 6, 2025",southern-california,georgia-southern,,True
+3,"Sep 6, 2025",southern-mississippi,FCS:Jackson State,,True
+3,"Sep 6, 2025",syracuse,connecticut,,True
+3,"Sep 6, 2025",temple,FCS:Howard,,True
+3,"Sep 6, 2025",tennessee,FCS:East Tennessee State,,True
+3,"Sep 6, 2025",texas,san-jose-state,,True
+3,"Sep 6, 2025",texas-am,utah-state,,True
+3,"Sep 6, 2025",texas-state,texas-san-antonio,,True
+3,"Sep 6, 2025",texas-tech,kent-state,,True
+3,"Sep 6, 2025",texas-el-paso,FCS:Tennessee-Martin,,True
+3,"Sep 6, 2025",toledo,western-kentucky,,True
+3,"Sep 6, 2025",tulane,south-alabama,,True
+3,"Sep 6, 2025",utah,FCS:Cal Poly,,True
+3,"Sep 6, 2025",vanderbilt,virginia-tech,,True
+3,"Sep 6, 2025",wake-forest,FCS:Western Carolina,,True
+3,"Sep 6, 2025",washington,FCS:California-Davis,,True
+3,"Sep 6, 2025",washington-state,san-diego-state,,True
+3,"Sep 6, 2025",wisconsin,middle-tennessee-state,,True
+3,"Sep 6, 2025",wyoming,FCS:Northern Iowa,,True
+3,"Sep 7, 2025",hawaii,sam-houston-state,,True
+,,FCS:,FCS:,,False
+4,"Sep 11, 2025",north-carolina-state,wake-forest,,True
+4,"Sep 12, 2025",arizona,kansas-state,,True
+4,"Sep 12, 2025",houston,colorado,,True
+4,"Sep 12, 2025",indiana,FCS:Indiana State,,True
+4,"Sep 12, 2025",new-mexico,ucla,,True
+4,"Sep 12, 2025",syracuse,FCS:Colgate,,True
+4,"Sep 13, 2025",alabama,wisconsin,,True
+4,"Sep 13, 2025",alabama-birmingham,akron,,True
+4,"Sep 13, 2025",arizona-state,texas-state,,True
+4,"Sep 13, 2025",auburn,south-alabama,,True
+4,"Sep 13, 2025",ball-state,FCS:New Hampshire,,True
+4,"Sep 13, 2025",baylor,FCS:Samford,,True
+4,"Sep 13, 2025",bowling-green-state,liberty,,True
+4,"Sep 13, 2025",buffalo,kent-state,,True
+4,"Sep 13, 2025",california,minnesota,,True
+4,"Sep 13, 2025",charlotte,FCS:Monmouth,,True
+4,"Sep 13, 2025",cincinnati,FCS:Northwestern State,,True
+4,"Sep 13, 2025",delaware,connecticut,,True
+4,"Sep 13, 2025",east-carolina,coastal-carolina,,True
+4,"Sep 13, 2025",florida-international,florida-atlantic,,True
+4,"Sep 13, 2025",fresno-state,FCS:Southern,,True
+4,"Sep 13, 2025",georgia,tennessee,,True
+4,"Sep 13, 2025",georgia-southern,jacksonville-state,,True
+4,"Sep 13, 2025",georgia-state,FCS:Murray State,,True
+4,"Sep 13, 2025",georgia-tech,clemson,,True
+4,"Sep 13, 2025",illinois,western-michigan,,True
+4,"Sep 13, 2025",iowa,massachusetts,,True
+4,"Sep 13, 2025",iowa-state,arkansas-state,,True
+4,"Sep 13, 2025",kennesaw-state,FCS:Merrimack,,True
+4,"Sep 13, 2025",kentucky,eastern-michigan,,True
+4,"Sep 13, 2025",louisiana-state,florida,,True
+4,"Sep 13, 2025",louisiana-tech,new-mexico-state,,True
+4,"Sep 13, 2025",marshall,FCS:Eastern Kentucky,,True
+4,"Sep 13, 2025",maryland,FCS:Towson,,True
+4,"Sep 13, 2025",memphis,troy,,True
+4,"Sep 13, 2025",miami-fl,south-florida,,True
+4,"Sep 13, 2025",michigan,central-michigan,,True
+4,"Sep 13, 2025",michigan-state,FCS:Youngstown State,,True
+4,"Sep 13, 2025",middle-tennessee-state,nevada,,True
+4,"Sep 13, 2025",mississippi,arkansas,,True
+4,"Sep 13, 2025",mississippi-state,FCS:Alcorn State,,True
+4,"Sep 13, 2025",missouri,louisiana-lafayette,,True
+4,"Sep 13, 2025",navy,tulsa,,True
+4,"Sep 13, 2025",nebraska,FCS:Houston Baptist,,True
+4,"Sep 13, 2025",north-carolina,FCS:Richmond,,True
+4,"Sep 13, 2025",north-texas,washington-state,,True
+4,"Sep 13, 2025",ohio-state,ohio,,True
+4,"Sep 13, 2025",oklahoma,temple,,True
+4,"Sep 13, 2025",old-dominion,virginia-tech,,True
+4,"Sep 13, 2025",oregon,northwestern,,True
+4,"Sep 13, 2025",penn-state,FCS:Villanova,,True
+4,"Sep 13, 2025",rice,FCS:Prairie View A&amp;M,,True
+4,"Sep 13, 2025",rutgers,FCS:Norfolk State,,True
+4,"Sep 13, 2025",southern-california,purdue,,True
+4,"Sep 13, 2025",southern-methodist,missouri-state,,True
+4,"Sep 13, 2025",southern-mississippi,appalachian-state,,True
+4,"Sep 13, 2025",stanford,boston-college,,True
+4,"Sep 13, 2025",texas,texas-el-paso,,True
+4,"Sep 13, 2025",texas-am,notre-dame,,True
+4,"Sep 13, 2025",texas-christian,FCS:Abilene Christian,,True
+4,"Sep 13, 2025",texas-tech,oregon-state,,True
+4,"Sep 13, 2025",texas-san-antonio,FCS:Incarnate Word,,True
+4,"Sep 13, 2025",toledo,FCS:Morgan State,,True
+4,"Sep 13, 2025",tulane,duke,,True
+4,"Sep 13, 2025",utah,wyoming,,True
+4,"Sep 13, 2025",utah-state,air-force,,True
+4,"Sep 13, 2025",vanderbilt,south-carolina,,True
+4,"Sep 13, 2025",virginia,FCS:William &amp; Mary,,True
+4,"Sep 13, 2025",west-virginia,pittsburgh,,True
+4,"Sep 14, 2025",hawaii,FCS:Portland State,,True
+,,FCS:,FCS:,,False
+5,"Sep 18, 2025",rice,charlotte,,True
+5,"Sep 19, 2025",iowa,rutgers,,True
+5,"Sep 19, 2025",tulsa,oklahoma-state,,True
+5,"Sep 20, 2025",akron,FCS:Duquesne,,True
+5,"Sep 20, 2025",arizona-state,baylor,,True
+5,"Sep 20, 2025",boise-state,air-force,,True
+5,"Sep 20, 2025",brigham-young,east-carolina,,True
+5,"Sep 20, 2025",central-florida,north-carolina,,True
+5,"Sep 20, 2025",central-michigan,FCS:Wagner,,True
+5,"Sep 20, 2025",coastal-carolina,south-alabama,,True
+5,"Sep 20, 2025",colorado,wyoming,,True
+5,"Sep 20, 2025",connecticut,ball-state,,True
+5,"Sep 20, 2025",delaware,florida-international,,True
+5,"Sep 20, 2025",duke,north-carolina-state,,True
+5,"Sep 20, 2025",eastern-michigan,louisiana-lafayette,,True
+5,"Sep 20, 2025",florida-state,kent-state,,True
+5,"Sep 20, 2025",georgia-southern,FCS:Maine,,True
+5,"Sep 20, 2025",georgia-tech,temple,,True
+5,"Sep 20, 2025",indiana,illinois,,True
+5,"Sep 20, 2025",jacksonville-state,FCS:Murray State,,True
+5,"Sep 20, 2025",james-madison,liberty,,True
+5,"Sep 20, 2025",kansas,west-virginia,,True
+5,"Sep 20, 2025",kennesaw-state,arkansas-state,,True
+5,"Sep 20, 2025",louisiana-state,FCS:Southeastern Louisiana,,True
+5,"Sep 20, 2025",louisiana-tech,southern-mississippi,,True
+5,"Sep 20, 2025",louisiana-monroe,texas-el-paso,,True
+5,"Sep 20, 2025",louisville,bowling-green-state,,True
+5,"Sep 20, 2025",marshall,middle-tennessee-state,,True
+5,"Sep 20, 2025",maryland,wisconsin,,True
+5,"Sep 20, 2025",memphis,arkansas,,True
+5,"Sep 20, 2025",miami-fl,florida,,True
+5,"Sep 20, 2025",michigan,nebraska,,True
+5,"Sep 20, 2025",mississippi,tulane,,True
+5,"Sep 20, 2025",mississippi-state,northern-illinois,,True
+5,"Sep 20, 2025",missouri,south-carolina,,True
+5,"Sep 20, 2025",missouri-state,FCS:Tennessee-Martin,,True
+5,"Sep 20, 2025",nevada-las-vegas,miami-oh,,True
+5,"Sep 20, 2025",north-texas,army,,True
+5,"Sep 20, 2025",notre-dame,purdue,,True
+5,"Sep 20, 2025",ohio,FCS:Gardner-Webb,,True
+5,"Sep 20, 2025",oklahoma,auburn,,True
+5,"Sep 20, 2025",oregon,oregon-state,,True
+5,"Sep 20, 2025",san-diego-state,california,,True
+5,"Sep 20, 2025",san-jose-state,FCS:Idaho,,True
+5,"Sep 20, 2025",south-florida,FCS:South Carolina State,,True
+5,"Sep 20, 2025",southern-california,michigan-state,,True
+5,"Sep 20, 2025",syracuse,clemson,,True
+5,"Sep 20, 2025",tennessee,alabama-birmingham,,True
+5,"Sep 20, 2025",texas,sam-houston-state,,True
+5,"Sep 20, 2025",texas-christian,southern-methodist,,True
+5,"Sep 20, 2025",texas-state,FCS:Nicholls State,,True
+5,"Sep 20, 2025",texas-tech,utah,,True
+5,"Sep 20, 2025",texas-san-antonio,colorado-state,,True
+5,"Sep 20, 2025",troy,buffalo,,True
+5,"Sep 20, 2025",utah-state,FCS:McNeese State,,True
+5,"Sep 20, 2025",vanderbilt,georgia-state,,True
+5,"Sep 20, 2025",virginia,stanford,,True
+5,"Sep 20, 2025",virginia-tech,FCS:Wofford,,True
+5,"Sep 20, 2025",washington,washington-state,,True
+5,"Sep 20, 2025",western-kentucky,nevada,,True
+5,"Sep 20, 2025",western-michigan,toledo,,True
+5,"Sep 21, 2025",fresno-state,hawaii,,True
+,,FCS:,FCS:,,False
+6,"Sep 25, 2025",east-carolina,army,,True
+6,"Sep 26, 2025",arizona-state,texas-christian,,True
+6,"Sep 26, 2025",houston,oregon-state,,True
+6,"Sep 26, 2025",virginia,florida-state,,True
+6,"Sep 27, 2025",alabama,georgia,,True
+6,"Sep 27, 2025",baylor,oklahoma-state,,True
+6,"Sep 27, 2025",boise-state,appalachian-state,,True
+6,"Sep 27, 2025",brigham-young,colorado,,True
+6,"Sep 27, 2025",california,boston-college,,True
+6,"Sep 27, 2025",central-michigan,eastern-michigan,,True
+6,"Sep 27, 2025",cincinnati,kansas,,True
+6,"Sep 27, 2025",connecticut,buffalo,,True
+6,"Sep 27, 2025",duke,syracuse,,True
+6,"Sep 27, 2025",georgia-tech,wake-forest,,True
+6,"Sep 27, 2025",hawaii,air-force,,True
+6,"Sep 27, 2025",illinois,southern-california,,True
+6,"Sep 27, 2025",indiana,iowa,,True
+6,"Sep 27, 2025",iowa-state,arizona,,True
+6,"Sep 27, 2025",james-madison,georgia-southern,,True
+6,"Sep 27, 2025",kansas-state,central-florida,,True
+6,"Sep 27, 2025",kennesaw-state,middle-tennessee-state,,True
+6,"Sep 27, 2025",louisiana-lafayette,marshall,,True
+6,"Sep 27, 2025",louisiana-tech,texas-el-paso,,True
+6,"Sep 27, 2025",louisiana-monroe,arkansas-state,,True
+6,"Sep 27, 2025",louisville,pittsburgh,,True
+6,"Sep 27, 2025",memphis,florida-atlantic,,True
+6,"Sep 27, 2025",miami-oh,FCS:Lindenwood,,True
+6,"Sep 27, 2025",minnesota,rutgers,,True
+6,"Sep 27, 2025",mississippi,louisiana-state,,True
+6,"Sep 27, 2025",missouri,massachusetts,,True
+6,"Sep 27, 2025",navy,rice,,True
+6,"Sep 27, 2025",new-mexico,new-mexico-state,,True
+6,"Sep 27, 2025",north-texas,south-alabama,,True
+6,"Sep 27, 2025",northwestern,ucla,,True
+6,"Sep 27, 2025",notre-dame,arkansas,,True
+6,"Sep 27, 2025",ohio,bowling-green-state,,True
+6,"Sep 27, 2025",ohio-state,washington,,True
+6,"Sep 27, 2025",old-dominion,liberty,,True
+6,"Sep 27, 2025",oregon,penn-state,,True
+6,"Sep 27, 2025",san-diego-state,northern-illinois,,True
+6,"Sep 27, 2025",south-carolina,kentucky,,True
+6,"Sep 27, 2025",southern-mississippi,jacksonville-state,,True
+6,"Sep 27, 2025",stanford,san-jose-state,,True
+6,"Sep 27, 2025",tennessee,mississippi-state,,True
+6,"Sep 27, 2025",texas-am,auburn,,True
+6,"Sep 27, 2025",toledo,akron,,True
+6,"Sep 27, 2025",tulane,tulsa,,True
+6,"Sep 27, 2025",utah,west-virginia,,True
+6,"Sep 27, 2025",vanderbilt,utah-state,,True
+6,"Sep 27, 2025",virginia-tech,north-carolina-state,,True
+6,"Sep 27, 2025",washington-state,colorado-state,,True
+6,"Sep 27, 2025",western-kentucky,missouri-state,,True
+6,"Sep 27, 2025",western-michigan,FCS:Rhode Island,,True
+,,FCS:,FCS:,,False
+7,"Oct 2, 2025",new-mexico-state,sam-houston-state,,True
+7,"Oct 3, 2025",brigham-young,west-virginia,,True
+7,"Oct 3, 2025",san-diego-state,colorado-state,,True
+7,"Oct 3, 2025",san-jose-state,new-mexico,,True
+7,"Oct 3, 2025",south-florida,charlotte,,True
+7,"Oct 3, 2025",western-kentucky,delaware,,True
+7,"Oct 4, 2025",akron,central-michigan,,True
+7,"Oct 4, 2025",alabama,vanderbilt,,True
+7,"Oct 4, 2025",appalachian-state,oregon-state,,True
+7,"Oct 4, 2025",arizona,oklahoma-state,,True
+7,"Oct 4, 2025",arkansas-state,texas-state,,True
+7,"Oct 4, 2025",army,alabama-birmingham,,True
+7,"Oct 4, 2025",ball-state,ohio,,True
+7,"Oct 4, 2025",baylor,kansas-state,,True
+7,"Oct 4, 2025",buffalo,eastern-michigan,,True
+7,"Oct 4, 2025",cincinnati,iowa-state,,True
+7,"Oct 4, 2025",clemson,north-carolina,,True
+7,"Oct 4, 2025",connecticut,florida-international,,True
+7,"Oct 4, 2025",duke,california,,True
+7,"Oct 4, 2025",florida,texas,,True
+7,"Oct 4, 2025",florida-atlantic,rice,,True
+7,"Oct 4, 2025",fresno-state,nevada,,True
+7,"Oct 4, 2025",georgia,kentucky,,True
+7,"Oct 4, 2025",illinois,purdue,,True
+7,"Oct 4, 2025",james-madison,georgia-state,,True
+7,"Oct 4, 2025",kansas,central-florida,,True
+7,"Oct 4, 2025",memphis,tulsa,,True
+7,"Oct 4, 2025",miami-fl,florida-state,,True
+7,"Oct 4, 2025",miami-oh,northern-illinois,,True
+7,"Oct 4, 2025",michigan,wisconsin,,True
+7,"Oct 4, 2025",navy,air-force,,True
+7,"Oct 4, 2025",nebraska,michigan-state,,True
+7,"Oct 4, 2025",nevada-las-vegas,wyoming,,True
+7,"Oct 4, 2025",north-carolina-state,FCS:Campbell,,True
+7,"Oct 4, 2025",northwestern,louisiana-monroe,,True
+7,"Oct 4, 2025",notre-dame,boise-state,,True
+7,"Oct 4, 2025",ohio-state,minnesota,,True
+7,"Oct 4, 2025",oklahoma,kent-state,,True
+7,"Oct 4, 2025",old-dominion,coastal-carolina,,True
+7,"Oct 4, 2025",pittsburgh,boston-college,,True
+7,"Oct 4, 2025",southern-methodist,syracuse,,True
+7,"Oct 4, 2025",temple,texas-san-antonio,,True
+7,"Oct 4, 2025",texas-am,mississippi-state,,True
+7,"Oct 4, 2025",texas-christian,colorado,,True
+7,"Oct 4, 2025",texas-tech,houston,,True
+7,"Oct 4, 2025",troy,south-alabama,,True
+7,"Oct 4, 2025",ucla,penn-state,,True
+7,"Oct 4, 2025",virginia,louisville,,True
+7,"Oct 4, 2025",wake-forest,virginia-tech,,True
+7,"Oct 4, 2025",washington,maryland,,True
+7,"Oct 4, 2025",western-michigan,massachusetts,,True
+,,FCS:,FCS:,,False
+8,"Oct 8, 2025",liberty,texas-el-paso,,True
+8,"Oct 8, 2025",missouri-state,middle-tennessee-state,,True
+8,"Oct 9, 2025",jacksonville-state,sam-houston-state,,True
+8,"Oct 9, 2025",kennesaw-state,louisiana-tech,,True
+8,"Oct 9, 2025",southern-mississippi,georgia-southern,,True
+8,"Oct 9, 2025",tulane,east-carolina,,True
+8,"Oct 10, 2025",colorado-state,fresno-state,,True
+8,"Oct 10, 2025",south-florida,north-texas,,True
+8,"Oct 10, 2025",washington,rutgers,,True
+8,"Oct 11, 2025",alabama,missouri,,True
+8,"Oct 11, 2025",appalachian-state,georgia-state,,True
+8,"Oct 11, 2025",army,charlotte,,True
+8,"Oct 11, 2025",boise-state,new-mexico,,True
+8,"Oct 11, 2025",bowling-green-state,toledo,,True
+8,"Oct 11, 2025",brigham-young,arizona,,True
+8,"Oct 11, 2025",cincinnati,central-florida,,True
+8,"Oct 11, 2025",clemson,boston-college,,True
+8,"Oct 11, 2025",coastal-carolina,louisiana-monroe,,True
+8,"Oct 11, 2025",colorado,iowa-state,,True
+8,"Oct 11, 2025",eastern-michigan,northern-illinois,,True
+8,"Oct 11, 2025",florida-atlantic,alabama-birmingham,,True
+8,"Oct 11, 2025",georgia,auburn,,True
+8,"Oct 11, 2025",georgia-tech,virginia-tech,,True
+8,"Oct 11, 2025",houston,oklahoma-state,,True
+8,"Oct 11, 2025",indiana,oregon,,True
+8,"Oct 11, 2025",iowa,wisconsin,,True
+8,"Oct 11, 2025",james-madison,louisiana-lafayette,,True
+8,"Oct 11, 2025",kansas-state,texas-christian,,True
+8,"Oct 11, 2025",kent-state,massachusetts,,True
+8,"Oct 11, 2025",louisiana-state,south-carolina,,True
+8,"Oct 11, 2025",marshall,old-dominion,,True
+8,"Oct 11, 2025",miami-oh,akron,,True
+8,"Oct 11, 2025",minnesota,purdue,,True
+8,"Oct 11, 2025",mississippi,washington-state,,True
+8,"Oct 11, 2025",navy,temple,,True
+8,"Oct 11, 2025",nebraska,maryland,,True
+8,"Oct 11, 2025",nevada-las-vegas,air-force,,True
+8,"Oct 11, 2025",northwestern,penn-state,,True
+8,"Oct 11, 2025",notre-dame,north-carolina-state,,True
+8,"Oct 11, 2025",ohio-state,illinois,,True
+8,"Oct 11, 2025",pittsburgh,florida-state,,True
+8,"Oct 11, 2025",san-diego-state,nevada,,True
+8,"Oct 11, 2025",southern-california,michigan,,True
+8,"Oct 11, 2025",southern-methodist,stanford,,True
+8,"Oct 11, 2025",tennessee,arkansas,,True
+8,"Oct 11, 2025",texas,oklahoma,,True
+8,"Oct 11, 2025",texas-am,florida,,True
+8,"Oct 11, 2025",texas-tech,kansas,,True
+8,"Oct 11, 2025",texas-san-antonio,rice,,True
+8,"Oct 11, 2025",troy,texas-state,,True
+8,"Oct 11, 2025",ucla,michigan-state,,True
+8,"Oct 11, 2025",utah,arizona-state,,True
+8,"Oct 11, 2025",wake-forest,oregon-state,,True
+8,"Oct 11, 2025",western-michigan,ball-state,,True
+8,"Oct 11, 2025",wyoming,san-jose-state,,True
+8,"Oct 12, 2025",hawaii,utah-state,,True
+,,FCS:,FCS:,,False
+9,"Oct 14, 2025",arkansas-state,south-alabama,,True
+9,"Oct 14, 2025",florida-international,western-kentucky,,True
+9,"Oct 14, 2025",liberty,new-mexico-state,,True
+9,"Oct 15, 2025",jacksonville-state,delaware,,True
+9,"Oct 15, 2025",texas-el-paso,sam-houston-state,,True
+9,"Oct 16, 2025",east-carolina,tulsa,,True
+9,"Oct 17, 2025",california,north-carolina,,True
+9,"Oct 17, 2025",louisville,miami-fl,,True
+9,"Oct 17, 2025",minnesota,nebraska,,True
+9,"Oct 17, 2025",utah-state,san-jose-state,,True
+9,"Oct 18, 2025",air-force,wyoming,,True
+9,"Oct 18, 2025",alabama,tennessee,,True
+9,"Oct 18, 2025",alabama-birmingham,memphis,,True
+9,"Oct 18, 2025",arizona-state,texas-tech,,True
+9,"Oct 18, 2025",ball-state,akron,,True
+9,"Oct 18, 2025",boise-state,nevada-las-vegas,,True
+9,"Oct 18, 2025",brigham-young,utah,,True
+9,"Oct 18, 2025",buffalo,massachusetts,,True
+9,"Oct 18, 2025",central-florida,west-virginia,,True
+9,"Oct 18, 2025",central-michigan,bowling-green-state,,True
+9,"Oct 18, 2025",cincinnati,oklahoma-state,,True
+9,"Oct 18, 2025",coastal-carolina,appalachian-state,,True
+9,"Oct 18, 2025",connecticut,boston-college,,True
+9,"Oct 18, 2025",florida,mississippi-state,,True
+9,"Oct 18, 2025",georgia,mississippi,,True
+9,"Oct 18, 2025",georgia-southern,georgia-state,,True
+9,"Oct 18, 2025",georgia-tech,duke,,True
+9,"Oct 18, 2025",hawaii,colorado-state,,True
+9,"Oct 18, 2025",houston,arizona,,True
+9,"Oct 18, 2025",indiana,michigan-state,,True
+9,"Oct 18, 2025",iowa,penn-state,,True
+9,"Oct 18, 2025",james-madison,old-dominion,,True
+9,"Oct 18, 2025",marshall,texas-state,,True
+9,"Oct 18, 2025",miami-oh,eastern-michigan,,True
+9,"Oct 18, 2025",michigan,washington,,True
+9,"Oct 18, 2025",missouri,auburn,,True
+9,"Oct 18, 2025",new-mexico,nevada,,True
+9,"Oct 18, 2025",north-texas,texas-san-antonio,,True
+9,"Oct 18, 2025",northwestern,purdue,,True
+9,"Oct 18, 2025",notre-dame,southern-california,,True
+9,"Oct 18, 2025",ohio,northern-illinois,,True
+9,"Oct 18, 2025",ohio-state,wisconsin,,True
+9,"Oct 18, 2025",oklahoma,south-carolina,,True
+9,"Oct 18, 2025",oregon,rutgers,,True
+9,"Oct 18, 2025",oregon-state,FCS:Lafayette,,True
+9,"Oct 18, 2025",pittsburgh,syracuse,,True
+9,"Oct 18, 2025",south-florida,florida-atlantic,,True
+9,"Oct 18, 2025",southern-methodist,clemson,,True
+9,"Oct 18, 2025",southern-mississippi,louisiana-lafayette,,True
+9,"Oct 18, 2025",stanford,florida-state,,True
+9,"Oct 18, 2025",temple,charlotte,,True
+9,"Oct 18, 2025",texas,kentucky,,True
+9,"Oct 18, 2025",texas-am,arkansas,,True
+9,"Oct 18, 2025",texas-christian,baylor,,True
+9,"Oct 18, 2025",toledo,kent-state,,True
+9,"Oct 18, 2025",troy,louisiana-monroe,,True
+9,"Oct 18, 2025",tulane,army,,True
+9,"Oct 18, 2025",ucla,maryland,,True
+9,"Oct 18, 2025",vanderbilt,louisiana-state,,True
+9,"Oct 18, 2025",virginia,washington-state,,True
+,,FCS:,FCS:,,False
+10,"Oct 21, 2025",kennesaw-state,florida-international,,True
+10,"Oct 21, 2025",western-kentucky,louisiana-tech,,True
+10,"Oct 22, 2025",delaware,middle-tennessee-state,,True
+10,"Oct 22, 2025",missouri-state,new-mexico-state,,True
+10,"Oct 23, 2025",south-alabama,georgia-state,,True
+10,"Oct 24, 2025",boise-state,nevada,,True
+10,"Oct 24, 2025",north-texas,charlotte,,True
+10,"Oct 24, 2025",virginia-tech,california,,True
+10,"Oct 25, 2025",akron,buffalo,,True
+10,"Oct 25, 2025",alabama,south-carolina,,True
+10,"Oct 25, 2025",arkansas-state,georgia-southern,,True
+10,"Oct 25, 2025",auburn,arkansas,,True
+10,"Oct 25, 2025",brigham-young,iowa-state,,True
+10,"Oct 25, 2025",central-michigan,massachusetts,,True
+10,"Oct 25, 2025",cincinnati,baylor,,True
+10,"Oct 25, 2025",georgia-tech,syracuse,,True
+10,"Oct 25, 2025",houston,arizona-state,,True
+10,"Oct 25, 2025",indiana,ucla,,True
+10,"Oct 25, 2025",iowa,minnesota,,True
+10,"Oct 25, 2025",kansas-state,kansas,,True
+10,"Oct 25, 2025",kent-state,bowling-green-state,,True
+10,"Oct 25, 2025",louisville,boston-college,,True
+10,"Oct 25, 2025",memphis,south-florida,,True
+10,"Oct 25, 2025",miami-fl,stanford,,True
+10,"Oct 25, 2025",miami-oh,western-michigan,,True
+10,"Oct 25, 2025",michigan,michigan-state,,True
+10,"Oct 25, 2025",mississippi,oklahoma,,True
+10,"Oct 25, 2025",navy,florida-atlantic,,True
+10,"Oct 25, 2025",nebraska,northwestern,,True
+10,"Oct 25, 2025",new-mexico,utah-state,,True
+10,"Oct 25, 2025",northern-illinois,ball-state,,True
+10,"Oct 25, 2025",ohio,eastern-michigan,,True
+10,"Oct 25, 2025",old-dominion,appalachian-state,,True
+10,"Oct 25, 2025",oregon,wisconsin,,True
+10,"Oct 25, 2025",pittsburgh,north-carolina-state,,True
+10,"Oct 25, 2025",rice,connecticut,,True
+10,"Oct 25, 2025",rutgers,purdue,,True
+10,"Oct 25, 2025",san-diego-state,fresno-state,,True
+10,"Oct 25, 2025",southern-mississippi,louisiana-monroe,,True
+10,"Oct 25, 2025",temple,tulsa,,True
+10,"Oct 25, 2025",tennessee,kentucky,,True
+10,"Oct 25, 2025",texas,mississippi-state,,True
+10,"Oct 25, 2025",texas-am,louisiana-state,,True
+10,"Oct 25, 2025",texas-christian,west-virginia,,True
+10,"Oct 25, 2025",texas-tech,oklahoma-state,,True
+10,"Oct 25, 2025",troy,louisiana-lafayette,,True
+10,"Oct 25, 2025",utah,colorado,,True
+10,"Oct 25, 2025",vanderbilt,missouri,,True
+10,"Oct 25, 2025",virginia,north-carolina,,True
+10,"Oct 25, 2025",wake-forest,southern-methodist,,True
+10,"Oct 25, 2025",washington,illinois,,True
+10,"Oct 25, 2025",washington-state,toledo,,True
+10,"Oct 25, 2025",wyoming,colorado-state,,True
+,,FCS:,FCS:,,False
+11,"Oct 28, 2025",james-madison,texas-state,,True
+11,"Oct 28, 2025",kennesaw-state,texas-el-paso,,True
+11,"Oct 29, 2025",jacksonville-state,middle-tennessee-state,,True
+11,"Oct 29, 2025",missouri-state,florida-international,,True
+11,"Oct 30, 2025",coastal-carolina,marshall,,True
+11,"Oct 30, 2025",texas-san-antonio,tulane,,True
+11,"Oct 31, 2025",louisiana-tech,sam-houston-state,,True
+11,"Oct 31, 2025",memphis,rice,,True
+11,"Oct 31, 2025",north-carolina,syracuse,,True
+11,"Nov 1, 2025",arizona,colorado,,True
+11,"Nov 1, 2025",arizona-state,iowa-state,,True
+11,"Nov 1, 2025",arkansas-state,troy,,True
+11,"Nov 1, 2025",army,air-force,,True
+11,"Nov 1, 2025",baylor,central-florida,,True
+11,"Nov 1, 2025",buffalo,bowling-green-state,,True
+11,"Nov 1, 2025",connecticut,alabama-birmingham,,True
+11,"Nov 1, 2025",duke,clemson,,True
+11,"Nov 1, 2025",east-carolina,temple,,True
+11,"Nov 1, 2025",florida-state,wake-forest,,True
+11,"Nov 1, 2025",fresno-state,boise-state,,True
+11,"Nov 1, 2025",georgia,florida,,True
+11,"Nov 1, 2025",illinois,rutgers,,True
+11,"Nov 1, 2025",indiana,maryland,,True
+11,"Nov 1, 2025",kansas,oklahoma-state,,True
+11,"Nov 1, 2025",kentucky,auburn,,True
+11,"Nov 1, 2025",liberty,delaware,,True
+11,"Nov 1, 2025",louisiana-lafayette,south-alabama,,True
+11,"Nov 1, 2025",louisville,virginia-tech,,True
+11,"Nov 1, 2025",michigan,purdue,,True
+11,"Nov 1, 2025",minnesota,michigan-state,,True
+11,"Nov 1, 2025",mississippi,south-carolina,,True
+11,"Nov 1, 2025",mississippi-state,arkansas,,True
+11,"Nov 1, 2025",new-mexico,nevada-las-vegas,,True
+11,"Nov 1, 2025",north-carolina-state,georgia-tech,,True
+11,"Nov 1, 2025",north-texas,navy,,True
+11,"Nov 1, 2025",notre-dame,boston-college,,True
+11,"Nov 1, 2025",ohio-state,penn-state,,True
+11,"Nov 1, 2025",oklahoma,tennessee,,True
+11,"Nov 1, 2025",old-dominion,louisiana-monroe,,True
+11,"Nov 1, 2025",oregon-state,washington-state,,True
+11,"Nov 1, 2025",pittsburgh,stanford,,True
+11,"Nov 1, 2025",san-diego-state,wyoming,,True
+11,"Nov 1, 2025",san-jose-state,hawaii,,True
+11,"Nov 1, 2025",southern-california,nebraska,,True
+11,"Nov 1, 2025",southern-methodist,miami-fl,,True
+11,"Nov 1, 2025",texas,vanderbilt,,True
+11,"Nov 1, 2025",texas-tech,kansas-state,,True
+11,"Nov 1, 2025",utah,cincinnati,,True
+11,"Nov 1, 2025",virginia,california,,True
+11,"Nov 1, 2025",west-virginia,houston,,True
+11,"Nov 1, 2025",western-kentucky,new-mexico-state,,True
+11,"Nov 1, 2025",western-michigan,central-michigan,,True
+,,FCS:,FCS:,,False
+12,"Nov 4, 2025",akron,massachusetts,,True
+12,"Nov 4, 2025",ohio,miami-oh,,True
+12,"Nov 5, 2025",ball-state,kent-state,,True
+12,"Nov 5, 2025",toledo,northern-illinois,,True
+12,"Nov 6, 2025",georgia-southern,appalachian-state,,True
+12,"Nov 6, 2025",south-florida,texas-san-antonio,,True
+12,"Nov 7, 2025",houston,central-florida,,True
+12,"Nov 7, 2025",southern-california,northwestern,,True
+12,"Nov 7, 2025",tulane,memphis,,True
+12,"Nov 8, 2025",air-force,san-jose-state,,True
+12,"Nov 8, 2025",alabama,louisiana-state,,True
+12,"Nov 8, 2025",arizona,kansas,,True
+12,"Nov 8, 2025",army,temple,,True
+12,"Nov 8, 2025",california,louisville,,True
+12,"Nov 8, 2025",clemson,florida-state,,True
+12,"Nov 8, 2025",coastal-carolina,georgia-state,,True
+12,"Nov 8, 2025",connecticut,duke,,True
+12,"Nov 8, 2025",delaware,louisiana-tech,,True
+12,"Nov 8, 2025",east-carolina,charlotte,,True
+12,"Nov 8, 2025",eastern-michigan,bowling-green-state,,True
+12,"Nov 8, 2025",florida-atlantic,tulsa,,True
+12,"Nov 8, 2025",florida-international,middle-tennessee-state,,True
+12,"Nov 8, 2025",georgia,mississippi-state,,True
+12,"Nov 8, 2025",hawaii,san-diego-state,,True
+12,"Nov 8, 2025",indiana,penn-state,,True
+12,"Nov 8, 2025",iowa-state,texas-christian,,True
+12,"Nov 8, 2025",jacksonville-state,texas-el-paso,,True
+12,"Nov 8, 2025",james-madison,marshall,,True
+12,"Nov 8, 2025",kennesaw-state,new-mexico-state,,True
+12,"Nov 8, 2025",kentucky,florida,,True
+12,"Nov 8, 2025",louisiana-lafayette,texas-state,,True
+12,"Nov 8, 2025",miami-fl,syracuse,,True
+12,"Nov 8, 2025",mississippi,FCS:Citadel,,True
+12,"Nov 8, 2025",missouri-state,liberty,,True
+12,"Nov 8, 2025",nebraska,ucla,,True
+12,"Nov 8, 2025",nevada-las-vegas,colorado-state,,True
+12,"Nov 8, 2025",north-carolina,stanford,,True
+12,"Nov 8, 2025",notre-dame,navy,,True
+12,"Nov 8, 2025",ohio-state,purdue,,True
+12,"Nov 8, 2025",oregon,iowa,,True
+12,"Nov 8, 2025",rice,alabama-birmingham,,True
+12,"Nov 8, 2025",rutgers,maryland,,True
+12,"Nov 8, 2025",sam-houston-state,oregon-state,,True
+12,"Nov 8, 2025",southern-methodist,boston-college,,True
+12,"Nov 8, 2025",southern-mississippi,arkansas-state,,True
+12,"Nov 8, 2025",texas-am,missouri,,True
+12,"Nov 8, 2025",texas-tech,brigham-young,,True
+12,"Nov 8, 2025",utah-state,nevada,,True
+12,"Nov 8, 2025",vanderbilt,auburn,,True
+12,"Nov 8, 2025",wake-forest,virginia,,True
+12,"Nov 8, 2025",west-virginia,colorado,,True
+12,"Nov 8, 2025",wisconsin,washington,,True
+,,FCS:,FCS:,,False
+13,"Nov 11, 2025",kent-state,akron,,True
+13,"Nov 11, 2025",western-michigan,ohio,,True
+13,"Nov 12, 2025",central-michigan,buffalo,,True
+13,"Nov 12, 2025",northern-illinois,massachusetts,,True
+13,"Nov 12, 2025",toledo,miami-oh,,True
+13,"Nov 13, 2025",old-dominion,troy,,True
+13,"Nov 14, 2025",clemson,louisville,,True
+13,"Nov 14, 2025",oregon,minnesota,,True
+13,"Nov 15, 2025",arizona,cincinnati,,True
+13,"Nov 15, 2025",arizona-state,west-virginia,,True
+13,"Nov 15, 2025",brigham-young,texas-christian,,True
+13,"Nov 15, 2025",connecticut,air-force,,True
+13,"Nov 15, 2025",east-carolina,memphis,,True
+13,"Nov 15, 2025",eastern-michigan,ball-state,,True
+13,"Nov 15, 2025",florida-international,liberty,,True
+13,"Nov 15, 2025",florida-state,virginia-tech,,True
+13,"Nov 15, 2025",fresno-state,wyoming,,True
+13,"Nov 15, 2025",georgia,texas,,True
+13,"Nov 15, 2025",georgia-southern,coastal-carolina,,True
+13,"Nov 15, 2025",georgia-tech,boston-college,,True
+13,"Nov 15, 2025",illinois,maryland,,True
+13,"Nov 15, 2025",indiana,wisconsin,,True
+13,"Nov 15, 2025",jacksonville-state,kennesaw-state,,True
+13,"Nov 15, 2025",james-madison,appalachian-state,,True
+13,"Nov 15, 2025",kansas-state,oklahoma-state,,True
+13,"Nov 15, 2025",kentucky,FCS:Tennessee Tech,,True
+13,"Nov 15, 2025",louisiana-state,arkansas,,True
+13,"Nov 15, 2025",marshall,georgia-state,,True
+13,"Nov 15, 2025",miami-fl,north-carolina-state,,True
+13,"Nov 15, 2025",michigan,northwestern,,True
+13,"Nov 15, 2025",mississippi,florida,,True
+13,"Nov 15, 2025",missouri,mississippi-state,,True
+13,"Nov 15, 2025",missouri-state,texas-el-paso,,True
+13,"Nov 15, 2025",navy,south-florida,,True
+13,"Nov 15, 2025",nevada,san-jose-state,,True
+13,"Nov 15, 2025",nevada-las-vegas,utah-state,,True
+13,"Nov 15, 2025",new-mexico,colorado-state,,True
+13,"Nov 15, 2025",north-texas,alabama-birmingham,,True
+13,"Nov 15, 2025",notre-dame,pittsburgh,,True
+13,"Nov 15, 2025",ohio-state,ucla,,True
+13,"Nov 15, 2025",oklahoma,alabama,,True
+13,"Nov 15, 2025",penn-state,michigan-state,,True
+13,"Nov 15, 2025",sam-houston-state,delaware,,True
+13,"Nov 15, 2025",san-diego-state,boise-state,,True
+13,"Nov 15, 2025",south-alabama,louisiana-monroe,,True
+13,"Nov 15, 2025",southern-california,iowa,,True
+13,"Nov 15, 2025",tennessee,new-mexico-state,,True
+13,"Nov 15, 2025",texas-am,south-carolina,,True
+13,"Nov 15, 2025",texas-state,southern-mississippi,,True
+13,"Nov 15, 2025",texas-tech,central-florida,,True
+13,"Nov 15, 2025",texas-san-antonio,charlotte,,True
+13,"Nov 15, 2025",tulane,florida-atlantic,,True
+13,"Nov 15, 2025",tulsa,oregon-state,,True
+13,"Nov 15, 2025",utah,baylor,,True
+13,"Nov 15, 2025",virginia,duke,,True
+13,"Nov 15, 2025",wake-forest,north-carolina,,True
+13,"Nov 15, 2025",washington,purdue,,True
+13,"Nov 15, 2025",washington-state,louisiana-tech,,True
+13,"Nov 15, 2025",western-kentucky,middle-tennessee-state,,True
+,,FCS:,FCS:,,False
+14,"Nov 18, 2025",akron,bowling-green-state,,True
+14,"Nov 18, 2025",ohio,massachusetts,,True
+14,"Nov 18, 2025",western-michigan,northern-illinois,,True
+14,"Nov 19, 2025",central-michigan,kent-state,,True
+14,"Nov 19, 2025",miami-oh,buffalo,,True
+14,"Nov 20, 2025",louisiana-lafayette,arkansas-state,,True
+14,"Nov 21, 2025",nevada-las-vegas,hawaii,,True
+14,"Nov 21, 2025",north-carolina-state,florida-state,,True
+14,"Nov 22, 2025",alabama,FCS:Eastern Illinois,,True
+14,"Nov 22, 2025",appalachian-state,marshall,,True
+14,"Nov 22, 2025",arizona,baylor,,True
+14,"Nov 22, 2025",arizona-state,colorado,,True
+14,"Nov 22, 2025",auburn,FCS:Mercer,,True
+14,"Nov 22, 2025",boise-state,colorado-state,,True
+14,"Nov 22, 2025",brigham-young,cincinnati,,True
+14,"Nov 22, 2025",central-florida,oklahoma-state,,True
+14,"Nov 22, 2025",clemson,FCS:Furman,,True
+14,"Nov 22, 2025",connecticut,florida-atlantic,,True
+14,"Nov 22, 2025",duke,north-carolina,,True
+14,"Nov 22, 2025",florida-international,jacksonville-state,,True
+14,"Nov 22, 2025",georgia,charlotte,,True
+14,"Nov 22, 2025",iowa,michigan-state,,True
+14,"Nov 22, 2025",iowa-state,kansas,,True
+14,"Nov 22, 2025",james-madison,washington-state,,True
+14,"Nov 22, 2025",kennesaw-state,missouri-state,,True
+14,"Nov 22, 2025",louisiana-state,western-kentucky,,True
+14,"Nov 22, 2025",louisiana-tech,liberty,,True
+14,"Nov 22, 2025",miami-fl,virginia-tech,,True
+14,"Nov 22, 2025",michigan,maryland,,True
+14,"Nov 22, 2025",middle-tennessee-state,sam-houston-state,,True
+14,"Nov 22, 2025",nevada,wyoming,,True
+14,"Nov 22, 2025",new-mexico,air-force,,True
+14,"Nov 22, 2025",new-mexico-state,texas-el-paso,,True
+14,"Nov 22, 2025",north-texas,rice,,True
+14,"Nov 22, 2025",northwestern,minnesota,,True
+14,"Nov 22, 2025",notre-dame,syracuse,,True
+14,"Nov 22, 2025",ohio-state,rutgers,,True
+14,"Nov 22, 2025",oklahoma,missouri,,True
+14,"Nov 22, 2025",old-dominion,georgia-southern,,True
+14,"Nov 22, 2025",oregon,southern-california,,True
+14,"Nov 22, 2025",penn-state,nebraska,,True
+14,"Nov 22, 2025",pittsburgh,georgia-tech,,True
+14,"Nov 22, 2025",san-diego-state,san-jose-state,,True
+14,"Nov 22, 2025",south-alabama,southern-mississippi,,True
+14,"Nov 22, 2025",south-carolina,coastal-carolina,,True
+14,"Nov 22, 2025",south-florida,alabama-birmingham,,True
+14,"Nov 22, 2025",southern-methodist,louisville,,True
+14,"Nov 22, 2025",stanford,california,,True
+14,"Nov 22, 2025",tennessee,florida,,True
+14,"Nov 22, 2025",texas,arkansas,,True
+14,"Nov 22, 2025",texas-am,FCS:Samford,,True
+14,"Nov 22, 2025",texas-christian,houston,,True
+14,"Nov 22, 2025",texas-state,louisiana-monroe,,True
+14,"Nov 22, 2025",texas-san-antonio,east-carolina,,True
+14,"Nov 22, 2025",toledo,ball-state,,True
+14,"Nov 22, 2025",troy,georgia-state,,True
+14,"Nov 22, 2025",tulane,temple,,True
+14,"Nov 22, 2025",tulsa,army,,True
+14,"Nov 22, 2025",utah,kansas-state,,True
+14,"Nov 22, 2025",utah-state,fresno-state,,True
+14,"Nov 22, 2025",vanderbilt,kentucky,,True
+14,"Nov 22, 2025",wake-forest,delaware,,True
+14,"Nov 22, 2025",washington,ucla,,True
+14,"Nov 22, 2025",wisconsin,illinois,,True
+,,FCS:,FCS:,,False
+15,"Nov 25, 2025",bowling-green-state,massachusetts,,True
+15,"Nov 25, 2025",western-michigan,eastern-michigan,,True
+15,"Nov 27, 2025",navy,memphis,,True
+15,"Nov 28, 2025",air-force,colorado-state,,True
+15,"Nov 28, 2025",arizona,arizona-state,,True
+15,"Nov 28, 2025",boise-state,utah-state,,True
+15,"Nov 28, 2025",georgia,georgia-tech,,True
+15,"Nov 28, 2025",indiana,purdue,,True
+15,"Nov 28, 2025",iowa,nebraska,,True
+15,"Nov 28, 2025",kent-state,northern-illinois,,True
+15,"Nov 28, 2025",mississippi,mississippi-state,,True
+15,"Nov 28, 2025",new-mexico,san-diego-state,,True
+15,"Nov 28, 2025",north-texas,temple,,True
+15,"Nov 28, 2025",ohio,buffalo,,True
+15,"Nov 28, 2025",texas,texas-am,,True
+15,"Nov 28, 2025",utah,kansas,,True
+15,"Nov 29, 2025",alabama,auburn,,True
+15,"Nov 29, 2025",alabama-birmingham,tulsa,,True
+15,"Nov 29, 2025",arkansas-state,appalachian-state,,True
+15,"Nov 29, 2025",army,texas-san-antonio,,True
+15,"Nov 29, 2025",boston-college,syracuse,,True
+15,"Nov 29, 2025",brigham-young,central-florida,,True
+15,"Nov 29, 2025",california,southern-methodist,,True
+15,"Nov 29, 2025",clemson,south-carolina,,True
+15,"Nov 29, 2025",delaware,texas-el-paso,,True
+15,"Nov 29, 2025",duke,wake-forest,,True
+15,"Nov 29, 2025",east-carolina,florida-atlantic,,True
+15,"Nov 29, 2025",florida,florida-state,,True
+15,"Nov 29, 2025",florida-international,sam-houston-state,,True
+15,"Nov 29, 2025",fresno-state,san-jose-state,,True
+15,"Nov 29, 2025",georgia-southern,marshall,,True
+15,"Nov 29, 2025",hawaii,wyoming,,True
+15,"Nov 29, 2025",houston,baylor,,True
+15,"Nov 29, 2025",illinois,northwestern,,True
+15,"Nov 29, 2025",iowa-state,oklahoma-state,,True
+15,"Nov 29, 2025",jacksonville-state,western-kentucky,,True
+15,"Nov 29, 2025",james-madison,coastal-carolina,,True
+15,"Nov 29, 2025",kansas-state,colorado,,True
+15,"Nov 29, 2025",kennesaw-state,liberty,,True
+15,"Nov 29, 2025",louisiana-lafayette,louisiana-monroe,,True
+15,"Nov 29, 2025",louisiana-tech,missouri-state,,True
+15,"Nov 29, 2025",louisville,kentucky,,True
+15,"Nov 29, 2025",miami-fl,pittsburgh,,True
+15,"Nov 29, 2025",miami-oh,ball-state,,True
+15,"Nov 29, 2025",michigan-state,maryland,,True
+15,"Nov 29, 2025",middle-tennessee-state,new-mexico-state,,True
+15,"Nov 29, 2025",minnesota,wisconsin,,True
+15,"Nov 29, 2025",missouri,arkansas,,True
+15,"Nov 29, 2025",nevada-las-vegas,nevada,,True
+15,"Nov 29, 2025",north-carolina-state,north-carolina,,True
+15,"Nov 29, 2025",notre-dame,stanford,,True
+15,"Nov 29, 2025",ohio-state,michigan,,True
+15,"Nov 29, 2025",oklahoma,louisiana-state,,True
+15,"Nov 29, 2025",old-dominion,georgia-state,,True
+15,"Nov 29, 2025",oregon,washington,,True
+15,"Nov 29, 2025",penn-state,rutgers,,True
+15,"Nov 29, 2025",south-florida,rice,,True
+15,"Nov 29, 2025",southern-california,ucla,,True
+15,"Nov 29, 2025",texas-christian,cincinnati,,True
+15,"Nov 29, 2025",texas-state,south-alabama,,True
+15,"Nov 29, 2025",texas-tech,west-virginia,,True
+15,"Nov 29, 2025",toledo,central-michigan,,True
+15,"Nov 29, 2025",troy,southern-mississippi,,True
+15,"Nov 29, 2025",tulane,charlotte,,True
+15,"Nov 29, 2025",vanderbilt,tennessee,,True
+15,"Nov 29, 2025",virginia,virginia-tech,,True
+15,"Nov 29, 2025",washington-state,oregon-state,,True
+,,FCS:,FCS:,,False
+16,"Dec 5, 2025",boise-state,nevada-las-vegas,,True
+16,"Dec 5, 2025",james-madison,troy,,True
+16,"Dec 5, 2025",kennesaw-state,jacksonville-state,,True
+16,"Dec 5, 2025",tulane,north-texas,,True
+16,"Dec 6, 2025",duke,virginia,,True
+16,"Dec 6, 2025",georgia,alabama,,True
+16,"Dec 6, 2025",indiana,ohio-state,,True
+16,"Dec 6, 2025",texas-tech,brigham-young,,True
+16,"Dec 6, 2025",western-michigan,miami-oh,,True
+,,FCS:,FCS:,,False
+17,"Dec 13, 2025",navy,army,,True
+17,"Dec 13, 2025",washington,boise-state,LA Bowl,True
+,,FCS:,FCS:,,False
+18,"Dec 16, 2025",jacksonville-state,troy,Salute to Veterans Bowl,True
+18,"Dec 17, 2025",delaware,louisiana-lafayette,68 Ventures Bowl,True
+18,"Dec 17, 2025",old-dominion,south-florida,Cure Bowl,True
+18,"Dec 18, 2025",arkansas-state,missouri-state,Xbox Bowl,True
+18,"Dec 19, 2025",alabama,oklahoma,College Football Playoff - First Round,True
+18,"Dec 19, 2025",north-carolina-state,memphis,Union Home Mortgage Gasparilla Bowl,True
+18,"Dec 19, 2025",western-michigan,kennesaw-state,Myrtle Beach Bowl,True
+18,"Dec 20, 2025",miami-fl,texas-am,College Football Playoff - First Round,True
+18,"Dec 20, 2025",mississippi,tulane,College Football Playoff - First Round,True
+18,"Dec 20, 2025",oregon,james-madison,College Football Playoff - First Round,True
+18,"Dec 22, 2025",washington-state,utah-state,Famous Idaho Potato Bowl,True
+,,FCS:,FCS:,,False
+19,"Dec 23, 2025",louisville,toledo,Boca Raton Bowl,True
+19,"Dec 23, 2025",ohio,nevada-las-vegas,Frisco Bowl,True
+19,"Dec 23, 2025",western-kentucky,southern-mississippi,New Orleans Bowl,True
+19,"Dec 24, 2025",hawaii,california,Hawaii Bowl,True
+19,"Dec 26, 2025",minnesota,new-mexico,Rate Bowl,True
+19,"Dec 26, 2025",northwestern,central-michigan,GameAbove Sports Bowl,True
+19,"Dec 26, 2025",texas-san-antonio,florida-international,First Responder Bowl,True
+19,"Dec 27, 2025",army,connecticut,Fenway Bowl,True
+19,"Dec 27, 2025",brigham-young,georgia-tech,Pop-Tarts Bowl,True
+19,"Dec 27, 2025",east-carolina,pittsburgh,Military Bowl,True
+19,"Dec 27, 2025",fresno-state,miami-oh,Arizona Bowl,True
+19,"Dec 27, 2025",houston,louisiana-state,Texas Bowl,True
+19,"Dec 27, 2025",north-texas,san-diego-state,New Mexico Bowl,True
+19,"Dec 27, 2025",penn-state,clemson,Pinstripe Bowl,True
+19,"Dec 27, 2025",virginia,missouri,Gator Bowl,True
+,,FCS:,FCS:,,False
+20,"Dec 29, 2025",georgia-southern,appalachian-state,Birmingham Bowl,True
+,,FCS:,FCS:,,False
+21,"Dec 30, 2025",illinois,tennessee,Music City Bowl,True
+21,"Dec 30, 2025",louisiana-tech,coastal-carolina,Independence Bowl,True
+21,"Dec 30, 2025",texas-christian,southern-california,Alamo Bowl,True
+21,"Dec 31, 2025",duke,arizona-state,Sun Bowl,True
+21,"Dec 31, 2025",iowa,vanderbilt,ReliaQuest Bowl,True
+21,"Dec 31, 2025",miami-fl,ohio-state,Cotton Bowl,True
+21,"Dec 31, 2025",texas,michigan,Citrus Bowl,True
+21,"Dec 31, 2025",utah,nebraska,Las Vegas Bowl,True
+21,"Jan 1, 2026",indiana,alabama,Rose Bowl,True
+21,"Jan 1, 2026",mississippi,georgia,Sugar Bowl,True
+21,"Jan 1, 2026",oregon,texas-tech,Orange Bowl,True
+21,"Jan 2, 2026",navy,cincinnati,Liberty Bowl,True
+21,"Jan 2, 2026",southern-methodist,arizona,Holiday Bowl,True
+21,"Jan 2, 2026",texas-state,rice,Armed Forces Bowl,True
+21,"Jan 2, 2026",wake-forest,mississippi-state,Duke's Mayo Bowl,True
+,,FCS:,FCS:,,False
+22,"Jan 8, 2026",miami-fl,mississippi,Fiesta Bowl,True
+22,"Jan 9, 2026",indiana,oregon,Peach Bowl,True
+,,FCS:,FCS:,,False
+23,"Jan 19, 2026",indiana,miami-fl,College Football Playoff National Championship,True
