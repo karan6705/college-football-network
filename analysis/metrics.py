@@ -13,10 +13,12 @@ from common import load_graph, conference_groups, results_path
 
 
 def main(path, season, conf_attr):
+    """Compute the required and extra metrics for one season and save them to results/metrics_<season>.csv."""
     G = load_graph(path, conf_attr)
     rows = []
 
     def add(metric, value):
+        """Append one (metric, value) row to the output table."""
         rows.append((metric, value))
 
     add("season", season)

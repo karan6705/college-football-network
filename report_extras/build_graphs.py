@@ -4,9 +4,11 @@ Rules match data/build_network.py: both teams FBS, no postseason, no conference 
 import csv, json, networkx as nx, collections
 
 CHAMP_2026 = {"2026-12-04", "2026-12-05"}       # championship weekend (Army-Navy on Dec 12 stays)
+# Dates of the 2025 conference championship games, which are dropped.
 CHAMP_2025 = {"Dec 5, 2025", "Dec 6, 2025"}
 
 def build(year):
+    """Build the Sports-Reference cross-check graph for one season with the same rules as data/build_network.py, write football_<year>_sr.graphml, and print its counts."""
     conf = json.load(open(f"conf{year}.json"))
     conf = {t: ("Sun Belt" if c.startswith("Sun Belt") else c) for t, c in conf.items()}
     if year == 2025:

@@ -26,6 +26,7 @@ import matplotlib.pyplot as plt
 import networkx as nx
 from matplotlib.lines import Line2D
 
+# Fixed layout seed (figures never change between runs) and PNG resolution.
 SEED = 42
 DPI = 300
 
@@ -42,9 +43,11 @@ CONF_2000 = {
 COLORS = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100",
           "#e87ba4", "#008300", "#6250d6", "#e34948",
           "#1c2f73", "#8a5a2b", "#0e6f7a", "#8a2a5c"]
+# Marker shapes: groups 1-8 circles, 9-16 squares, and so on, so every group has a unique color + shape.
 SHAPES = ["o", "s", "^", "D"]
 INDEPENDENT_COLOR = "#8c8c8c"
 EDGE_COLOR = "#bdbdbd"
+# White outline drawn behind label text so names stay readable over edges.
 TEXT_HALO = [pe.withStroke(linewidth=2.5, foreground="white")]
 
 

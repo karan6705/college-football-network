@@ -190,3 +190,26 @@ level,step,team_a,team_b,betweenness,n_tied,tie_broken,tied_edges
 11,189,LouisianaMonroe,Tennessee,18.607143,1,no,
 11,190,Florida,MiddleTennesseeState,24.0,2,yes,Florida-MiddleTennesseeState; MiddleTennesseeState-MississippiState
 11,191,MiddleTennesseeState,MississippiState,48.0,1,no,
+12,192,Akron,CentralFlorida,6.5,1,no,
+12,193,CentralFlorida,EasternMichigan,7.5,1,no,
+12,194,CentralFlorida,NorthernIllinois,14.0,1,no,
+13,195,Nebraska,NotreDame,6.142857,2,yes,Nebraska-NotreDame; NotreDame-TexasA&M
+13,196,NotreDame,TexasA&M,12.0,1,no,
+14,197,Akron,Connecticut,4.066667,1,no,
+14,198,Buffalo,Connecticut,6.366667,1,no,
+14,199,BallState,Connecticut,6.5,2,yes,BallState-Connecticut; Connecticut-EasternMichigan
+14,200,Connecticut,EasternMichigan,13.0,1,no,
+15,201,Akron,NorthernIllinois,3.2,2,yes,Akron-NorthernIllinois; Marshall-Toledo
+15,202,Buffalo,NorthernIllinois,4.066667,1,no,
+15,203,BallState,Buffalo,4.5,1,no,
+15,204,BallState,MiamiOhio,5.074242,1,no,
+15,205,EasternMichigan,MiamiOhio,5.616667,1,no,
+15,206,BowlingGreenState,EasternMichigan,6.344444,1,no,
+15,207,BowlingGreenState,Toledo,7.083333,1,no,
+15,208,Marshall,Toledo,8.152381,1,no,
+15,209,Akron,CentralMichigan,8.5,2,yes,Akron-CentralMichigan; Marshall-WesternMichigan
+15,210,Marshall,WesternMichigan,9.866667,1,no,
+15,211,CentralMichigan,Kent,10.5,4,yes,CentralMichigan-Kent; CentralMichigan-Ohio; Kent-WesternMichigan; Ohio-WesternMichigan
+15,212,CentralMichigan,Ohio,15.166667,1,no,
+15,213,Kent,WesternMichigan,21.0,2,yes,Kent-WesternMichigan; Ohio-WesternMichigan
+15,214,Ohio,WesternMichigan,42.0,1,no,

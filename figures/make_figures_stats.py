@@ -31,9 +31,12 @@ import networkx as nx
 
 from make_figures import DPI, load_graph
 
+# This figures/ folder, where outputs are saved.
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Graph file for each season.
 SEASONS = {"2000": "data/football.gml", "2025": "data/football_2025.graphml", "2026": "data/football_2026.graphml"}
 COLORS = {"2000": "#8a5a2b", "2025": "#a9b5ac", "2026": "#1f6b3a"}
+# Seeds of the Erdős–Rényi random graphs used as the small-world baseline (50 graphs).
 RANDOM_SEEDS = range(50)
 
 

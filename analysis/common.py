@@ -7,10 +7,12 @@ team names and whose node attribute "conference" holds the real conference
 import os
 import networkx as nx
 
+# Folder where every analysis script writes its CSV outputs.
 RESULTS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
 
 
 def load_graph(path, conf_attr):
+    """Read a .gml or .graphml file into a simple undirected graph keyed by team name, with the real conference (from conf_attr) stored as "conference"; repeat meetings become one edge."""
     if path.lower().endswith(".gml"):
         raw = nx.read_gml(path)  # nodes are labelled by the "label" field
     else:
@@ -34,6 +36,7 @@ def load_graph(path, conf_attr):
 
 
 def conference_groups(G):
+    """Return {conference: set of teams} for the real conference split of G."""
     groups = {}
     for n, d in G.nodes(data=True):
         groups.setdefault(d["conference"], set()).add(n)
@@ -41,5 +44,6 @@ def conference_groups(G):
 
 
 def results_path(filename):
+    """Return the full path of filename inside results/, creating the folder if needed."""
     os.makedirs(RESULTS_DIR, exist_ok=True)
     return os.path.join(RESULTS_DIR, filename)

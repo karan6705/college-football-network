@@ -26,6 +26,7 @@ from sklearn.metrics import adjusted_rand_score, normalized_mutual_info_score
 
 from common import load_graph, conference_groups, results_path
 
+# Edges whose betweenness differs by less than TOL are treated as tied.
 TOL = 1e-9
 
 
@@ -43,10 +44,12 @@ def tiebreak_most_valuable_edge(G):
 
 
 def partition_key(parts):
+    """Return a hashable, order-free key for a partition (a set of node groups), used to compare partitions."""
     return frozenset(frozenset(p) for p in parts)
 
 
 def main(path, season, conf_attr, max_comms=None):
+    """Run our Girvan-Newman loop on one season up to max_comms communities (default: number of conference groups), keep the best-modularity level, score it with ARI/NMI, check the first split against NetworkX, and save all results."""
     G0 = load_graph(path, conf_attr)
     real = conference_groups(G0)
     n_conf = len(real)

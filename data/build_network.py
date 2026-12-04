@@ -35,11 +35,14 @@ from datetime import datetime, timezone
 import networkx as nx
 import requests
 
+# HERE: this data/ folder; ROOT: the repo root (holds .env); RAW: saved API responses.
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 RAW = os.path.join(HERE, "raw")
+# CollegeFootballData API base URL, and the seasons we build.
 API = "https://api.collegefootballdata.com"
 SEASONS = [2026, 2025]
+# Prefix for the 2025 conference of schools that were not FBS in 2025 (e.g. 'Not FBS (MVFC)').
 NOT_FBS = "Not FBS"
 
 # Expected counts, used only for comparison, never written into the data.
@@ -61,6 +64,7 @@ APPROVED_REPEATS = {
            "only two Pac-12 members in 2025, home-and-home series; approved Nov 9"},
 }
 
+# Where to download Newman's 2000 network (tried in order).
 NEWMAN_URLS = [
     "https://websites.umich.edu/~mejn/netdata/football.zip",
     "http://www-personal.umich.edu/~mejn/netdata/football.zip",
@@ -70,6 +74,7 @@ NEWMAN_URLS = [
 # ---------------------------------------------------------------- API + raw files
 
 def load_key():
+    """Return the CFBD API key from .env (or the CFBD_API_KEY environment variable); stop with a message if it is missing."""
     path = os.path.join(ROOT, ".env")
     try:
         from dotenv import dotenv_values
@@ -83,10 +88,12 @@ def load_key():
 
 
 def raw_path(name):
+    """Return the path of a raw API response file inside data/raw/."""
     return os.path.join(RAW, name)
 
 
 def fetch(session, endpoint, params, filename, manifest):
+    """Call one API endpoint, save the JSON response to data/raw/<filename>, and record the request in the manifest."""
     url = API + endpoint
     r = session.get(url, params=params, timeout=60)
     if r.status_code != 200:
@@ -105,6 +112,7 @@ def fetch(session, endpoint, params, filename, manifest):
 
 
 def pull_all():
+    """Download games and team lists for every season from the API and write data/raw/manifest.json."""
     os.makedirs(RAW, exist_ok=True)
     session = requests.Session()
     session.headers["Authorization"] = f"Bearer {load_key()}"
@@ -122,11 +130,13 @@ def pull_all():
 
 
 def read_raw(filename):
+    """Load a saved raw API response from data/raw/."""
     with open(raw_path(filename), encoding="utf-8") as f:
         return json.load(f)
 
 
 def have_raw():
+    """True if every raw response file needed to build the networks is already saved."""
     return all(os.path.exists(raw_path(f"{kind}_{y}{suffix}.json"))
                for y in SEASONS
                for kind, suffix in [("games", "_regular"), ("teams_fbs", ""), ("teams_all", "")])
@@ -143,6 +153,7 @@ def g(d, *names):
 # ---------------------------------------------------------------- building
 
 def team_tables():
+    """Return, per season, the FBS teams by ID and every team's conference by ID (used for schools new to FBS)."""
     fbs, conf_any = {}, {}
     for year in SEASONS:
         fbs[year] = {t["id"]: t for t in read_raw(f"teams_fbs_{year}.json")}
@@ -159,11 +170,13 @@ def conference_for(team_id, year, fbs, conf_any):
 
 
 def is_championship(game):
+    """True if the API notes mark a game as a conference championship game."""
     notes = (g(game, "notes") or "").lower()
     return "championship" in notes
 
 
 def select_games(year, fbs):
+    """Split one season's games into kept (FBS vs FBS regular season, not championships) and dropped by reason; also list games whose API classification disagrees with the FBS list."""
     games = read_raw(f"games_{year}_regular.json")
     fbs_ids = set(fbs[year])
     kept, dropped = [], {"postseason": [], "not_both_fbs": [], "championship": [], "approved_extra": []}
@@ -187,6 +200,7 @@ def select_games(year, fbs):
 
 
 def describe(game, fbs, year):
+    """Return a one-line human-readable description of a game for the printed checks."""
     home = g(game, "homeTeam", "home_team")
     away = g(game, "awayTeam", "away_team")
     return (f"game {game['id']}, week {g(game, 'week')}: {away} at {home}"
@@ -195,6 +209,7 @@ def describe(game, fbs, year):
 
 
 def build_graph(year, kept, fbs, conf_any):
+    """Build one season's graph: a node per FBS team (school, conferences, moved, location) and one edge per matchup (game IDs, weeks, conference game, played, number of games)."""
     G = nx.Graph(season=str(year), source="CollegeFootballData API, regular season, FBS vs FBS only",
                  node_key="CFBD team ID")
     for tid, t in sorted(fbs[year].items()):
@@ -227,6 +242,7 @@ def build_graph(year, kept, fbs, conf_any):
 # ---------------------------------------------------------------- Newman 2000
 
 def download_newman():
+    """Download Newman's 2000 football.gml and football.txt into data/ unless already present; return True on success."""
     gml = os.path.join(HERE, "football.gml")
     if os.path.exists(gml):
         print("2000: data/football.gml already present, not re-downloading")
@@ -251,6 +267,7 @@ def download_newman():
 # ---------------------------------------------------------------- checks
 
 def run_checks(year, G, raw_games, kept, dropped, disagree, repeats, fbs):
+    """Print the data checks for one season (drops, counts, components, duplicates, missing values) and compare them with the expected counts; return True if all pass."""
     ok = True
     exp = EXPECTED[year]
     print(f"\n========== {year} ==========")
@@ -333,6 +350,7 @@ def run_checks(year, G, raw_games, kept, dropped, disagree, repeats, fbs):
 
 
 def main():
+    """Use saved raw data (or re-pull with --refresh), build and check both seasons, write the GraphML files, and fetch the 2000 file."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refresh", action="store_true", help="re-pull all raw data from the API")
     args = ap.parse_args()

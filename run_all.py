@@ -1,12 +1,13 @@
 """Rebuild every network, result, figure and the presentation numbers with one command.
 
 Usage (from the repo root):
-    python figures/run_all.py
+    python run_all.py
 
 Steps
   1. data/build_network.py            GraphML for 2025 and 2026 from the saved raw API data
+  1b. data/validate.py                checks every network file (no duplicates, conferences, locations, game IDs)
   2. analysis/metrics.py              required metrics, per season
-  3. analysis/girvan_newman.py        our Girvan-Newman loop, ARI and NMI, per season
+  3. analysis/girvan_newman.py        our Girvan-Newman loop to 16 communities, best-modularity level, ARI and NMI
   4. figures/make_figures.py          figures (a) and (b), per season
   4b. analysis/small_world.py         small-world and power-law tests, per season (results/small_world.jsonl)
   5. figures/make_figures_cd.py       figure (c) map, geography, figure (d) movers
@@ -18,14 +19,18 @@ import subprocess
 import sys
 from pathlib import Path
 
+# (graph file, season label, conference attribute) for each season.
 SEASONS = [("data/football.gml", "2000", "value"),
            ("data/football_2025.graphml", "2025", "conference_2025"),
            ("data/football_2026.graphml", "2026", "conference_2026")]
 
-steps = [["data/build_network.py"]]
+GN_MAX_COMMUNITIES = "16"   # split until 16 communities; the best-modularity level is kept
+
+# The ordered list of scripts to run, each with its arguments.
+steps = [["data/build_network.py"], ["data/validate.py"]]
 for path, season, attr in SEASONS:
     steps.append(["analysis/metrics.py", path, season, attr])
-    steps.append(["analysis/girvan_newman.py", path, season, attr])
+    steps.append(["analysis/girvan_newman.py", path, season, attr, GN_MAX_COMMUNITIES])
     steps.append(["figures/make_figures.py", path, season, attr])
     steps.append(["analysis/small_world.py", path, season])
 steps += [["figures/make_figures_cd.py"], ["figures/make_figures_stats.py"], ["figures/presentation/facts.py"]]

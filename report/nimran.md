@@ -61,4 +61,4 @@
 - **Name map for 2000:** match Newman's 2000 team names to CFBD team IDs, add latitude/longitude, save `data/football_2000.graphml`, and list any teams that can't be matched.
 - **`data/validate.py`:** check that every GraphML file opens in NetworkX, has one node per team with no duplicates and a conference on every node, and that every 2025/2026 edge has a game ID. Also confirm the files open in Gephi.
 - **Re-pull (Nov 23-25):** rerun with `--refresh`, flag rescheduled or canceled games, and have Sarah and Karan rerun their scripts.
-- **Final rubric check (Nov 26-29):** compare against the success criteria in `CLAUDE.md`.
+- **Final rubric check (Nov 26-29):** compare against the project's success criteria.

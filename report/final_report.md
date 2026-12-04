@@ -177,7 +177,7 @@ The schedule alone recovers the 2026 FBS conferences almost perfectly (ARI 0.981
 
 ## 6. Code, data and reproducibility
 
-Every number and figure in this report comes from a script. `python figures/run_all.py` rebuilds everything from the saved raw data in under a minute. The code package contains `data/` (build script, raw API responses, GraphML files, Newman's 2000 file), `analysis/` (metrics and Girvan-Newman), `results/` (per-season outputs), and `figures/` (figure scripts, 300 dpi figures, derived CSVs, and a README with the command for each figure).
+Every number and figure in this report comes from a script. `python run_all.py` rebuilds everything from the saved raw data in under a minute. The code package contains `data/` (build script, raw API responses, GraphML files, Newman's 2000 file), `analysis/` (metrics and Girvan-Newman), `results/` (per-season outputs), and `figures/` (figure scripts, 300 dpi figures, derived CSVs, and a README with the command for each figure).
 
 ## 7. Team contributions
 

@@ -11,10 +11,12 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.spines.
 SEASON = {"2026": "#257de0", "2025": "#f47230", "2000": "#00b894"}       # validated slots 1-3
 CAT8 = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
 GRAY = "#9a9a9a"
+# Inputs: Girvan-Newman results and small-world statistics produced by gn_check.py and small_world.py.
 res = json.load(open("gn_results.json"))
 sw = {json.loads(l)["season"]: json.loads(l) for l in open("smallworld.jsonl")}
 
 def load(s):
+    """Return (simple graph, {team: conference name}) for a season, mapping Newman's 2000 codes to names."""
     if s == "2000":
         G = nx.read_gml("football.gml", label="label"); names = {
             0: "Atlantic Coast", 1: "Big East", 2: "Big Ten", 3: "Big 12", 4: "Conference USA",
@@ -31,6 +33,7 @@ def style_map(confs):
     sm["Independents"] = (GRAY, "D"); return sm
 
 def network_panel(s, fname, title):
+    """Draw the report's side-by-side network figure for one season (real conferences vs Girvan-Newman communities, misplaced teams outlined) and save it as fname."""
     G, truth = load(s); comms = res[s]["comms"]; sm = style_map(set(truth.values()))
     pos = nx.spring_layout(G, seed=42, k=0.35, iterations=200)
     bc = nx.betweenness_centrality(G); size = {n: 25 + 2200 * bc[n] for n in G}
@@ -62,6 +65,7 @@ def network_panel(s, fname, title):
     fig.tight_layout(rect=(0, 0.12, 1, 0.95)); fig.savefig(fname, dpi=300); plt.close(fig)
     return wrong
 
+# Figures 1 and 5: network panels for 2026 and 2000 (each returns its misplaced teams).
 w26 = network_panel("2026", "figs/fig1_2026_network.png", "2026 FBS network (node size = betweenness)")
 w00 = network_panel("2000", "figs/fig5_2000_network.png", "2000 Division I-A network (node size = betweenness)")
 print("misplaced 2026:", w26); print("misplaced 2000:", len(w00), w00)
@@ -82,6 +86,7 @@ fig.tight_layout(); fig.savefig("figs/fig2_degree.png", dpi=300); plt.close(fig)
 
 # Fig 3: small world - clustering and path length vs random graphs with the same n and m
 fig, axes = plt.subplots(1, 2, figsize=(10, 2.9))
+# Bar positions for the three seasons and the bar width.
 seasons = ["2000", "2025", "2026"]; x = np.arange(3); wdt = 0.36
 for ax, (a, b, lab) in zip(axes, [("C", "C_rand", "Average clustering coefficient"), ("L", "L_rand", "Average shortest path (games)")]):
     real = [sw[s][a] for s in seasons]; rnd = [sw[s][b] for s in seasons]
@@ -115,6 +120,7 @@ print("done")
 # Fig 6: median conference-game distance by conference (values from the team's figures/geography_by_conference.csv)
 geo = [("Mountain West",611,912),("Big 12",766,837),("Pac-12",331,718),("American",686,657),("Conference USA",673,641),
        ("ACC",516,604),("Big Ten",623,550),("SEC",412,381),("Sun Belt",357,321),("Mid-American",199,231)]
+# Figure 6 axes, bar positions (one row per conference) and bar height.
 fig, ax = plt.subplots(figsize=(7.4, 3.3)); y = np.arange(len(geo))[::-1]; h = 0.38
 ax.barh(y + h/2 + 0.01, [g[1] for g in geo], h, color=SEASON["2025"], label="2025")
 ax.barh(y - h/2 - 0.01, [g[2] for g in geo], h, color=SEASON["2026"], label="2026")

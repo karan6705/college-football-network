@@ -5,12 +5,14 @@ from networkx.algorithms.community import girvan_newman, modularity
 from sklearn.metrics import adjusted_rand_score as ari, normalized_mutual_info_score as nmi
 
 def load(f):
+    """Read a cross-check GraphML or Newman's GML and return (simple graph, {team: conference})."""
     if f.endswith(".graphml"):
         G = nx.read_graphml(f); key = "conference"
     else:
         G = nx.read_gml(f, label="label"); key = "value"
     return nx.Graph(G), {n: str(d[key]) for n, d in G.nodes(data=True)}
 
+# Girvan-Newman results per season (written to gn_results.json).
 res = {}
 for f, s in [("football_2026_sr.graphml", "2026"), ("football_2025_sr.graphml", "2025"), ("football.gml", "2000")]:
     G, truth = load(f)

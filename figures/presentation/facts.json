@@ -78,8 +78,8 @@
   "ari": 0.96,
   "nmi": 0.975,
   "first_split_matches_networkx": true,
-  "gn_edges_removed_total": 195,
-  "gn_tied_removals": 3,
+  "gn_edges_removed_total": 287,
+  "gn_tied_removals": 17,
   "misplaced": 4,
   "misplaced_teams": [
    [
@@ -227,8 +227,8 @@
   "ari": 0.981,
   "nmi": 0.986,
   "first_split_matches_networkx": true,
-  "gn_edges_removed_total": 182,
-  "gn_tied_removals": 4,
+  "gn_edges_removed_total": 230,
+  "gn_tied_removals": 5,
   "misplaced": 2,
   "misplaced_teams": [
    [
@@ -295,6 +295,26 @@
    [
     11,
     0.656
+   ],
+   [
+    12,
+    0.65
+   ],
+   [
+    13,
+    0.624
+   ],
+   [
+    14,
+    0.616
+   ],
+   [
+    15,
+    0.611
+   ],
+   [
+    16,
+    0.606
    ]
   ],
   "median_conf_game_miles": 535,
@@ -406,8 +426,8 @@
   "ari": 0.778,
   "nmi": 0.879,
   "first_split_matches_networkx": true,
-  "gn_edges_removed_total": 191,
-  "gn_tied_removals": 16,
+  "gn_edges_removed_total": 214,
+  "gn_tied_removals": 22,
   "misplaced": 19,
   "misplaced_teams": [
    [

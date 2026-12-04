@@ -19,7 +19,7 @@ Tested with networkx 3.3, matplotlib 3.9.2, scikit-learn 1.7.2, pandas 2.2.2, nu
 From the repo root:
 
 ```
-python figures/run_all.py
+python run_all.py
 ```
 
 This rebuilds the networks from the saved raw API data, recomputes all metrics and Girvan-Newman results, and redraws every figure. It takes under a minute. No API key is needed, because the raw responses are included in `data/raw/`.

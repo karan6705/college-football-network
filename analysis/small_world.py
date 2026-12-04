@@ -25,6 +25,7 @@ import networkx as nx
 import numpy as np
 
 N_RANDOM = 100      # number of random graphs used as the baseline for each season
+# Output folder for small_world.jsonl and degrees_<season>.txt.
 RESULTS_DIR = "results"
 
 

@@ -33,12 +33,15 @@ from matplotlib.lines import Line2D
 from make_figures import (DPI, SEED, TEXT_HALO, assign_styles, draw_nodes, is_independent, place_labels,
                           legend_marker, load_graph, read_communities, team_name)
 
+# This figures/ folder, where outputs are saved.
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONF_GAME_COLOR = "#2a78d6"
 NONCONF_GAME_COLOR = "#eb6834"
 STATE_EDGE = "#9a9a9a"
 STATE_FILL = "#f4f4f2"
+# Mean Earth radius for the haversine distance, in miles.
 EARTH_RADIUS_MILES = 3958.8
+# States and territories left off the lower-48 map (Hawai'i is drawn separately as an inset).
 LOWER48_EXCLUDE = {"Alaska", "Hawaii", "Puerto Rico", "Guam", "American Samoa",
                    "Commonwealth of the Northern Mariana Islands", "United States Virgin Islands"}
 

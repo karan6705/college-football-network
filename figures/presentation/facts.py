@@ -13,10 +13,12 @@ import sys
 
 import networkx as nx
 
+# Repo root (the script is run from there).
 ROOT = os.getcwd()
 sys.path.insert(0, os.path.join(ROOT, "figures"))
 from make_figures_cd import miles  # noqa: E402
 
+# Output file read by build_deck.js.
 OUT = os.path.join(ROOT, "figures", "presentation", "facts.json")
 
 
@@ -38,6 +40,7 @@ def split_name_value(s):
     return name, float(value.rstrip(")"))
 
 
+# All collected numbers, keyed by season (and a few cross-season sections).
 facts = {}
 
 # ---------- raw data and filters (2025, 2026) ----------
@@ -68,6 +71,7 @@ for season in ("2025", "2026"):
     if season == "2026":
         facts[season]["played_edges"] = sum(d["played"] == "yes" for *_, d in G.edges(data=True))
 
+# The 2000 network: basic counts.
 G2000 = nx.read_gml("data/football.gml")
 facts["2000"] = {"teams": G2000.number_of_nodes(), "edges": G2000.number_of_edges(),
                  "components": nx.number_connected_components(G2000)}
@@ -110,6 +114,7 @@ for season in ("2000", "2025", "2026"):
 # conference of each top-5 team, and readable names for the 2000 file (e.g. "WakeForest" -> "Wake Forest")
 from make_figures import CONF_2000  # noqa: E402
 import re  # noqa: E402
+# All three networks, to look up each top-5 team's conference.
 graphs = {"2000": nx.read_gml("data/football.gml"), "2025": nx.read_graphml("data/football_2025.graphml"),
           "2026": nx.read_graphml("data/football_2026.graphml")}
 for season, G in graphs.items():
@@ -125,9 +130,11 @@ for season, G in graphs.items():
     facts[season]["conference_sizes"] = dict(sorted(
         {c: list(conf.values()).count(c) for c in set(conf.values())}.items()))
 
+# 2026 modularity at each Girvan-Newman level, for the modularity chart.
 levels = read_rows("results/gn_2026_levels.csv")
 facts["2026"]["modularity_by_communities"] = [[int(r["communities"]), round(float(r["modularity"]), 3)] for r in levels]
 
+# 2000 misplaced teams: how many Mountain West teams joined the Pac-10 community and how many Sun Belt teams joined the SEC one.
 mis2000 = facts["2000"]["misplaced_teams"]
 facts["2000"]["mwc_in_pac10_community"] = sum(c == "Mountain West" and m == "Pacific Ten" for _, c, m in mis2000)
 facts["2000"]["mwc_teams"] = sum(1 for n, d in G2000.nodes(data=True) if d["value"] == 7)
@@ -141,12 +148,14 @@ for r in read_rows("figures/geography.csv"):
     f["median_nonconf_game_miles"] = int(r["median_non_conference_game_miles"])
     f["conf_games_geo"] = int(r["conference_games"])
     f["nonconf_games_geo"] = int(r["non_conference_games"])
+# Median and longest conference-game distance per conference and season.
 facts["by_conference"] = {}
 for r in read_rows("figures/geography_by_conference.csv"):
     facts["by_conference"].setdefault(r["conference"], {})[r["season"]] = {
         "teams": int(r["teams"]), "games": int(r["conference_games"]),
         "median": int(r["median_game_miles"]), "longest": int(r["longest_game_miles"])}
 
+# Longest Mountain West conference game in 2026 (distance and the two teams).
 G26 = nx.read_graphml("data/football_2026.graphml")
 longest = max(((miles(G26, u, v), G26.nodes[u]["school"], G26.nodes[v]["school"]) for u, v in G26.edges()
                if G26.nodes[u]["conference_2026"] == G26.nodes[v]["conference_2026"] == "Mountain West"))
@@ -154,6 +163,7 @@ facts["2026"]["mwc_longest_game"] = [round(longest[0]), sorted(longest[1:])]
 
 # ---------- movers (Karan: figures/fig_d_movers.csv) ----------
 movers = read_rows("figures/fig_d_movers.csv")
+# Where each mover lands in each season (from fig_d_movers.csv).
 facts["movers"] = {
     "total": len(movers),
     "in_both_seasons": sum(r["gn_2025_community_majority"] != "not FBS in 2025" for r in movers),
@@ -170,6 +180,7 @@ for r in read_rows("figures/graph_stats.csv"):
     facts[r["season"]]["stats"] = {k: (int(v) if k in ints else float(v)) for k, v in r.items() if k != "season"}
 for r in read_rows("figures/degree_distribution.csv"):
     facts[r["season"]].setdefault("degree_counts", {})[r["degree"]] = int(r["teams"])
+# The Barabási–Albert reference graph used in figure (e).
 ba = read_rows("figures/scale_free_reference.csv")[0]
 facts["scale_free_reference"] = {k: int(v) for k, v in ba.items() if k != "model"}
 
